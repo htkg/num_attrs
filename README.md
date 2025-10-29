@@ -1,0 +1,82 @@
+# Interpreting Multi-Attribute Confounding through Numerical Attributes in Large Language Models
+
+This repository contains the source code used in the experiments, the results, and the plots in the paper.
+
+## File Structure
+
+```bash
+.
+├── dataset
+│   ├── cross_domain
+│   │   ├── dev_common_geography_data.jsonl
+│   │   ├── dev_common_human_data.jsonl
+│   │   ├── make_*_data.csv
+│   │   ├── make_*_data.py
+│   │   └── process_dev_common_data.py
+│   ├── *.pdf
+│   ├── plot_for_paper.ipynb
+│   └── wikidata
+│       └── numprop_P*.jsonl
+├── dim_reduction
+│   ├── exp_last_token
+│   │   └── partial_corr_cross_domain
+│   ├── get_original_inner_repr.py
+│   ├── only_mention
+│   │   └── partial_corr_cross_domain
+│   └── usage.md
+├── few_shot_influence
+│   ├── exp_last_token
+│   │   ├── _*_inner_repr
+│   │   ├── *_*_*b
+│   │   ├── *.pdf
+│   │   ├── partial_corr.csv
+│   │   ├── plot_for_paper.ipynb
+│   │   └── plot.ipynb
+│   ├── get_ans_clean_fewshot.py
+│   ├── get_ans_corrupted_fewshot.py
+│   └── usage.md
+├── src
+│   ├── config.py
+│   ├── llm_repr.py
+│   ├── num_prop_data.py
+│   └── str_parser.py
+├── LICENCE
+├── README.md
+├── pyproject.toml
+└── uv.lock
+```
+
+- **dataset/wikidata**: Original Probing Corpus for numerical properties from Wikidata.
+
+- **dataset/cross_domain**: The dataset used in the cross-attribute analysis. The `make_*_data.py` files are used to generate the data files, and the `process_dev_common_data.py` file is used to process the data.
+
+- **dim_reduction**: The code for the multiple-attribute probing in which the structure of inner representations of LLMs is analyzed using PLS. See the [`usage.md`](dim_reduction/usage.md) file for instructions on how to use the code.
+
+- **few_shot_influence**: The code for the experiment of using few-shot prompting to analyze confounding factors in the inner representations of LLMs. See the [`usage.md`](few_shot_influence/usage.md) file for instructions on how to use the code.
+
+- **src**: The common source code for the project. The actual implementation of each experiment is in the `few_shot_influence` and `dim_reduction`.
+
+- **LICENCE**: The license file. This repository inherits the MIT license of other repository that it is based on.
+
+- **README.md**: This file.
+
+- **pyproject.toml**: The project configuration file. We use uv for dependency management.
+
+- **uv.lock**: The lock file for uv.
+
+### Notes
+
+All Python scripts and result files (CSV logs and Jupyter notebooks) used in the experiments are included.
+Raw binary files such as latent representations from LLM evaluations are omitted due to storage limits.
+Running the notebooks, by selecting hyperparameters and aggregating the results, reproduces the main figures and tables in the paper.
+
+- **Figure 2, 7**: `dataset/`
+
+- **Figure 3, 4, 8, 9, 10 and Table 1–2**: `dim_reduction/exp_last_token/partial_corr_cross_domain/`
+
+- **Table 1–2 (latter part)**: `dim_reduction/only_mention/partial_corr_cross_domain/`
+
+- **Figure 5, 6, 11**: `few_shot_influence/exp_last_token/`
+
+Layer indices, component counts, and individual p-values can be checked from the result files if needed.
+These details do not affect the main conclusions, as sufficient sample size and consistent results ensure robustness.

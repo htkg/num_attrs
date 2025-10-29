@@ -1,0 +1,8 @@
+__pycache__
+.venv
+.vscode
+**/*b_all
+*.zip
+
+few_shot_influence/**/2025*/*.pt
+

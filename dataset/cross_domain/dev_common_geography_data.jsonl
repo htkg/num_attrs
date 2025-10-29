@@ -1,0 +1,777 @@
+{"entity_id":"Q10006","entity_label":"Hengelo","zh":"亨厄洛","jp":"ヘンゲロー","longitude":6.7930555556,"latitude":52.2655555556,"elevation":18.0,"area":61.78,"population":81074.0,"inception_year":null}
+{"entity_id":"Q1003082","entity_label":"Rahway","zh":"羅威市","jp":"ラーウェイ","longitude":-74.2811111111,"latitude":40.6072222222,"elevation":7.0,"area":10434000.0,"population":27346.0,"inception_year":null}
+{"entity_id":"Q10041","entity_label":"Soest","zh":"苏斯特","jp":"ススト","longitude":5.2833333333,"latitude":52.1833333333,"elevation":13.0,"area":46.45,"population":45499.0,"inception_year":null}
+{"entity_id":"Q10084","entity_label":"Vlissingen","zh":"弗利辛恩","jp":"フリシンゲン","longitude":3.5833333333,"latitude":51.45,"elevation":1.0,"area":345.0,"population":44417.0,"inception_year":1247.0}
+{"entity_id":"Q1008595","entity_label":"Vrchlabí","zh":"弗爾赫拉比","jp":"ヴルフラビー","longitude":15.6094736893,"latitude":50.627013945,"elevation":477.0,"area":27.648808,"population":12602.0,"inception_year":1973.0}
+{"entity_id":"Q1008686","entity_label":"Ivančice","zh":"伊萬契采","jp":"イヴァンチツェ","longitude":16.3775291985,"latitude":49.1014778511,"elevation":210.0,"area":47.604942,"population":9580.0,"inception_year":null}
+{"entity_id":"Q1009095","entity_label":"Otrokovice","zh":"奧特羅科維采","jp":"オトロコヴィツェ","longitude":17.5307805583,"latitude":49.2099217559,"elevation":190.0,"area":19.626638,"population":18230.0,"inception_year":null}
+{"entity_id":"Q1010539","entity_label":"Red Bank","zh":"紅岸","jp":"レッドバンク","longitude":-74.0665,"latitude":40.3487,"elevation":13.0,"area":5.6,"population":12936.0,"inception_year":null}
+{"entity_id":"Q1012","entity_label":"Celje","zh":"采列","jp":"ツェリェ","longitude":15.264128741,"latitude":46.22909194,"elevation":238.0,"area":22.714,"population":37584.0,"inception_year":1451.0}
+{"entity_id":"Q10123","entity_label":"Tangerang","zh":"格朗縣","jp":"タンゲラン県","longitude":106.49,"latitude":-6.2,"elevation":49.0,"area":959.61,"population":2518830.0,"inception_year":null}
+{"entity_id":"Q10127","entity_label":"Tangerang","zh":"丹格朗","jp":"タンゲラン","longitude":106.6402777778,"latitude":-6.1702777778,"elevation":18.0,"area":164.54,"population":2237006.0,"inception_year":1993.0}
+{"entity_id":"Q101625","entity_label":"Marrakesh","zh":"马拉喀什","jp":"マラケシュ","longitude":-7.98108,"latitude":31.62947,"elevation":468.0,"area":230.0,"population":928850.0,"inception_year":1065.0}
+{"entity_id":"Q101685","entity_label":"Treviglio","zh":"特雷维廖","jp":"トレヴィーリオ","longitude":9.5927777778,"latitude":45.5213888889,"elevation":125.0,"area":32.22,"population":29743.0,"inception_year":null}
+{"entity_id":"Q1018","entity_label":"Nova Gorica","zh":"新戈里察","jp":"ノヴァ・ゴリツァ","longitude":13.65,"latitude":45.9666666667,"elevation":93.4,"area":309.0,"population":13852.0,"inception_year":null}
+{"entity_id":"Q1018657","entity_label":"Prads-Haute-Bléone","zh":"普拉茨-上布莱奥讷","jp":null,"longitude":6.4433333333,"latitude":44.22,"elevation":831.0,"area":165.64,"population":189.0,"inception_year":1978.0}
+{"entity_id":"Q1018859","entity_label":"Lysá nad Labem","zh":"拉貝河畔利薩","jp":"リサ・ナド・ラベム","longitude":14.8328887187,"latitude":50.2014967767,"elevation":183.0,"area":33.6739,"population":9113.0,"inception_year":null}
+{"entity_id":"Q1026894","entity_label":"Lares","zh":"拉雷斯","jp":"ラレス (プエルトリコ)","longitude":-66.8786111111,"latitude":18.295,"elevation":332.0,"area":3.538099,"population":26692.0,"inception_year":1827.0}
+{"entity_id":"Q103217","entity_label":"Częstochowa","zh":"琴斯托霍瓦","jp":"チェンストホヴァ","longitude":19.12217,"latitude":50.80964,"elevation":317.0,"area":159.71,"population":228179.0,"inception_year":null}
+{"entity_id":"Q103725","entity_label":"Hafnarfjörður","zh":"哈布纳菲厄泽","jp":"ハフナルフィヨルズゥル","longitude":-21.95,"latitude":64.0666666667,"elevation":0.0,"area":143.0,"population":27357.0,"inception_year":null}
+{"entity_id":"Q10389","entity_label":"Bandung","zh":"萬隆","jp":"バンドン","longitude":107.6187558,"latitude":-6.9021856,"elevation":768.0,"area":168.0,"population":2875673.0,"inception_year":1810.0}
+{"entity_id":"Q10392","entity_label":"Bekasi","zh":"勿加泗","jp":"ブカシ","longitude":107.0,"latitude":-6.2333333333,"elevation":18.0,"area":210.49,"population":2381053.0,"inception_year":1997.0}
+{"entity_id":"Q10393","entity_label":"Bogor","zh":"茂物","jp":"ボゴール","longitude":106.7992633333,"latitude":-6.5978027778,"elevation":265.0,"area":119.0,"population":1030720.0,"inception_year":1482.0}
+{"entity_id":"Q104302","entity_label":"Chorzów","zh":"霍茹夫","jp":"ホジュフ","longitude":18.95,"latitude":50.3,"elevation":352.0,"area":33.24,"population":111536.0,"inception_year":1257.0}
+{"entity_id":"Q10472","entity_label":"Miltenberg","zh":"米尔腾贝格县","jp":"ミルテンベルク郡","longitude":9.25,"latitude":49.75,"elevation":224.0,"area":716.0,"population":107978.0,"inception_year":1862.0}
+{"entity_id":"Q10551","entity_label":"Middle Franconia","zh":"中弗兰肯行政区","jp":"ミッテルフランケン県","longitude":10.83,"latitude":49.33,"elevation":401.0,"area":7245.7,"population":1750059.0,"inception_year":null}
+{"entity_id":"Q1059498","entity_label":"Albertacce","zh":"阿尔贝塔切","jp":null,"longitude":8.9838888889,"latitude":42.3272222222,"elevation":867.0,"area":97.12,"population":212.0,"inception_year":null}
+{"entity_id":"Q10614","entity_label":"Grobogan","zh":null,"jp":"グロボガン県","longitude":110.9211111111,"latitude":-7.03,"elevation":51.0,"area":2013.86,"population":1411662.0,"inception_year":null}
+{"entity_id":"Q10674","entity_label":"Purworejo","zh":"普沃勒佐縣","jp":"プルウォレジョ県","longitude":110.0166666667,"latitude":-7.7166666667,"elevation":114.0,"area":1091.49,"population":745479.0,"inception_year":null}
+{"entity_id":"Q1075880","entity_label":"Allemond","zh":"阿勒蒙","jp":null,"longitude":6.0375,"latitude":45.1302777778,"elevation":2969.0,"area":44.75,"population":999.0,"inception_year":null}
+{"entity_id":"Q108143","entity_label":"San Diego County","zh":"圣迭戈县","jp":"サン・ディエゴ郡","longitude":-116.77,"latitude":33.02,"elevation":1992.0,"area":11721.0,"population":3095313.0,"inception_year":1850.0}
+{"entity_id":"Q108247","entity_label":"Dinant","zh":"迪南","jp":"ディナン","longitude":4.9136111111,"latitude":50.2563888889,"elevation":93.0,"area":99.8,"population":13494.0,"inception_year":null}
+{"entity_id":"Q1085","entity_label":"Prague","zh":"布拉格","jp":"プラハ","longitude":14.4213888889,"latitude":50.0875,"elevation":235.0,"area":496.21,"population":1267449.0,"inception_year":800.0}
+{"entity_id":"Q1087213","entity_label":"Toms River","zh":"汤姆斯里弗","jp":"トムズリバー","longitude":-74.1662,"latitude":39.9943,"elevation":13.0,"area":52.884,"population":91239.0,"inception_year":1768.0}
+{"entity_id":"Q1094063","entity_label":"Adelaide","zh":"阿德萊德市","jp":"シティ・オブ・アデレード","longitude":138.6,"latitude":-34.9333333333,"elevation":50.0,"area":15.573,"population":19639.0,"inception_year":1840.0}
+{"entity_id":"Q11025","entity_label":"Semarang","zh":"三寶壟","jp":"スマラン","longitude":110.4225,"latitude":-6.99,"elevation":4.0,"area":373.78,"population":1621384.0,"inception_year":1547.0}
+{"entity_id":"Q11095","entity_label":"Malang","zh":"玛琅县","jp":"マラン","longitude":112.6304,"latitude":-7.9797,"elevation":482.0,"area":2977.05,"population":2576596.0,"inception_year":null}
+{"entity_id":"Q11299","entity_label":"Manhattan","zh":"曼哈頓","jp":"マンハッタン区","longitude":-73.9941666667,"latitude":40.7283333333,"elevation":85.0,"area":33.58,"population":1585873.0,"inception_year":1624.0}
+{"entity_id":"Q1132","entity_label":"Ahlen","zh":"阿伦","jp":"アーレン","longitude":7.8911111111,"latitude":51.7633333333,"elevation":80.0,"area":123.14,"population":55280.0,"inception_year":null}
+{"entity_id":"Q11337","entity_label":"Herdecke","zh":"黑尔德克","jp":"ヘルデッケ","longitude":7.4333333333,"latitude":51.4,"elevation":150.0,"area":22.4,"population":22818.0,"inception_year":null}
+{"entity_id":"Q1134454","entity_label":"Coro","zh":"聖安娜德科羅","jp":"コロとその港","longitude":-69.6815833333,"latitude":11.395,"elevation":17.0,"area":44.0,"population":284266.0,"inception_year":1527.0}
+{"entity_id":"Q113464","entity_label":"Chatham-Kent","zh":"查塔姆-肯特","jp":"チャタム・ケント","longitude":-82.1833333333,"latitude":42.4,"elevation":198.0,"area":2457.9,"population":103671.0,"inception_year":1998.0}
+{"entity_id":"Q1144357","entity_label":"Saratoga Springs","zh":"薩拉托加溫泉市","jp":"サラトガスプリング","longitude":-73.7825,"latitude":43.0752777778,"elevation":91.0,"area":74.77897,"population":26586.0,"inception_year":1776.0}
+{"entity_id":"Q11492","entity_label":"Mataró","zh":"马塔罗","jp":"マタロー","longitude":2.45,"latitude":41.5333333333,"elevation":28.0,"area":22.5,"population":124099.0,"inception_year":-1.0}
+{"entity_id":"Q115329","entity_label":"Camagüey","zh":"卡馬圭","jp":"カマグエイ","longitude":-77.9186111111,"latitude":21.3786111111,"elevation":5.0,"area":1106.0,"population":321992.0,"inception_year":1514.0}
+{"entity_id":"Q116404","entity_label":"Anagni","zh":"阿纳尼","jp":"アナーニ","longitude":13.15,"latitude":41.75,"elevation":424.0,"area":112.82,"population":21404.0,"inception_year":null}
+{"entity_id":"Q1171","entity_label":"Goa","zh":"果阿邦","jp":"ゴア州","longitude":74.0433333333,"latitude":15.4019444444,"elevation":1167.0,"area":3702.0,"population":1458545.0,"inception_year":1987.0}
+{"entity_id":"Q1196","entity_label":"Mecklenburg-Western Pomerania","zh":"梅克伦堡－前波美拉尼亚","jp":"メクレンブルク＝フォアポンメルン州","longitude":12.5,"latitude":53.75,"elevation":0.0,"area":23174.0,"population":1596500.0,"inception_year":1990.0}
+{"entity_id":"Q1197","entity_label":"Lower Saxony","zh":"下萨克森州","jp":"ニーダーザクセン州","longitude":9.3930555556,"latitude":52.7561111111,"elevation":13.0,"area":47614.07,"population":7790559.0,"inception_year":1946.0}
+{"entity_id":"Q1200","entity_label":"Rhineland-Palatinate","zh":"莱茵兰-普法尔茨州","jp":"ラインラント＝プファルツ州","longitude":7.449722,"latitude":49.913056,"elevation":89.0,"area":19853.36,"population":3994000.0,"inception_year":1946.0}
+{"entity_id":"Q12062","entity_label":"Torgau","zh":"托尔高","jp":"トルガウ","longitude":13.0055555556,"latitude":51.5602777778,"elevation":78.0,"area":102.53,"population":20047.0,"inception_year":null}
+{"entity_id":"Q1212","entity_label":"Montana","zh":"蒙大拿州","jp":"モンタナ州","longitude":-110.0,"latitude":47.0,"elevation":1035.0,"area":381154.0,"population":989415.0,"inception_year":1889.0}
+{"entity_id":"Q12191","entity_label":"Nantes","zh":"南特","jp":"ナント","longitude":-1.5538888889,"latitude":47.2172222222,"elevation":18.0,"area":65.19,"population":298029.0,"inception_year":null}
+{"entity_id":"Q12246","entity_label":"Huelva","zh":"韦尔瓦","jp":"ウエルバ","longitude":-6.95,"latitude":37.25,"elevation":54.0,"area":149000000.0,"population":148101.0,"inception_year":null}
+{"entity_id":"Q12292","entity_label":"Villarreal","zh":"比利亞雷亞爾","jp":"ヴィラ＝レアル","longitude":-0.1013888889,"latitude":39.9377777778,"elevation":42.0,"area":55.12,"population":51180.0,"inception_year":1274.0}
+{"entity_id":"Q12303","entity_label":"Jerez de la Frontera","zh":"赫雷斯-德拉弗龙特拉","jp":"ヘレス・デ・ラ・フロンテーラ","longitude":-6.1166666667,"latitude":36.7,"elevation":58.0,"area":1188230000.0,"population":211670.0,"inception_year":null}
+{"entity_id":"Q12335","entity_label":"Ripoll","zh":"里波利","jp":"リポイ","longitude":2.190272,"latitude":42.201085,"elevation":691.0,"area":73.7,"population":10798.0,"inception_year":null}
+{"entity_id":"Q123511","entity_label":"Grudziądz","zh":"格魯瓊茲","jp":"グルジョンツ","longitude":18.755,"latitude":53.4875,"elevation":50.0,"area":57.76,"population":94368.0,"inception_year":1065.0}
+{"entity_id":"Q123540","entity_label":"Arcevia","zh":"阿尔切维亚","jp":"アルチェーヴィア","longitude":12.9396,"latitude":43.4833333333,"elevation":535.0,"area":128.33,"population":4491.0,"inception_year":null}
+{"entity_id":"Q1237","entity_label":"Trentino-South Tyrol","zh":"特伦蒂诺-上阿迪杰","jp":"トレンティーノ＝アルト・アディジェ州","longitude":11.4166666667,"latitude":46.3833333333,"elevation":749.0,"area":13606.87,"population":1072276.0,"inception_year":null}
+{"entity_id":"Q123766","entity_label":"Charlottesville","zh":"夏洛茨维尔","jp":"シャーロッツヴィル","longitude":-78.479,"latitude":38.0299,"elevation":181.0,"area":26.569159,"population":43556.0,"inception_year":1762.0}
+{"entity_id":"Q1243","entity_label":"Veneto","zh":"威尼托","jp":"ヴェネト州","longitude":11.85,"latitude":45.7333333333,"elevation":180.0,"area":18345.35,"population":4905854.0,"inception_year":1970.0}
+{"entity_id":"Q124739","entity_label":"Tijuana","zh":"蒂華納","jp":"ティフアナ","longitude":-117.037155,"latitude":32.536447,"elevation":20.0,"area":637.0,"population":1964788.0,"inception_year":1889.0}
+{"entity_id":"Q124925","entity_label":"Senigallia","zh":"塞尼加利亞","jp":"セニガッリア","longitude":13.2183333333,"latitude":43.7130555556,"elevation":8.0,"area":117.77,"population":44706.0,"inception_year":null}
+{"entity_id":"Q126283","entity_label":"Saint-Hippolyte","zh":"圣伊波利特","jp":null,"longitude":7.3716666667,"latitude":48.2319444444,"elevation":170.0,"area":17.86,"population":1029.0,"inception_year":null}
+{"entity_id":"Q12640","entity_label":"Canton of Fribourg","zh":"弗里堡州","jp":"フリブール州","longitude":7.0833333333,"latitude":46.7166666667,"elevation":643.0,"area":1671.36,"population":318714.0,"inception_year":1481.0}
+{"entity_id":"Q12701","entity_label":"La Vall de Bianya","zh":"拉瓦利德维亚尼亚","jp":"ラ・バイ・ダ・ビアニャ","longitude":2.4326114828,"latitude":42.24133405,"elevation":367.0,"area":93.6,"population":1316.0,"inception_year":null}
+{"entity_id":"Q1273","entity_label":"Tuscany","zh":"托斯卡纳大区","jp":"トスカーナ州","longitude":11.0166666667,"latitude":43.35,"elevation":279.0,"area":22987.04,"population":3729641.0,"inception_year":null}
+{"entity_id":"Q1278608","entity_label":"Oldham","zh":"奧爾德姆都市自治市","jp":"メトロポリタン・バラ・オブ・オールダム","longitude":-2.1186111111,"latitude":53.5419444444,"elevation":542.0,"area":142.345,"population":230800.0,"inception_year":1974.0}
+{"entity_id":"Q128086","entity_label":"Formia","zh":"福尔米亚","jp":"フォルミア","longitude":13.6069444444,"latitude":41.2563888889,"elevation":19.0,"area":74.17,"population":38145.0,"inception_year":null}
+{"entity_id":"Q128114","entity_label":"Yonkers","zh":"揚克斯","jp":"ヨンカーズ","longitude":-73.8644444444,"latitude":40.9413888889,"elevation":25.0,"area":52.56768,"population":195976.0,"inception_year":1646.0}
+{"entity_id":"Q128321","entity_label":"Midland","zh":"米德蘭","jp":"ミッドランド","longitude":-102.09917,"latitude":32.005,"elevation":848.0,"area":193.082267,"population":111147.0,"inception_year":1881.0}
+{"entity_id":"Q12892","entity_label":"Antwerp","zh":"安特卫普","jp":"アントウェルペン","longitude":4.3997222222,"latitude":51.2211111111,"elevation":7.0,"area":204.51,"population":510610.0,"inception_year":null}
+{"entity_id":"Q12977","entity_label":"Lloret de Mar","zh":"略雷特德马尔","jp":"リョレート・デ・マル","longitude":2.833333,"latitude":41.7,"elevation":5.0,"area":48.7,"population":40803.0,"inception_year":null}
+{"entity_id":"Q12994","entity_label":"Bruges","zh":"布鲁日","jp":"ブルッヘ","longitude":3.2241666667,"latitude":51.2088888889,"elevation":2.0,"area":140.99,"population":117377.0,"inception_year":null}
+{"entity_id":"Q1310","entity_label":"Arnhem","zh":"阿納姆","jp":"アーネム","longitude":5.9166666667,"latitude":51.9833333333,"elevation":13.0,"area":101.53,"population":153864.0,"inception_year":1233.0}
+{"entity_id":"Q131416","entity_label":"Derbent","zh":"傑爾賓特","jp":"デルベント","longitude":48.2888888889,"latitude":42.0577777778,"elevation":0.0,"area":69.63,"population":13900.0,"inception_year":438.0}
+{"entity_id":"Q131429","entity_label":"Oaxaca de Juárez","zh":"瓦哈卡","jp":"オアハカ","longitude":-96.7252777778,"latitude":17.0605555556,"elevation":1555.0,"area":85.47,"population":300050.0,"inception_year":1486.0}
+{"entity_id":"Q131605","entity_label":"Merano","zh":"梅拉诺","jp":"メラーノ","longitude":11.159419,"latitude":46.669555,"elevation":325.0,"area":26.34,"population":39462.0,"inception_year":null}
+{"entity_id":"Q131612","entity_label":"Wiener Neustadt","zh":"維也納新城","jp":"ウィーナー・ノイシュタット","longitude":16.25,"latitude":47.8166666667,"elevation":265.0,"area":60.94,"population":43833.0,"inception_year":1194.0}
+{"entity_id":"Q132801","entity_label":"Albi","zh":"阿尔比","jp":"アルビ","longitude":2.1458333333,"latitude":43.9280555556,"elevation":169.0,"area":44.26,"population":49342.0,"inception_year":null}
+{"entity_id":"Q133026","entity_label":"Kolomna","zh":"科洛姆纳","jp":"コロムナ","longitude":38.7833333333,"latitude":55.0833333333,"elevation":185.0,"area":65.1,"population":13800.0,"inception_year":1177.0}
+{"entity_id":"Q133083","entity_label":"Gauteng","zh":"豪登省","jp":"ハウテン州","longitude":28.0,"latitude":-26.0,"elevation":1652.0,"area":18178.0,"population":12272263.0,"inception_year":1994.0}
+{"entity_id":"Q13370","entity_label":"Massa","zh":"马萨","jp":"マッサ","longitude":10.1333333333,"latitude":44.0333333333,"elevation":65.0,"area":93.84,"population":69366.0,"inception_year":null}
+{"entity_id":"Q13375","entity_label":"Pisa","zh":"比萨","jp":"ピサ","longitude":10.4,"latitude":43.7166666667,"elevation":4.0,"area":185.07,"population":89940.0,"inception_year":null}
+{"entity_id":"Q133824","entity_label":"Issoire","zh":"伊苏瓦尔","jp":"イソワール","longitude":3.2488888889,"latitude":45.5441666667,"elevation":386.0,"area":19.69,"population":14286.0,"inception_year":null}
+{"entity_id":"Q13413","entity_label":"Frosinone","zh":"弗罗西诺内","jp":"フロジノーネ","longitude":13.35,"latitude":41.6333333333,"elevation":291.0,"area":46.85,"population":46063.0,"inception_year":null}
+{"entity_id":"Q134287","entity_label":"Tarsus","zh":"塔尔苏斯","jp":"タルスス","longitude":34.9,"latitude":36.9166666667,"elevation":23.0,"area":2240.0,"population":339676.0,"inception_year":null}
+{"entity_id":"Q134346","entity_label":"Angoulême","zh":"昂古莱姆","jp":"アングレーム","longitude":0.1594444444,"latitude":45.6494444444,"elevation":100.0,"area":21.85,"population":41970.0,"inception_year":null}
+{"entity_id":"Q134494","entity_label":"Győr","zh":"杰尔","jp":"ジェール","longitude":17.6344444444,"latitude":47.6841666667,"elevation":108.0,"area":174.62,"population":128567.0,"inception_year":null}
+{"entity_id":"Q13464","entity_label":"Foggia","zh":"福賈","jp":"フォッジャ","longitude":15.55188,"latitude":41.45845,"elevation":76.0,"area":509.26,"population":153143.0,"inception_year":null}
+{"entity_id":"Q134762","entity_label":"Eilat","zh":"埃拉特","jp":"エイラート","longitude":34.95,"latitude":29.55,"elevation":16.0,"area":84.789,"population":51935.0,"inception_year":1951.0}
+{"entity_id":"Q134902","entity_label":"Stoke-on-Trent","zh":"特倫特河畔斯托克","jp":"ストーク＝オン＝トレント","longitude":-2.1833333333,"latitude":53.0,"elevation":213.0,"area":92740000.0,"population":249008.0,"inception_year":1925.0}
+{"entity_id":"Q1350258","entity_label":"Abzac","zh":"阿布扎克","jp":null,"longitude":0.7041666667,"latitude":46.1027777778,"elevation":122.0,"area":33.35,"population":484.0,"inception_year":null}
+{"entity_id":"Q135466","entity_label":"Dubna","zh":"杜布纳","jp":"ドゥブナ","longitude":37.1625,"latitude":56.7363888889,"elevation":125.0,"area":7.1,"population":14009.0,"inception_year":1956.0}
+{"entity_id":"Q1356","entity_label":"West Bengal","zh":"西孟加拉邦","jp":"西ベンガル州","longitude":88.3666666667,"latitude":22.5666666667,"elevation":500.0,"area":88752.0,"population":91276115.0,"inception_year":1950.0}
+{"entity_id":"Q135744","entity_label":"Galveston","zh":"加爾維斯敦","jp":"ガルヴェストン","longitude":-94.7977778,"latitude":29.3013889,"elevation":2.0,"area":542.199603,"population":57466.0,"inception_year":1785.0}
+{"entity_id":"Q13652","entity_label":"Oristano","zh":"奥里斯塔诺","jp":"オリスターノ","longitude":8.591609,"latitude":39.9058188,"elevation":12.0,"area":84.57,"population":31670.0,"inception_year":null}
+{"entity_id":"Q13678","entity_label":"Agrigento","zh":"阿格里真托","jp":"アグリジェント","longitude":13.575,"latitude":37.3125,"elevation":230.0,"area":245.32,"population":59010.0,"inception_year":-580.0}
+{"entity_id":"Q1370","entity_label":"Virginia","zh":"弗吉尼亚州","jp":"バージニア州","longitude":-79.0,"latitude":37.5,"elevation":290.0,"area":110862.0,"population":8001024.0,"inception_year":1788.0}
+{"entity_id":"Q137271","entity_label":"Kota Kinabalu","zh":"亚庇","jp":"コタキナバル","longitude":116.0725,"latitude":5.975,"elevation":5.0,"area":352238383.0,"population":452058.0,"inception_year":1882.0}
+{"entity_id":"Q1374884","entity_label":"Ningxiang City","zh":"宁乡市","jp":"寧郷市","longitude":112.554,"latitude":28.3147,"elevation":70.0,"area":2912.09,"population":1368117.0,"inception_year":null}
+{"entity_id":"Q1375280","entity_label":"Reston","zh":"維珍尼亞州雷斯頓","jp":"レストン","longitude":-77.3463888889,"latitude":38.9544444444,"elevation":100.0,"area":40.530596,"population":58404.0,"inception_year":1964.0}
+{"entity_id":"Q138367","entity_label":"Camden","zh":"肯頓","jp":"カムデン","longitude":-75.1066,"latitude":39.9368,"elevation":5.0,"area":26.782579,"population":77344.0,"inception_year":1626.0}
+{"entity_id":"Q138391","entity_label":"Paterson","zh":"帕特森","jp":"パターソン","longitude":-74.1630555556,"latitude":40.9155555556,"elevation":32.0,"area":22.552823,"population":146199.0,"inception_year":1792.0}
+{"entity_id":"Q139398","entity_label":"Longueuil","zh":"朗基爾","jp":"ロンゲール","longitude":-73.4380277778,"latitude":45.5140833333,"elevation":15.0,"area":122.9,"population":231409.0,"inception_year":1657.0}
+{"entity_id":"Q1410","entity_label":"Gibraltar","zh":"直布羅陀","jp":"ジブラルタル","longitude":-5.35,"latitude":36.14,"elevation":11.0,"area":6.843,"population":33140.0,"inception_year":1704.0}
+{"entity_id":"Q141804","entity_label":"Rouyn-Noranda","zh":"魯安 - 諾蘭達","jp":"ルーワン・ノランダ","longitude":-79.0167,"latitude":48.2333,"elevation":304.0,"area":6009.86,"population":41012.0,"inception_year":1926.0}
+{"entity_id":"Q1439","entity_label":"Texas","zh":"德克萨斯州","jp":"テキサス州","longitude":-100.0,"latitude":31.0,"elevation":520.0,"area":696241.0,"population":28995881.0,"inception_year":1845.0}
+{"entity_id":"Q144983","entity_label":"Banská Bystrica","zh":"班斯卡-比斯特里察","jp":"バンスカー・ビストリツァ","longitude":19.1452777778,"latitude":48.7352777778,"elevation":362.0,"area":103.37,"population":78484.0,"inception_year":null}
+{"entity_id":"Q14547","entity_label":"Entlebuch","zh":"恩特勒布赫","jp":"エントレブッフ","longitude":8.0630555556,"latitude":46.9927777778,"elevation":723.0,"area":56.95,"population":3349.0,"inception_year":null}
+{"entity_id":"Q14773","entity_label":"Macau","zh":"澳門","jp":"マカオ","longitude":113.5380555556,"latitude":22.19,"elevation":22.0,"area":115.3,"population":171456.0,"inception_year":1999.0}
+{"entity_id":"Q14815","entity_label":"Weißenfels","zh":"魏森费尔斯","jp":"ヴァイセンフェルス","longitude":11.9666666667,"latitude":51.2,"elevation":100.0,"area":113.55,"population":39918.0,"inception_year":null}
+{"entity_id":"Q1482","entity_label":"Cavite City","zh":"甲米地","jp":"カヴィテ","longitude":120.9,"latitude":14.4833333333,"elevation":15.0,"area":10.89,"population":16337.0,"inception_year":null}
+{"entity_id":"Q14932","entity_label":"Langen","zh":"朗根","jp":"ランゲン","longitude":8.6803472222,"latitude":49.9893055556,"elevation":143.0,"area":29.12,"population":35845.0,"inception_year":null}
+{"entity_id":"Q15092","entity_label":"Castelló de la Plana","zh":"卡斯特利翁-德拉普拉納","jp":"カステリョン・デ・ラ・プラナ","longitude":-0.0374388889,"latitude":39.9859805556,"elevation":27.0,"area":111.33,"population":180185.0,"inception_year":1239.0}
+{"entity_id":"Q152467","entity_label":"Bnei Brak","zh":"貝內貝拉克","jp":"ブネイ・ブラク","longitude":34.8338,"latitude":32.08074,"elevation":10.0,"area":7.343,"population":193774.0,"inception_year":1924.0}
+{"entity_id":"Q15270","entity_label":"Kingisepp","zh":"金吉谢普","jp":"キンギセップ","longitude":28.6,"latitude":59.3666666667,"elevation":25.6,"area":29.0,"population":2057.0,"inception_year":1384.0}
+{"entity_id":"Q1533","entity_label":"Caracas","zh":"加拉加斯","jp":"カラカス","longitude":-66.9333333333,"latitude":10.5,"elevation":920.0,"area":776.0,"population":1943901.0,"inception_year":1567.0}
+{"entity_id":"Q15430","entity_label":"Mollet del Vallès","zh":"莫列特德尔巴列斯","jp":"ムリェード・ダル・バリェース","longitude":2.210705,"latitude":41.535572,"elevation":65.0,"area":10.8,"population":51954.0,"inception_year":null}
+{"entity_id":"Q154748","entity_label":"Verdun","zh":"凡尔登","jp":"ヴェルダン","longitude":5.3827777778,"latitude":49.1597222222,"elevation":262.0,"area":31.03,"population":17923.0,"inception_year":null}
+{"entity_id":"Q155331","entity_label":"Korsakov","zh":"科尔萨科夫","jp":"コルサコフ","longitude":142.7666666667,"latitude":46.6333333333,"elevation":30.0,"area":26.0,"population":1700.0,"inception_year":1853.0}
+{"entity_id":"Q1555","entity_label":"Guatemala City","zh":"瓜地馬拉市","jp":"グアテマラシティ","longitude":-90.5133333333,"latitude":14.6416666667,"elevation":1500.0,"area":692.0,"population":1213651.0,"inception_year":1524.0}
+{"entity_id":"Q15640","entity_label":"Sant Joan Despí","zh":"桑特霍安德斯皮","jp":"サン・ホアン・デスピ","longitude":2.0570346,"latitude":41.3667951,"elevation":10.0,"area":6.2,"population":32812.0,"inception_year":null}
+{"entity_id":"Q156704","entity_label":"Kovel","zh":"科韋利","jp":"コーヴェリ","longitude":24.7166666667,"latitude":51.2166666667,"elevation":172.0,"area":50.0,"population":69195.0,"inception_year":1310.0}
+{"entity_id":"Q156726","entity_label":"Ivano-Frankivsk","zh":"伊万诺-弗兰基夫斯克","jp":"イヴァーノ＝フランキーウシク","longitude":24.7105555556,"latitude":48.9227777778,"elevation":244.0,"area":119.0,"population":229447.0,"inception_year":1662.0}
+{"entity_id":"Q15684","entity_label":"Segovia","zh":"塞哥维亚","jp":"セゴビア","longitude":-4.1183333333,"latitude":40.9480555556,"elevation":1000.0,"area":6163.0,"population":54309.0,"inception_year":null}
+{"entity_id":"Q15699","entity_label":"León","zh":"莱昂","jp":"レオン","longitude":-5.5669444444,"latitude":42.5988888889,"elevation":837.0,"area":39.03,"population":130601.0,"inception_year":-29.0}
+{"entity_id":"Q157246","entity_label":"Bitola","zh":"比托拉","jp":"ビトラ","longitude":21.3347222222,"latitude":41.0319444444,"elevation":576.0,"area":422.39,"population":74550.0,"inception_year":null}
+{"entity_id":"Q157440","entity_label":"Truskavets","zh":"特鲁斯卡韦茨","jp":"トルスカヴェッツ","longitude":23.505,"latitude":49.2805555556,"elevation":400.0,"area":70.0,"population":28867.0,"inception_year":null}
+{"entity_id":"Q15757","entity_label":"Suzdal","zh":"苏兹达尔","jp":"スーズダリ","longitude":40.4488888889,"latitude":56.4211111111,"elevation":115.0,"area":15.0,"population":12100.0,"inception_year":1024.0}
+{"entity_id":"Q157713","entity_label":"Tulle","zh":"蒂勒","jp":"チュール","longitude":1.7705555556,"latitude":45.2677777778,"elevation":212.0,"area":24.44,"population":14323.0,"inception_year":null}
+{"entity_id":"Q157994","entity_label":"Tomaszów Mazowiecki","zh":"馬佐夫舍地區托馬舒夫","jp":"トマシュフ・マゾヴィエツキ","longitude":20.0088888889,"latitude":51.5313888889,"elevation":179.0,"area":41.3,"population":59388.0,"inception_year":1363.0}
+{"entity_id":"Q158292","entity_label":"Kropyvnytskyi","zh":"克罗皮夫尼茨基","jp":"クロピヴニツキー","longitude":32.2666666667,"latitude":48.5102777778,"elevation":124.0,"area":103.0,"population":234322.0,"inception_year":1754.0}
+{"entity_id":"Q1588","entity_label":"Louisiana","zh":"路易斯安那州","jp":"ルイジアナ州","longitude":-92.0,"latitude":31.0,"elevation":30.0,"area":135382.0,"population":4533372.0,"inception_year":1812.0}
+{"entity_id":"Q15916","entity_label":"Sežana","zh":"塞扎纳","jp":"セジャーナ","longitude":13.85,"latitude":45.7,"elevation":368.0,"area":217.4,"population":11842.0,"inception_year":null}
+{"entity_id":"Q15950","entity_label":"Igualada","zh":"伊瓜拉达","jp":"イグアラダ","longitude":1.6208333333,"latitude":41.5813888889,"elevation":360.0,"area":8.1,"population":38978.0,"inception_year":null}
+{"entity_id":"Q159610","entity_label":"Vlorë","zh":"发罗拉","jp":"ヴロラ","longitude":19.4833333333,"latitude":40.45,"elevation":0.0,"area":12.0,"population":79513.0,"inception_year":null}
+{"entity_id":"Q1598326","entity_label":"Penne","zh":"佩讷","jp":"ペンヌ","longitude":1.7302777778,"latitude":44.0772222222,"elevation":114.0,"area":64.04,"population":578.0,"inception_year":null}
+{"entity_id":"Q16010","entity_label":"Esch-sur-Alzette","zh":"阿尔泽特河畔埃施","jp":"エシュ＝シュル＝アルゼット","longitude":5.9805555556,"latitude":49.4969444444,"elevation":279.0,"area":1435.0,"population":810.0,"inception_year":null}
+{"entity_id":"Q16012","entity_label":"Differdange","zh":"迪弗當日","jp":"ディフェルダンジュ","longitude":5.8917,"latitude":49.5222,"elevation":267.0,"area":22.18,"population":1655.0,"inception_year":null}
+{"entity_id":"Q16017","entity_label":"Zweibrücken","zh":"茨魏布吕肯","jp":"ツヴァイブリュッケン","longitude":7.3608333333,"latitude":49.2494444444,"elevation":300.0,"area":70.64,"population":34011.0,"inception_year":null}
+{"entity_id":"Q160173","entity_label":"Ruse","zh":"鲁塞","jp":"ルセ","longitude":25.953907,"latitude":43.844532,"elevation":45.0,"area":127.124,"population":163712.0,"inception_year":null}
+{"entity_id":"Q16147","entity_label":"Güstrow","zh":"居斯特罗","jp":"ギュストロー","longitude":12.1763888889,"latitude":53.7938888889,"elevation":14.0,"area":70.86,"population":28540.0,"inception_year":1219.0}
+{"entity_id":"Q1617117","entity_label":"Heřmanův Městec","zh":"赫日曼努夫梅斯泰茨","jp":null,"longitude":15.6649837712,"latitude":49.9471176871,"elevation":280.0,"area":14.342195,"population":4822.0,"inception_year":null}
+{"entity_id":"Q1623","entity_label":"Valenzuela","zh":"巴伦苏埃拉","jp":"ヴァレンズエラ","longitude":120.9833333333,"latitude":14.7,"elevation":22.0,"area":47.02,"population":8183.0,"inception_year":1623.0}
+{"entity_id":"Q1626","entity_label":"Hamburg-Mitte","zh":"汉堡中区","jp":"ハンブルク・ミッテ区","longitude":9.9941666667,"latitude":53.5502777778,"elevation":10.0,"area":142.2,"population":301550.0,"inception_year":null}
+{"entity_id":"Q1627","entity_label":"Hamburg-Nord","zh":"汉堡北区","jp":"ハンブルク・ノルト区","longitude":10.0,"latitude":53.6166666667,"elevation":11.0,"area":57.5,"population":302242.0,"inception_year":null}
+{"entity_id":"Q1628439","entity_label":"Ateca","zh":"阿特卡","jp":"アテカ","longitude":-1.7929078,"latitude":41.3308294,"elevation":603.0,"area":84.710526,"population":2061.0,"inception_year":1812.0}
+{"entity_id":"Q162890","entity_label":"Xanten","zh":"克桑滕","jp":"クサンテン","longitude":6.4538888889,"latitude":51.6622222222,"elevation":24.0,"area":72.39,"population":21281.0,"inception_year":null}
+{"entity_id":"Q1629","entity_label":"Zamboanga City","zh":"三宝颜","jp":"サンボアンガ","longitude":122.0761111111,"latitude":6.9041666667,"elevation":96.0,"area":1414.7,"population":20692.0,"inception_year":1635.0}
+{"entity_id":"Q1630","entity_label":"Altona","zh":"阿尔托纳区","jp":"ハンブルク＝アルトナ","longitude":9.9333,"latitude":53.55,"elevation":34.0,"area":78.3,"population":261213.0,"inception_year":1535.0}
+{"entity_id":"Q1632616","entity_label":"Počátky","zh":"波恰特基","jp":"ポチャートキー","longitude":15.2402445335,"latitude":49.2602583162,"elevation":620.0,"area":30.83649,"population":2568.0,"inception_year":null}
+{"entity_id":"Q16337","entity_label":"Novi Ligure","zh":"诺维利古雷","jp":"ノーヴィ・リーグレ","longitude":8.7855555556,"latitude":44.7591666667,"elevation":197.0,"area":55.2,"population":28343.0,"inception_year":null}
+{"entity_id":"Q16551","entity_label":"Vermont","zh":"佛蒙特州","jp":"バーモント州","longitude":-72.7,"latitude":44.0,"elevation":305.0,"area":24923.0,"population":625741.0,"inception_year":1791.0}
+{"entity_id":"Q16553","entity_label":"San Jose","zh":"聖荷西","jp":"サンノゼ","longitude":-121.8727777778,"latitude":37.3041666667,"elevation":25.0,"area":466.109267,"population":1000536.0,"inception_year":1777.0}
+{"entity_id":"Q16554","entity_label":"Denver","zh":"丹佛","jp":"デンバー","longitude":-104.9847222222,"latitude":39.7391666667,"elevation":1609.0,"area":401.359761,"population":603421.0,"inception_year":1858.0}
+{"entity_id":"Q16563","entity_label":"Memphis","zh":"孟菲斯","jp":"メンフィス","longitude":-89.9711111111,"latitude":35.1175,"elevation":103.0,"area":845.184288,"population":646889.0,"inception_year":1819.0}
+{"entity_id":"Q16572","entity_label":"Guangzhou","zh":"广州市","jp":"広州市","longitude":113.26,"latitude":23.13,"elevation":21.0,"area":7248.86,"population":13080500.0,"inception_year":null}
+{"entity_id":"Q166282","entity_label":"Alghero","zh":"阿尔盖罗","jp":"アルゲーロ","longitude":8.315,"latitude":40.56,"elevation":7.0,"area":225.0,"population":43964.0,"inception_year":null}
+{"entity_id":"Q16641","entity_label":"American Samoa","zh":"美屬薩摩亞","jp":"アメリカ領サモア","longitude":-170.7075,"latitude":-14.295833,"elevation":765.0,"area":199.0,"population":20012.0,"inception_year":1899.0}
+{"entity_id":"Q166919","entity_label":"Thessaly","zh":"色萨利","jp":"テッサリア","longitude":22.2,"latitude":39.6,"elevation":95.0,"area":14036.64,"population":722065.0,"inception_year":null}
+{"entity_id":"Q168888","entity_label":"Maceió","zh":"马塞约","jp":"マセイオ","longitude":-35.735,"latitude":-9.6658333333,"elevation":7.0,"area":503.072,"population":1029129.0,"inception_year":1815.0}
+{"entity_id":"Q170287","entity_label":"Subotica","zh":"苏博蒂察","jp":"スボティツァ","longitude":19.67,"latitude":46.0983333333,"elevation":109.0,"area":290.0,"population":105681.0,"inception_year":null}
+{"entity_id":"Q170507","entity_label":"Nanterre","zh":"楠泰尔","jp":"ナンテール","longitude":2.2036111111,"latitude":48.8905555556,"elevation":30.0,"area":12.19,"population":93509.0,"inception_year":null}
+{"entity_id":"Q170513","entity_label":"Taganrog","zh":"塔甘羅格","jp":"タガンログ","longitude":38.9,"latitude":47.2333333333,"elevation":30.0,"area":95.0,"population":7400.0,"inception_year":1698.0}
+{"entity_id":"Q170666","entity_label":"Kharkiv Oblast","zh":"哈爾科夫州","jp":"ハルキウ州","longitude":36.43,"latitude":49.59,"elevation":236.0,"area":31415.0,"population":2701200.0,"inception_year":1932.0}
+{"entity_id":"Q17151","entity_label":"Thessaloniki","zh":"塞萨洛尼基","jp":"テッサロニキ","longitude":22.9355555556,"latitude":40.6402777778,"elevation":6.0,"area":19.307,"population":157889.0,"inception_year":-315.0}
+{"entity_id":"Q171545","entity_label":"Belfort","zh":"贝尔福","jp":"ベルフォール","longitude":6.8627777778,"latitude":47.6375,"elevation":358.0,"area":17.1,"population":49519.0,"inception_year":null}
+{"entity_id":"Q171617","entity_label":"Campinas","zh":"坎皮纳斯","jp":"カンピーナス","longitude":-47.0572944444,"latitude":-22.9009138889,"elevation":685.0,"area":795.667,"population":969396.0,"inception_year":1774.0}
+{"entity_id":"Q171639","entity_label":"Ashdod","zh":"阿什杜德","jp":"アシュドッド","longitude":34.6502777778,"latitude":31.7977777778,"elevation":24.0,"area":47.242,"population":221591.0,"inception_year":1956.0}
+{"entity_id":"Q1718","entity_label":"Düsseldorf","zh":"杜塞爾多夫","jp":"デュッセルドルフ","longitude":6.7766666667,"latitude":51.2255555556,"elevation":38.0,"area":217.41,"population":603210.0,"inception_year":null}
+{"entity_id":"Q17182","entity_label":"Parañaque","zh":"帕拉尼亚克","jp":"パラニャーケ","longitude":120.9915,"latitude":14.5008,"elevation":11.0,"area":46.57,"population":6507.0,"inception_year":1572.0}
+{"entity_id":"Q17189","entity_label":"Pasay","zh":"帕赛","jp":"パサイ","longitude":120.995,"latitude":14.5438888889,"elevation":21.0,"area":13.97,"population":8201.0,"inception_year":1863.0}
+{"entity_id":"Q1719466","entity_label":"Panevėžys","zh":"帕內韋日斯","jp":"パネヴェジース","longitude":24.3638888889,"latitude":55.725,"elevation":61.0,"area":54.0,"population":800.0,"inception_year":1503.0}
+{"entity_id":"Q172","entity_label":"Toronto","zh":"多伦多","jp":"トロント","longitude":-79.3866666667,"latitude":43.6702777778,"elevation":76.0,"area":630.21,"population":44821.0,"inception_year":1750.0}
+{"entity_id":"Q173096","entity_label":"Euboea","zh":"埃维亚岛","jp":"エヴィア島","longitude":24.0,"latitude":38.5,"elevation":1743.0,"area":3670.0,"population":191206.0,"inception_year":null}
+{"entity_id":"Q1733","entity_label":"Magdeburg","zh":"马格德堡","jp":"マクデブルク","longitude":11.6399609,"latitude":52.1315889,"elevation":64.0,"area":200950000.0,"population":22676.0,"inception_year":null}
+{"entity_id":"Q173591","entity_label":"Arad","zh":"阿拉德","jp":"アラド","longitude":21.3166666667,"latitude":46.1666666667,"elevation":117.0,"area":116.5,"population":159074.0,"inception_year":null}
+{"entity_id":"Q174019","entity_label":"Béziers","zh":"貝濟耶","jp":"ベジエ","longitude":3.2161111111,"latitude":43.3433333333,"elevation":17.0,"area":95.48,"population":74811.0,"inception_year":null}
+{"entity_id":"Q174251","entity_label":"Châteauroux","zh":"沙托鲁","jp":"シャトールー","longitude":1.6902777778,"latitude":46.8097222222,"elevation":154.0,"area":25.54,"population":45209.0,"inception_year":null}
+{"entity_id":"Q1773","entity_label":"Riga","zh":"里加","jp":"リガ","longitude":24.1069444444,"latitude":56.9475,"elevation":6.0,"area":303.7782,"population":701977.0,"inception_year":1201.0}
+{"entity_id":"Q177741","entity_label":"Sutri","zh":"苏特里","jp":"ストリ","longitude":12.2158333333,"latitude":42.2477777778,"elevation":291.0,"area":60.94,"population":6681.0,"inception_year":null}
+{"entity_id":"Q1780","entity_label":"Bratislava","zh":"布拉迪斯拉发","jp":"ブラチスラヴァ","longitude":17.1127777778,"latitude":48.1447222222,"elevation":152.0,"area":367.6,"population":417389.0,"inception_year":907.0}
+{"entity_id":"Q17839","entity_label":"Nizza Monferrato","zh":"尼扎蒙费拉托","jp":"ニッツァ・モンフェッラート","longitude":8.355,"latitude":44.7747222222,"elevation":138.0,"area":30.36,"population":10369.0,"inception_year":null}
+{"entity_id":"Q17856","entity_label":"Ballarat","zh":"巴拉腊特","jp":"バララット","longitude":143.8475,"latitude":-37.5608333333,"elevation":435.0,"area":113.7,"population":103815.0,"inception_year":1838.0}
+{"entity_id":"Q178663","entity_label":"Meknes","zh":"梅克内斯","jp":"メクネス","longitude":-5.55,"latitude":33.8833333333,"elevation":535.0,"area":370.0,"population":393791.0,"inception_year":null}
+{"entity_id":"Q179029","entity_label":"Sabah","zh":"沙巴州","jp":"サバ州","longitude":117.0,"latitude":5.25,"elevation":4095.0,"area":76115.0,"population":653604.0,"inception_year":1963.0}
+{"entity_id":"Q179418","entity_label":"Saint-Dizier-la-Tour","zh":"圣迪济耶拉图尔","jp":null,"longitude":2.1533333333,"latitude":46.1461111111,"elevation":444.0,"area":16.99,"population":212.0,"inception_year":null}
+{"entity_id":"Q17943","entity_label":"Arlington","zh":"阿灵顿","jp":"アーリントン","longitude":-97.122839,"latitude":32.705033,"elevation":184.0,"area":257.883121,"population":365438.0,"inception_year":1876.0}
+{"entity_id":"Q1796771","entity_label":"Köthen","zh":"克滕","jp":"ケーテン","longitude":11.9736111111,"latitude":51.7511111111,"elevation":80.0,"area":78.0,"population":26384.0,"inception_year":null}
+{"entity_id":"Q179833","entity_label":"Sumgait","zh":"苏姆盖特","jp":"スムガイト","longitude":49.67,"latitude":40.5961111111,"elevation":26.0,"area":143.0,"population":298000.0,"inception_year":1949.0}
+{"entity_id":"Q179999","entity_label":"Tarquinia","zh":"塔尔奎尼亚","jp":"タルクイーニア","longitude":11.7561111111,"latitude":42.2491666667,"elevation":140.0,"area":279.34,"population":16383.0,"inception_year":null}
+{"entity_id":"Q180078","entity_label":"Kermanshah","zh":"克尔曼沙阿","jp":"ケルマーンシャー","longitude":47.0686111111,"latitude":34.3166666667,"elevation":1350.0,"area":97.0,"population":945651.0,"inception_year":null}
+{"entity_id":"Q180209","entity_label":"Isles of Scilly","zh":"锡利群岛","jp":"シリー諸島","longitude":-6.32278,"latitude":49.9361,"elevation":51.0,"area":16.3376,"population":2300.0,"inception_year":null}
+{"entity_id":"Q180379","entity_label":"Rēzekne","zh":"雷澤克內","jp":"レーゼクネ","longitude":27.3308333333,"latitude":56.5066666667,"elevation":158.2,"area":17.511888,"population":26481.0,"inception_year":1773.0}
+{"entity_id":"Q180918","entity_label":"Paphos","zh":"帕福斯","jp":"パフォス","longitude":32.42651039,"latitude":34.77612852,"elevation":72.0,"area":18.09,"population":35961.0,"inception_year":-300.0}
+{"entity_id":"Q181276","entity_label":"Szolnok","zh":"索尔诺克","jp":"ソルノク","longitude":20.1763888889,"latitude":47.1747222222,"elevation":68.0,"area":18724.0,"population":73193.0,"inception_year":null}
+{"entity_id":"Q1813","entity_label":"Saint-Tropez","zh":"圣特罗佩","jp":"サン＝トロペ","longitude":6.6386111111,"latitude":43.2697222222,"elevation":7.0,"area":11.18,"population":4402.0,"inception_year":null}
+{"entity_id":"Q181306","entity_label":"Digne-les-Bains","zh":"迪涅莱班","jp":"ディーニュ＝レ＝バン","longitude":6.2355555556,"latitude":44.0925,"elevation":608.0,"area":117.07,"population":16512.0,"inception_year":null}
+{"entity_id":"Q181359","entity_label":"Talavera de la Reina","zh":"塔拉韦拉德拉雷纳","jp":"タラベラ・デ・ラ・レイナ","longitude":-4.8333333333,"latitude":39.9666666667,"elevation":373.0,"area":157.0,"population":88548.0,"inception_year":null}
+{"entity_id":"Q181962","entity_label":"Augusta","zh":"奥古斯塔","jp":"オーガスタ","longitude":-81.975,"latitude":33.47,"elevation":45.0,"area":794.242385,"population":196741.0,"inception_year":1736.0}
+{"entity_id":"Q182428","entity_label":"Silistra","zh":"錫利斯特拉","jp":"シリストラ","longitude":27.265381,"latitude":44.109238,"elevation":6.0,"area":27.159,"population":42651.0,"inception_year":null}
+{"entity_id":"Q182716","entity_label":"Hille","zh":"希莱","jp":"ヒレ","longitude":8.75,"latitude":52.3330555556,"elevation":52.0,"area":102.99,"population":15620.0,"inception_year":null}
+{"entity_id":"Q1828035","entity_label":"Lisburn","zh":"利斯本","jp":"リスバーン","longitude":-6.0333333333,"latitude":54.5166666667,"elevation":3.0,"area":447.0,"population":71465.0,"inception_year":null}
+{"entity_id":"Q183199","entity_label":"Ioannina","zh":"约阿尼纳","jp":"ヨアニナ","longitude":20.8522222222,"latitude":39.6636111111,"elevation":490.0,"area":403.0,"population":64896.0,"inception_year":null}
+{"entity_id":"Q183298","entity_label":"Ibadan","zh":"伊巴丹","jp":"イバダン","longitude":3.9166666667,"latitude":7.3963888889,"elevation":230.0,"area":3080.0,"population":2550593.0,"inception_year":1829.0}
+{"entity_id":"Q184116","entity_label":"Gary","zh":"加里","jp":"ゲーリー","longitude":-87.3455555556,"latitude":41.5808333333,"elevation":180.0,"area":148.173129,"population":15802.0,"inception_year":1906.0}
+{"entity_id":"Q184359","entity_label":"Le Puy-en-Velay","zh":"勒皮","jp":"ル・ピュイ＝アン＝ヴレ","longitude":3.885,"latitude":45.0433333333,"elevation":630.0,"area":16.79,"population":18619.0,"inception_year":null}
+{"entity_id":"Q184587","entity_label":"Grand Rapids","zh":"大急流城","jp":"グランド・ラピッズ","longitude":-85.6677777778,"latitude":42.9633333333,"elevation":195.0,"area":117.355557,"population":2686.0,"inception_year":1826.0}
+{"entity_id":"Q185114","entity_label":"Targovishte","zh":"特爾戈維什特","jp":"トゥルゴヴィシテ","longitude":26.571855,"latitude":43.241447,"elevation":170.0,"area":87.427,"population":45535.0,"inception_year":null}
+{"entity_id":"Q185345","entity_label":"Poti","zh":"波蒂","jp":"ポティ","longitude":41.6666666667,"latitude":42.15,"elevation":0.0,"area":65.8,"population":41465.0,"inception_year":601.0}
+{"entity_id":"Q185582","entity_label":"Knoxville","zh":"諾克斯維爾","jp":"ノックスビル","longitude":-83.9233333333,"latitude":35.9616666667,"elevation":270.0,"area":269.798769,"population":178874.0,"inception_year":1786.0}
+{"entity_id":"Q1861","entity_label":"Bangkok","zh":"曼谷","jp":"バンコク","longitude":100.5166666667,"latitude":13.75,"elevation":2.0,"area":1568.737,"population":8280925.0,"inception_year":1782.0}
+{"entity_id":"Q187205","entity_label":"Bistrița","zh":"比斯特里察","jp":"ビストリツァ","longitude":24.4833333333,"latitude":47.1333333333,"elevation":356.0,"area":145.47,"population":75076.0,"inception_year":1264.0}
+{"entity_id":"Q1875","entity_label":"Arkhangelsk Oblast","zh":"阿尔汉格尔斯克州","jp":"アルハンゲリスク州","longitude":43.0,"latitude":63.5,"elevation":77.0,"area":587400.0,"population":1129908.0,"inception_year":1937.0}
+{"entity_id":"Q187572","entity_label":"Zell am See","zh":"滨湖采尔","jp":"ツェル・アム・ゼー","longitude":12.7980555556,"latitude":47.3233333333,"elevation":770.0,"area":55.17,"population":9762.0,"inception_year":null}
+{"entity_id":"Q187945","entity_label":"Piatra Neamț","zh":"皮亞特拉-尼亞姆茨","jp":"ピアトラ・ネアムツ","longitude":26.3708333333,"latitude":46.9275,"elevation":345.0,"area":77.4,"population":85055.0,"inception_year":null}
+{"entity_id":"Q1880","entity_label":"Concepción","zh":"康塞普西翁","jp":"コンセプシオン","longitude":-73.0502777778,"latitude":-36.8269444444,"elevation":12.0,"area":42.58,"population":217537.0,"inception_year":1550.0}
+{"entity_id":"Q188220","entity_label":"Rheintal Constituency","zh":"莱茵河谷选区","jp":null,"longitude":9.48333,"latitude":47.4667,"elevation":412.0,"area":138.37,"population":63684.0,"inception_year":null}
+{"entity_id":"Q188336","entity_label":"Safed","zh":"采法特","jp":"ツファット","longitude":35.4983333333,"latitude":32.9658333333,"elevation":900.0,"area":29.248,"population":33358.0,"inception_year":null}
+{"entity_id":"Q188373","entity_label":"South Bohemian Region","zh":"南捷克州","jp":"南ボヘミア州","longitude":14.6666666667,"latitude":49.0833333333,"elevation":479.0,"area":10057.98,"population":637834.0,"inception_year":2000.0}
+{"entity_id":"Q188705","entity_label":"Maui","zh":"茂宜島","jp":"マウイ","longitude":-156.268158,"latitude":20.770239,"elevation":10023.0,"area":1883.0,"population":144444.0,"inception_year":null}
+{"entity_id":"Q1890","entity_label":"Bengkulu","zh":"明古魯省","jp":"ブンクル州","longitude":102.25,"latitude":-3.8,"elevation":100.0,"area":19788.7,"population":1828291.0,"inception_year":1968.0}
+{"entity_id":"Q189059","entity_label":"Mytilene","zh":"米蒂利尼","jp":"ミティリーニ","longitude":26.5536,"latitude":39.1047,"elevation":8.0,"area":107.46,"population":31714.0,"inception_year":null}
+{"entity_id":"Q1897","entity_label":"Cagliari","zh":"卡利亞里","jp":"カリャリ","longitude":9.1166666667,"latitude":39.2166666667,"elevation":4.0,"area":85.45,"population":154411.0,"inception_year":null}
+{"entity_id":"Q189822","entity_label":"Mogilev Region","zh":"莫吉廖夫州","jp":"マヒリョウ州","longitude":30.3863,"latitude":53.7254,"elevation":191.0,"area":29000.0,"population":1067645.0,"inception_year":1938.0}
+{"entity_id":"Q190002","entity_label":"Sligo","zh":"斯莱戈","jp":"スライゴ","longitude":-8.4833,"latitude":54.2667,"elevation":13.0,"area":30.86,"population":19452.0,"inception_year":null}
+{"entity_id":"Q190021","entity_label":"Townsville","zh":"汤斯维尔","jp":"タウンズビル","longitude":146.8158333333,"latitude":-19.2622222222,"elevation":6.0,"area":140.2,"population":178649.0,"inception_year":1865.0}
+{"entity_id":"Q190499","entity_label":"Severodvinsk","zh":"北德文斯克","jp":"セヴェロドヴィンスク","longitude":39.85,"latitude":64.5666666667,"elevation":7.0,"area":1200.0,"population":21000.0,"inception_year":1936.0}
+{"entity_id":"Q190514","entity_label":"Cagli","zh":"卡利","jp":"カーリ","longitude":12.6473,"latitude":43.547,"elevation":276.0,"area":226.46,"population":8652.0,"inception_year":null}
+{"entity_id":"Q191061","entity_label":"Grodno Region","zh":"格羅德諾州","jp":"フロドナ州","longitude":25.3333333333,"latitude":53.75,"elevation":114.0,"area":25000.0,"population":1050125.0,"inception_year":1944.0}
+{"entity_id":"Q191091","entity_label":"Karlovy Vary Region","zh":"卡羅維發利州","jp":"カルロヴィ・ヴァリ州","longitude":12.7,"latitude":50.2,"elevation":447.0,"area":3310.36,"population":297804.0,"inception_year":2000.0}
+{"entity_id":"Q192176","entity_label":"Bender","zh":"賓傑里","jp":"ベンデル","longitude":29.4833333333,"latitude":46.8333333333,"elevation":15.0,"area":97.29,"population":91882.0,"inception_year":1408.0}
+{"entity_id":"Q192508","entity_label":"Bergen op Zoom","zh":"貝亨奧普佐姆","jp":"ベルヘン・オプ・ゾーム","longitude":4.3,"latitude":51.5,"elevation":10.0,"area":93.13,"population":66445.0,"inception_year":null}
+{"entity_id":"Q192697","entity_label":"South Moravian Region","zh":"南摩拉維亞州","jp":"南モラヴィア州","longitude":16.6,"latitude":49.1,"elevation":212.0,"area":7195.0,"population":1175023.0,"inception_year":2000.0}
+{"entity_id":"Q19272","entity_label":"Cava de' Tirreni","zh":"卡瓦-德蒂雷尼","jp":"カーヴァ・デ・ティッレーニ","longitude":14.7055555556,"latitude":40.7008333333,"elevation":180.0,"area":36.53,"population":53489.0,"inception_year":null}
+{"entity_id":"Q1928342","entity_label":"Middletown","zh":"米德爾敦","jp":"ミドルタウン","longitude":-91.2602777778,"latitude":40.8280555556,"elevation":220.0,"area":1.577513,"population":318.0,"inception_year":null}
+{"entity_id":"Q1930","entity_label":"Ottawa","zh":"渥太華","jp":"オタワ","longitude":-75.695,"latitude":45.4247222222,"elevation":70.0,"area":2778.64,"population":934243.0,"inception_year":1855.0}
+{"entity_id":"Q19300","entity_label":"Molfetta","zh":"莫爾費塔","jp":"モルフェッタ","longitude":16.6,"latitude":41.2,"elevation":8.0,"area":58.97,"population":77105.0,"inception_year":null}
+{"entity_id":"Q193226","entity_label":"Sarandë","zh":"萨兰达","jp":"サランダ","longitude":20.01,"latitude":39.875,"elevation":0.0,"area":58.96,"population":41000.0,"inception_year":null}
+{"entity_id":"Q193719","entity_label":"Cheb","zh":"海布","jp":"ヘプ","longitude":12.3739955884,"latitude":50.0797591652,"elevation":459.0,"area":96.353174,"population":32617.0,"inception_year":1179.0}
+{"entity_id":"Q193809","entity_label":"Aigues-Mortes","zh":"艾格莫尔特","jp":"エーグ＝モルト","longitude":4.1925,"latitude":43.5666666667,"elevation":3.0,"area":57.78,"population":8450.0,"inception_year":null}
+{"entity_id":"Q193819","entity_label":"Vincennes","zh":"万塞讷","jp":"ヴァンセンヌ","longitude":2.4391666667,"latitude":48.8477777778,"elevation":55.0,"area":1.91,"population":49695.0,"inception_year":null}
+{"entity_id":"Q193821","entity_label":"Saumur","zh":"索米尔","jp":"ソミュール","longitude":-0.0780555556,"latitude":47.2591666667,"elevation":30.0,"area":66.25,"population":27413.0,"inception_year":null}
+{"entity_id":"Q193826","entity_label":"Douai","zh":"杜埃","jp":"ドゥエー","longitude":3.0791666667,"latitude":50.3708333333,"elevation":38.0,"area":16.88,"population":41189.0,"inception_year":null}
+{"entity_id":"Q193832","entity_label":"Cagnes-sur-Mer","zh":"滨海卡涅","jp":"カーニュ＝シュル＝メール","longitude":7.1483333333,"latitude":43.6636111111,"elevation":93.0,"area":17.95,"population":46940.0,"inception_year":null}
+{"entity_id":"Q193899","entity_label":"Fontenay-sous-Bois","zh":"豐特奈蘇布瓦","jp":"フォントネー＝スー＝ボワ","longitude":2.4772222222,"latitude":48.8516666667,"elevation":90.0,"area":5.58,"population":53124.0,"inception_year":null}
+{"entity_id":"Q193965","entity_label":"Kamianets-Podilskyi","zh":"卡缅涅茨-波多利斯基","jp":"カームヤネツィ＝ポジーリシクィイ","longitude":26.5805555556,"latitude":48.6805555556,"elevation":360.0,"area":27.871,"population":100462.0,"inception_year":1062.0}
+{"entity_id":"Q197053","entity_label":"Ayherre","zh":"阿耶尔","jp":null,"longitude":-1.2541666667,"latitude":43.3922222222,"elevation":86.0,"area":27.65,"population":1006.0,"inception_year":null}
+{"entity_id":"Q1976","entity_label":"Givors","zh":"日沃尔","jp":"ジボール","longitude":4.7688888889,"latitude":45.5905555556,"elevation":145.0,"area":17.34,"population":19574.0,"inception_year":null}
+{"entity_id":"Q1983986","entity_label":"Mula","zh":"穆拉","jp":"ムラ (スペイン)","longitude":-1.4906872,"latitude":38.0418669,"elevation":313.0,"area":633.38,"population":17057.0,"inception_year":null}
+{"entity_id":"Q199723","entity_label":"Balıkesir","zh":"巴勒克埃西爾","jp":"バルケスィル","longitude":27.8841666667,"latitude":39.6511111111,"elevation":70.0,"area":1454.0,"population":331788.0,"inception_year":null}
+{"entity_id":"Q199952","entity_label":"Taormina","zh":"陶尔米纳","jp":"タオルミーナ","longitude":15.28565,"latitude":37.85179,"elevation":204.0,"area":13.13,"population":10872.0,"inception_year":null}
+{"entity_id":"Q200017","entity_label":"Vijayawada","zh":"维杰亚瓦达","jp":"ヴィジャヤワーダ","longitude":80.6166666667,"latitude":16.5166666667,"elevation":23.0,"area":61880000.0,"population":1048240.0,"inception_year":null}
+{"entity_id":"Q200028","entity_label":"Hamilton","zh":"哈密尔顿","jp":"ハミルトン","longitude":175.2833333333,"latitude":-37.7833333333,"elevation":40.0,"area":110.8,"population":169300.0,"inception_year":null}
+{"entity_id":"Q200713","entity_label":"Aurangabad","zh":"奥兰加巴德","jp":"アウランガーバード","longitude":75.32,"latitude":19.88,"elevation":568.0,"area":219000000.0,"population":1371330.0,"inception_year":1592.0}
+{"entity_id":"Q201026","entity_label":"Kauai","zh":"考艾岛","jp":"カウアイ島","longitude":-159.4975,"latitude":22.07,"elevation":5243.0,"area":1435.0,"population":66921.0,"inception_year":null}
+{"entity_id":"Q2012050","entity_label":"Donetsk Oblast","zh":"顿涅茨克州","jp":"ドネツィク州","longitude":37.74,"latitude":48.14,"elevation":336.0,"area":26517.0,"population":4244000.0,"inception_year":1932.0}
+{"entity_id":"Q201348","entity_label":"Drancy","zh":"德朗西","jp":"ドランシー","longitude":2.445,"latitude":48.9233333333,"elevation":46.0,"area":7.76,"population":68241.0,"inception_year":null}
+{"entity_id":"Q2013767","entity_label":"Mitte","zh":"米特","jp":"ベルリン＝ミッテ","longitude":13.406667,"latitude":52.519444,"elevation":48.0,"area":10.69,"population":89757.0,"inception_year":null}
+{"entity_id":"Q201516","entity_label":"Miami Beach","zh":"迈阿密滩","jp":"マイアミ・ビーチ","longitude":-80.1325,"latitude":25.8138888889,"elevation":1.0,"area":39.414777,"population":87779.0,"inception_year":1915.0}
+{"entity_id":"Q201729","entity_label":"Sanok","zh":"萨诺克","jp":"サノク","longitude":22.2166666667,"latitude":49.55,"elevation":360.0,"area":38.41,"population":35546.0,"inception_year":null}
+{"entity_id":"Q201982","entity_label":"Clichy","zh":"克利希","jp":"クリシー","longitude":2.3055555556,"latitude":48.9036111111,"elevation":30.0,"area":3.08,"population":59255.0,"inception_year":null}
+{"entity_id":"Q203197","entity_label":"Kandy","zh":"康提","jp":"キャンディ","longitude":80.635,"latitude":7.2930555556,"elevation":500.0,"area":27.0,"population":161000.0,"inception_year":null}
+{"entity_id":"Q203298","entity_label":"Briançon","zh":"布里扬松","jp":"ブリアンソン","longitude":6.635,"latitude":44.8958333333,"elevation":1325.0,"area":28.07,"population":12190.0,"inception_year":null}
+{"entity_id":"Q203309","entity_label":"Vesoul","zh":"沃苏勒","jp":"ヴズール","longitude":6.1552777778,"latitude":47.6222222222,"elevation":220.0,"area":9.07,"population":15473.0,"inception_year":null}
+{"entity_id":"Q203344","entity_label":"Baja","zh":"包姚","jp":"バヤ","longitude":18.9536111111,"latitude":46.1833333333,"elevation":95.0,"area":177.61,"population":36224.0,"inception_year":null}
+{"entity_id":"Q20458","entity_label":"Gubbio","zh":"古比奥","jp":"グッビオ","longitude":12.5772674,"latitude":43.3517882,"elevation":522.0,"area":525.78,"population":32282.0,"inception_year":null}
+{"entity_id":"Q204905","entity_label":"Elefsina","zh":"埃莱夫西纳","jp":"エレウシス","longitude":23.54527778,"latitude":38.04138889,"elevation":5.0,"area":18.455,"population":24971.0,"inception_year":null}
+{"entity_id":"Q20494","entity_label":"Norcia","zh":"诺尔恰","jp":"ノルチャ","longitude":13.0938888889,"latitude":42.7933333333,"elevation":604.0,"area":275.58,"population":4888.0,"inception_year":null}
+{"entity_id":"Q204979","entity_label":"Vézelay","zh":"韦兹莱","jp":"ヴェズレー","longitude":3.7458333333,"latitude":47.4658333333,"elevation":290.0,"area":21.83,"population":434.0,"inception_year":null}
+{"entity_id":"Q2051","entity_label":"Jambi","zh":"占碑省","jp":"ジャンビ州","longitude":103.6166666667,"latitude":-1.5833333333,"elevation":69.0,"area":50058.16,"population":3548228.0,"inception_year":1957.0}
+{"entity_id":"Q205116","entity_label":"Amboise","zh":"昂布瓦斯","jp":"アンボワーズ","longitude":0.9825,"latitude":47.4113888889,"elevation":52.0,"area":40.65,"population":13246.0,"inception_year":null}
+{"entity_id":"Q205576","entity_label":"Châtellerault","zh":"沙泰勒罗","jp":"シャテルロー","longitude":0.5452777778,"latitude":46.8169444444,"elevation":60.0,"area":51.93,"population":31262.0,"inception_year":null}
+{"entity_id":"Q205632","entity_label":"Aubervilliers","zh":"欧贝维利耶","jp":"オーベルヴィリエ","longitude":2.3825,"latitude":48.9111111111,"elevation":38.0,"area":5.76,"population":77452.0,"inception_year":null}
+{"entity_id":"Q205648","entity_label":"Granada","zh":"格拉纳达","jp":"グラナダ","longitude":-85.9535916667,"latitude":11.93035,"elevation":73.0,"area":592.1,"population":105171.0,"inception_year":1524.0}
+{"entity_id":"Q206687","entity_label":"Nelson","zh":"纳尔逊","jp":"ネルソン","longitude":173.238056,"latitude":-41.293056,"elevation":0.0,"area":445.0,"population":46437.0,"inception_year":1841.0}
+{"entity_id":"Q207083","entity_label":"Castellane","zh":"卡斯泰拉讷","jp":"カステラーヌ","longitude":6.5133333333,"latitude":43.8466666667,"elevation":639.0,"area":117.79,"population":1549.0,"inception_year":null}
+{"entity_id":"Q20714","entity_label":"Suwon","zh":"水原市","jp":"水原市","longitude":127.01,"latitude":37.2858333333,"elevation":66.0,"area":121.1,"population":1234300.0,"inception_year":null}
+{"entity_id":"Q207253","entity_label":"Mantes-la-Jolie","zh":"芒特拉若利","jp":"マント＝ラ＝ジョリー","longitude":1.7166666667,"latitude":48.9905555556,"elevation":34.0,"area":9.38,"population":45052.0,"inception_year":1930.0}
+{"entity_id":"Q208313","entity_label":"Le Blanc-Mesnil","zh":"勒布朗梅尼勒","jp":"ル・ブラン＝メニル","longitude":2.4611111111,"latitude":48.9386111111,"elevation":40.0,"area":8.05,"population":52797.0,"inception_year":null}
+{"entity_id":"Q208319","entity_label":"Hydra","zh":"伊茲拉島","jp":"イドラ島","longitude":23.4725,"latitude":37.335,"elevation":593.0,"area":49.586,"population":1966.0,"inception_year":null}
+{"entity_id":"Q208407","entity_label":"Oloron-Sainte-Marie","zh":"奥洛龙-圣玛丽","jp":"オロロン＝サント＝マリー","longitude":-0.6066666667,"latitude":43.1941666667,"elevation":220.0,"area":68.31,"population":10794.0,"inception_year":1858.0}
+{"entity_id":"Q208445","entity_label":"Vallejo","zh":"瓦列霍","jp":"ヴァレーホ","longitude":-122.256638,"latitude":38.104088,"elevation":69.0,"area":128.309986,"population":5987.0,"inception_year":1851.0}
+{"entity_id":"Q208499","entity_label":"Uman","zh":"乌曼","jp":"ウーマニ","longitude":30.2166666667,"latitude":48.75,"elevation":166.0,"area":41.0,"population":86900.0,"inception_year":1616.0}
+{"entity_id":"Q208609","entity_label":"Orsha","zh":"奥尔沙","jp":"ヴォルシャ","longitude":30.4258333333,"latitude":54.5091666667,"elevation":192.0,"area":38.9,"population":122200.0,"inception_year":1067.0}
+{"entity_id":"Q209093","entity_label":"Bar-sur-Aube","zh":"奥布河畔巴尔","jp":"バール＝シュル＝オーブ","longitude":4.7063888889,"latitude":48.2330555556,"elevation":166.0,"area":16.27,"population":5080.0,"inception_year":null}
+{"entity_id":"Q209338","entity_label":"Oxnard","zh":"奥克斯纳德","jp":"オックスナード","longitude":-119.1825,"latitude":34.1913888889,"elevation":52.0,"area":101.547739,"population":2555.0,"inception_year":null}
+{"entity_id":"Q2103","entity_label":"Bochum","zh":"波鸿","jp":"ボーフム","longitude":7.2166666667,"latitude":51.4833333333,"elevation":94.0,"area":145.66,"population":361734.0,"inception_year":null}
+{"entity_id":"Q2107","entity_label":"Wuppertal","zh":"伍珀塔尔","jp":"ヴッパータール","longitude":7.1833333333,"latitude":51.2666666667,"elevation":160.0,"area":168.41,"population":345425.0,"inception_year":1929.0}
+{"entity_id":"Q2110","entity_label":"Lampung","zh":"楠榜省","jp":"ランプン州","longitude":105.2666666667,"latitude":-5.45,"elevation":58.0,"area":35376.0,"population":7972246.0,"inception_year":1964.0}
+{"entity_id":"Q2112","entity_label":"Bielefeld","zh":"比勒费尔德","jp":"ビーレフェルト","longitude":8.5333333333,"latitude":52.0166666667,"elevation":118.0,"area":258.82,"population":328864.0,"inception_year":1214.0}
+{"entity_id":"Q211243","entity_label":"Yinchuan","zh":"銀川市","jp":"銀川市","longitude":106.225,"latitude":38.485,"elevation":1100.0,"area":6942.86,"population":1993088.0,"inception_year":null}
+{"entity_id":"Q2115061","entity_label":"Middletown","zh":"米德尔敦","jp":"ミドルタウン","longitude":-85.53083,"latitude":38.24333,"elevation":221.0,"area":13.459597,"population":7218.0,"inception_year":null}
+{"entity_id":"Q211593","entity_label":"Eu","zh":"厄镇","jp":"ウー","longitude":1.4197222222,"latitude":50.0472222222,"elevation":17.0,"area":17.93,"population":7189.0,"inception_year":null}
+{"entity_id":"Q21179","entity_label":"Sønderborg","zh":"森讷堡","jp":"スナボー","longitude":9.7866666667,"latitude":54.9113888889,"elevation":17.0,"area":13.4,"population":27595.0,"inception_year":null}
+{"entity_id":"Q2119","entity_label":"Mannheim","zh":"曼海姆","jp":"マンハイム","longitude":8.4661111111,"latitude":49.4877777778,"elevation":97.0,"area":144.94,"population":305780.0,"inception_year":null}
+{"entity_id":"Q212856","entity_label":"Wadowice","zh":"瓦多維采","jp":"ヴァドヴィツェ","longitude":19.5,"latitude":49.8833333333,"elevation":450.0,"area":12.98,"population":17905.0,"inception_year":null}
+{"entity_id":"Q213246","entity_label":"Alphen aan den Rijn","zh":"莱茵河畔阿尔芬","jp":"アルフェン・アン・デン・ライン","longitude":4.65,"latitude":52.1333333333,"elevation":2.0,"area":57.68,"population":107963.0,"inception_year":null}
+{"entity_id":"Q213501","entity_label":"Villefranche-de-Rouergue","zh":"鲁埃格自由城","jp":"ヴィルフランシュ＝ド＝ルエルグ","longitude":2.0341666667,"latitude":44.3525,"elevation":290.0,"area":45.85,"population":11909.0,"inception_year":null}
+{"entity_id":"Q2138","entity_label":"Fredericton","zh":"弗雷德里克頓","jp":"フレデリクトン","longitude":-66.6666666667,"latitude":45.95,"elevation":20.0,"area":130680000.0,"population":56224.0,"inception_year":1785.0}
+{"entity_id":"Q213898","entity_label":"Preveza","zh":"普雷韋扎","jp":"プレヴェザ県","longitude":20.7516666667,"latitude":38.9575,"elevation":3.0,"area":668.0,"population":16894.0,"inception_year":null}
+{"entity_id":"Q214701","entity_label":"Manciano","zh":"曼恰诺","jp":"マンチャーノ","longitude":11.515,"latitude":42.5875,"elevation":444.0,"area":372.51,"population":7326.0,"inception_year":null}
+{"entity_id":"Q214945","entity_label":"Pápa","zh":"帕波","jp":"パーパ","longitude":17.4658333333,"latitude":47.3305555556,"elevation":135.0,"area":91.47,"population":31528.0,"inception_year":null}
+{"entity_id":"Q216479","entity_label":"Barga","zh":"巴尔加","jp":"バルガ","longitude":10.4816666667,"latitude":44.075,"elevation":410.0,"area":66.47,"population":10034.0,"inception_year":null}
+{"entity_id":"Q216844","entity_label":"Les Ulis","zh":"莱叙利斯","jp":"レ・ジュリス","longitude":2.1675,"latitude":48.6822222222,"elevation":155.0,"area":5.18,"population":24914.0,"inception_year":1977.0}
+{"entity_id":"Q2170","entity_label":"Biobío Region","zh":"比奥比奥大区","jp":"ビオビオ州","longitude":-73.0630555556,"latitude":-36.7727777778,"elevation":119.0,"area":23890.2,"population":1556805.0,"inception_year":null}
+{"entity_id":"Q217432","entity_label":"Port Harcourt","zh":"哈科特港","jp":"ポートハーコート","longitude":7.0,"latitude":4.75,"elevation":18.0,"area":360.0,"population":3325000.0,"inception_year":1912.0}
+{"entity_id":"Q220121","entity_label":"Montana","zh":"蒙塔納","jp":"モンタナ","longitude":23.224242,"latitude":43.405487,"elevation":135.0,"area":69235000.0,"population":49597.0,"inception_year":null}
+{"entity_id":"Q221051","entity_label":"Xalapa","zh":"哈拉帕","jp":"ハラパ","longitude":-96.91589,"latitude":19.53124,"elevation":1460.0,"area":118.45,"population":424755.0,"inception_year":1791.0}
+{"entity_id":"Q2214","entity_label":"Pskov","zh":"普斯科夫","jp":"プスコフ","longitude":28.3333333333,"latitude":57.8166666667,"elevation":45.0,"area":96.0,"population":203279.0,"inception_year":903.0}
+{"entity_id":"Q221749","entity_label":"Torrevieja","zh":"托雷维耶哈","jp":"トレビエハ","longitude":-0.6833333333,"latitude":37.9777777778,"elevation":7.0,"area":71.44,"population":105205.0,"inception_year":null}
+{"entity_id":"Q22397","entity_label":"Vigy","zh":"维日","jp":null,"longitude":6.2975,"latitude":49.2038888889,"elevation":213.0,"area":17.07,"population":1593.0,"inception_year":null}
+{"entity_id":"Q225334","entity_label":"Versmold","zh":"费尔斯莫尔德","jp":"フェルスモルト","longitude":8.15,"latitude":52.0436111111,"elevation":70.0,"area":84.81,"population":21472.0,"inception_year":null}
+{"entity_id":"Q22730","entity_label":"Haguenau","zh":"阿格诺","jp":"アグノー","longitude":7.7877777778,"latitude":48.8166666667,"elevation":150.0,"area":182.59,"population":34419.0,"inception_year":null}
+{"entity_id":"Q2280","entity_label":"Minsk","zh":"明斯克","jp":"ミンスク","longitude":27.561837,"latitude":53.902246,"elevation":280.0,"area":409.5,"population":1921800.0,"inception_year":1067.0}
+{"entity_id":"Q22901","entity_label":"Bad Dürkheim","zh":"巴特迪克海姆","jp":"バート・デュルクハイム","longitude":8.17236,"latitude":49.4618,"elevation":132.0,"area":102.0,"population":18499.0,"inception_year":null}
+{"entity_id":"Q229659","entity_label":"Zumaia","zh":"苏马亚","jp":"スマイア","longitude":-2.25,"latitude":43.283333,"elevation":20.0,"area":11.2,"population":9626.0,"inception_year":1347.0}
+{"entity_id":"Q230104","entity_label":"Nakhchivan","zh":"納希切萬","jp":"ナヒチェヴァン","longitude":45.4122222222,"latitude":39.2088888889,"elevation":873.0,"area":15.0,"population":74500.0,"inception_year":-1500.0}
+{"entity_id":"Q23042","entity_label":"Paterna","zh":"帕特尔纳","jp":"パテルナ","longitude":-0.4405555556,"latitude":39.5027777778,"elevation":70.0,"area":44.0,"population":67159.0,"inception_year":null}
+{"entity_id":"Q231318","entity_label":"Johor Bahru","zh":"新山","jp":"ジョホールバル","longitude":103.7611111111,"latitude":1.4555555556,"elevation":32.0,"area":373.18,"population":497097.0,"inception_year":1855.0}
+{"entity_id":"Q231554","entity_label":"La Ciotat","zh":"拉西奥塔","jp":"ラ・シオタ","longitude":5.6080555556,"latitude":43.1761111111,"elevation":61.0,"area":31.46,"population":33738.0,"inception_year":null}
+{"entity_id":"Q231765","entity_label":"Geelong","zh":"吉朗","jp":"ジーロング","longitude":144.35,"latitude":-38.15,"elevation":14.0,"area":1240.0,"population":184182.0,"inception_year":1838.0}
+{"entity_id":"Q23197","entity_label":"Nashville","zh":"纳什维尔","jp":"ナッシュヴィル","longitude":-86.7744444444,"latitude":36.1622222222,"elevation":182.0,"area":1367.25,"population":626681.0,"inception_year":1779.0}
+{"entity_id":"Q23311","entity_label":"City of London","zh":"倫敦市","jp":"シティ・オブ・ロンドン","longitude":-0.0930555556,"latitude":51.5155555556,"elevation":20.0,"area":2.904,"population":7375.0,"inception_year":null}
+{"entity_id":"Q234281","entity_label":"Saint-Raphaël","zh":"聖拉斐爾","jp":"サン＝ラファエル","longitude":6.7677777778,"latitude":43.4247222222,"elevation":10.0,"area":89.59,"population":34005.0,"inception_year":null}
+{"entity_id":"Q23482","entity_label":"Marseille","zh":"马赛","jp":"マルセイユ","longitude":5.3763888889,"latitude":43.2966666667,"elevation":6.0,"area":240.62,"population":855393.0,"inception_year":-600.0}
+{"entity_id":"Q235190","entity_label":"Manizales","zh":"馬尼薩萊斯","jp":"マニサレス","longitude":-75.51,"latitude":5.0675,"elevation":2200.0,"area":571.84,"population":454494.0,"inception_year":1849.0}
+{"entity_id":"Q23556","entity_label":"Atlanta","zh":"亚特兰大","jp":"アトランタ","longitude":-84.3902777778,"latitude":33.7569444444,"elevation":225.0,"area":347.996293,"population":447841.0,"inception_year":1845.0}
+{"entity_id":"Q23564","entity_label":"Podgorica","zh":"波德戈里察","jp":"ポドゴリツァ","longitude":19.2627777778,"latitude":42.4413888889,"elevation":49.0,"area":1205.0,"population":150977.0,"inception_year":null}
+{"entity_id":"Q2364878","entity_label":"Middletown","zh":"米德爾敦","jp":"ミドルタウン","longitude":-84.145,"latitude":42.9858333333,"elevation":227.0,"area":1.272093,"population":966.0,"inception_year":null}
+{"entity_id":"Q238039","entity_label":"Bourg-Saint-Maurice","zh":"圣莫里斯堡","jp":"ブール＝サン＝モーリス","longitude":6.7686111111,"latitude":45.6166666667,"elevation":744.0,"area":179.07,"population":7174.0,"inception_year":null}
+{"entity_id":"Q238205","entity_label":"Voiron","zh":"瓦龙","jp":"ヴォワロン","longitude":5.59,"latitude":45.3633333333,"elevation":290.0,"area":21.9,"population":19988.0,"inception_year":null}
+{"entity_id":"Q238429","entity_label":"Bezons","zh":"伯宗","jp":"ブゾン","longitude":2.2169444444,"latitude":48.9255555556,"elevation":41.0,"area":4.16,"population":27855.0,"inception_year":null}
+{"entity_id":"Q240363","entity_label":"Bourg-de-Péage","zh":"佩阿日堡","jp":"ブール＝ド＝ペアージュ","longitude":5.05,"latitude":45.0377777778,"elevation":135.0,"area":13.71,"population":10137.0,"inception_year":null}
+{"entity_id":"Q240798","entity_label":"Montigny-le-Bretonneux","zh":"蒙蒂尼勒布勒托讷","jp":"モンティニー＝ル＝ブルトンヌー","longitude":2.0325,"latitude":48.7705555556,"elevation":171.0,"area":11.65,"population":265.0,"inception_year":null}
+{"entity_id":"Q241021","entity_label":"Montrouge","zh":"蒙鲁日","jp":"モンルージュ","longitude":2.3211111111,"latitude":48.8163888889,"elevation":76.0,"area":2.07,"population":49656.0,"inception_year":null}
+{"entity_id":"Q241889","entity_label":"Waldsassen","zh":"瓦尔察森","jp":"ヴァルトザッセン","longitude":12.3,"latitude":50.0,"elevation":477.0,"area":66.54,"population":7894.0,"inception_year":null}
+{"entity_id":"Q242105","entity_label":"Castel Gandolfo","zh":"甘多尔福堡","jp":"カステル・ガンドルフォ","longitude":12.6519444444,"latitude":41.7469444444,"elevation":426.0,"area":14.19,"population":9005.0,"inception_year":null}
+{"entity_id":"Q2423","entity_label":"Yaroslavl","zh":"雅罗斯拉夫尔","jp":"ヤロスラヴリ","longitude":39.85,"latitude":57.6166666667,"elevation":100.0,"area":205.8,"population":591486.0,"inception_year":1010.0}
+{"entity_id":"Q242505","entity_label":"Cerveteri","zh":"切尔韦泰里","jp":"チェルヴェーテリ","longitude":12.105,"latitude":42.0075,"elevation":81.0,"area":134.32,"population":37759.0,"inception_year":null}
+{"entity_id":"Q242533","entity_label":"Civitavecchia","zh":"奇维塔韦基亚","jp":"チヴィタヴェッキア","longitude":11.8,"latitude":42.1,"elevation":13.0,"area":73.74,"population":52957.0,"inception_year":null}
+{"entity_id":"Q242783","entity_label":"Okazaki","zh":"岡崎市","jp":"岡崎市","longitude":137.1730277778,"latitude":34.9547222222,"elevation":150.0,"area":387200000.0,"population":373339.0,"inception_year":1916.0}
+{"entity_id":"Q243133","entity_label":"Palestrina","zh":"帕莱斯特里纳","jp":"パレストリーナ","longitude":12.9,"latitude":41.8333333333,"elevation":450.0,"area":47.02,"population":21716.0,"inception_year":null}
+{"entity_id":"Q245126","entity_label":"Siófok","zh":"希歐福克","jp":"シオーフォク","longitude":18.05,"latitude":46.9,"elevation":124.0,"area":124.66,"population":25441.0,"inception_year":null}
+{"entity_id":"Q2471","entity_label":"Sanaa","zh":"萨那","jp":"サヌア","longitude":44.2,"latitude":15.35,"elevation":2150.0,"area":3450.0,"population":2957000.0,"inception_year":null}
+{"entity_id":"Q24861","entity_label":"Albany","zh":"奥尔巴尼","jp":"オールバニ","longitude":-73.7666666667,"latitude":42.65,"elevation":43.0,"area":56.813795,"population":100104.0,"inception_year":1686.0}
+{"entity_id":"Q251065","entity_label":"Bad Aussee","zh":"巴特奧塞","jp":"バート・アウスゼー","longitude":13.7827777778,"latitude":47.61,"elevation":659.0,"area":82.03,"population":4771.0,"inception_year":null}
+{"entity_id":"Q25231","entity_label":"Svalbard","zh":"斯瓦尔巴","jp":"スヴァールバル諸島","longitude":15.86426,"latitude":78.15706,"elevation":1713.0,"area":61022.0,"population":2668.0,"inception_year":null}
+{"entity_id":"Q253538","entity_label":"Perry County","zh":"佩里县","jp":"ペリー郡","longitude":-87.2919444444,"latitude":32.6358333333,"elevation":84.0,"area":1875.0,"population":10591.0,"inception_year":1819.0}
+{"entity_id":"Q257780","entity_label":"Alsergrund","zh":"阿尔瑟格伦德","jp":"アルザーグルント","longitude":16.3569444444,"latitude":48.2252777778,"elevation":179.0,"area":2.99,"population":41884.0,"inception_year":null}
+{"entity_id":"Q259120","entity_label":"Leopoldstadt","zh":"利奥波德城","jp":"レオポルトシュタット","longitude":16.4122222222,"latitude":48.2102777778,"elevation":158.0,"area":19.27,"population":105848.0,"inception_year":null}
+{"entity_id":"Q259283","entity_label":"Megève","zh":"默热沃","jp":"ムジェーヴ","longitude":6.6175,"latitude":45.8569444444,"elevation":1113.0,"area":44.11,"population":3313.0,"inception_year":null}
+{"entity_id":"Q260320","entity_label":"Steyr","zh":"施泰爾","jp":"シュタイアー","longitude":14.4166666667,"latitude":48.05,"elevation":310.0,"area":26.56,"population":38344.0,"inception_year":null}
+{"entity_id":"Q26040","entity_label":"Borås","zh":"布羅斯","jp":"ボロース","longitude":12.9457259929,"latitude":57.717103581,"elevation":143.0,"area":3140.0,"population":66273.0,"inception_year":1621.0}
+{"entity_id":"Q26087","entity_label":"Tromsø Municipality","zh":"特罗姆瑟","jp":"トロムソ","longitude":18.95701,"latitude":69.64961,"elevation":20.0,"area":2566.0,"population":71627.0,"inception_year":1300.0}
+{"entity_id":"Q26175","entity_label":"Trnava","zh":"特爾納瓦","jp":"トルナヴァ","longitude":17.5862111111,"latitude":48.37775,"elevation":144.0,"area":71.54,"population":65382.0,"inception_year":1211.0}
+{"entity_id":"Q262808","entity_label":"Hernals","zh":"黑尔纳尔斯","jp":"ヘルナルス","longitude":16.2794,"latitude":48.2325,"elevation":224.0,"area":11.35,"population":57027.0,"inception_year":null}
+{"entity_id":"Q26339","entity_label":"Jersey City","zh":"泽西市","jp":"ジャージー・シティ","longitude":-74.06,"latitude":40.71,"elevation":9.0,"area":54.735593,"population":247597.0,"inception_year":1609.0}
+{"entity_id":"Q264201","entity_label":"Mariazell","zh":"瑪麗亞采爾","jp":"マリアツェル","longitude":15.3163888889,"latitude":47.7730555556,"elevation":868.0,"area":414.09,"population":3910.0,"inception_year":1157.0}
+{"entity_id":"Q264645","entity_label":"Floridsdorf","zh":"弗洛里茨多夫","jp":"フローリツドルフ","longitude":16.412222,"latitude":48.283333,"elevation":159.0,"area":44.52,"population":167968.0,"inception_year":null}
+{"entity_id":"Q264665","entity_label":"Kitzbühel","zh":"基茨比厄爾","jp":"キッツビュール","longitude":12.3919444444,"latitude":47.4463888889,"elevation":762.0,"area":58.02,"population":8330.0,"inception_year":null}
+{"entity_id":"Q26509","entity_label":"Falun","zh":"法倫","jp":"ファールン","longitude":15.6560638177,"latitude":60.6027367138,"elevation":110.0,"area":2717.19,"population":37291.0,"inception_year":null}
+{"entity_id":"Q26518","entity_label":"Södertälje","zh":"南泰利耶","jp":"セーデルテリエ","longitude":17.5989958496,"latitude":59.1943871845,"elevation":23.0,"area":2797.0,"population":33709.0,"inception_year":1300.0}
+{"entity_id":"Q265332","entity_label":"Gray","zh":"格雷","jp":"グレー","longitude":5.5913888889,"latitude":47.4441666667,"elevation":187.0,"area":20.26,"population":5555.0,"inception_year":null}
+{"entity_id":"Q26586","entity_label":"Central Denmark","zh":"中日德兰大区","jp":"中央ユラン地域","longitude":9.5,"latitude":56.1666666667,"elevation":72.0,"area":13007.3,"population":1247732.0,"inception_year":2007.0}
+{"entity_id":"Q2684","entity_label":"Vladimir","zh":"弗拉基米尔","jp":"ウラジーミル","longitude":40.4058333333,"latitude":56.1286111111,"elevation":150.0,"area":124.59,"population":354827.0,"inception_year":990.0}
+{"entity_id":"Q269166","entity_label":"Fontenay-aux-Roses","zh":"丰特奈欧罗斯","jp":"フォントネー＝オー＝ローズ","longitude":2.2855555556,"latitude":48.7891666667,"elevation":110.0,"area":2.51,"population":22378.0,"inception_year":null}
+{"entity_id":"Q270294","entity_label":"Saint-Jean-Pied-de-Port","zh":"圣让皮耶德波尔","jp":"サン＝ジャン＝ピエ＝ド＝ポル","longitude":-1.2381111111,"latitude":43.1632222222,"elevation":180.0,"area":2.73,"population":1553.0,"inception_year":null}
+{"entity_id":"Q2704","entity_label":"Pescara","zh":"佩斯卡拉","jp":"ペスカーラ","longitude":14.2141888889,"latitude":42.4642777778,"elevation":11.0,"area":34.36,"population":120525.0,"inception_year":null}
+{"entity_id":"Q2706","entity_label":"Bremerhaven","zh":"不来梅哈芬","jp":"ブレーマーハーフェン","longitude":8.5833333333,"latitude":53.55,"elevation":2.0,"area":93820000.0,"population":108323.0,"inception_year":1827.0}
+{"entity_id":"Q271649","entity_label":"Marcq-en-Barœul","zh":"马克昂巴勒尔","jp":"マルク＝アン＝バルール","longitude":3.0963888889,"latitude":50.6702777778,"elevation":21.0,"area":14.04,"population":39392.0,"inception_year":null}
+{"entity_id":"Q272906","entity_label":"Le Bourget","zh":"勒布爾熱","jp":"ル・ブルジェ","longitude":2.4244444444,"latitude":48.9344444444,"elevation":45.0,"area":2.08,"population":15708.0,"inception_year":null}
+{"entity_id":"Q273393","entity_label":"Sainte-Mère-Église","zh":"圣梅尔埃格利斯","jp":"サント＝メール＝エグリーズ","longitude":-1.3177777778,"latitude":49.4088888889,"elevation":34.0,"area":17.68,"population":1630.0,"inception_year":null}
+{"entity_id":"Q2751","entity_label":"Siena","zh":"锡耶纳","jp":"シエーナ","longitude":11.3313888889,"latitude":43.3183333333,"elevation":322.0,"area":118.53,"population":53853.0,"inception_year":null}
+{"entity_id":"Q278221","entity_label":"Berchtesgaden","zh":"贝希特斯加登","jp":"ベルヒテスガーデン","longitude":13.0041666667,"latitude":47.6313888889,"elevation":520.0,"area":35.61,"population":7538.0,"inception_year":null}
+{"entity_id":"Q27860","entity_label":"Jayapura","zh":"查雅普拉","jp":"ジャヤプラ","longitude":140.7166666667,"latitude":-2.5333333333,"elevation":287.0,"area":940000000.0,"population":315872.0,"inception_year":1910.0}
+{"entity_id":"Q2795","entity_label":"Chemnitz","zh":"开姆尼茨","jp":"ケムニッツ","longitude":12.9166666667,"latitude":50.8333333333,"elevation":298.0,"area":220.85,"population":241210.0,"inception_year":null}
+{"entity_id":"Q279681","entity_label":"Thouars","zh":"圖阿爾","jp":"トアル","longitude":-0.2152777778,"latitude":46.975,"elevation":100.0,"area":81.48,"population":13990.0,"inception_year":2019.0}
+{"entity_id":"Q2843","entity_label":"Lübeck","zh":"吕贝克","jp":"リューベック","longitude":10.6863888889,"latitude":53.8697222222,"elevation":13.0,"area":214130000.0,"population":212958.0,"inception_year":null}
+{"entity_id":"Q28441","entity_label":"São Luís","zh":"圣路易斯","jp":"サン・ルイス","longitude":-44.3027777778,"latitude":-2.53,"elevation":4.0,"area":827.141,"population":870028.0,"inception_year":1612.0}
+{"entity_id":"Q286148","entity_label":"Manhasset","zh":"曼哈西特","jp":"ニューヨーク州マナセット","longitude":-73.6933333333,"latitude":40.7927777778,"elevation":29.0,"area":6.257069,"population":8080.0,"inception_year":null}
+{"entity_id":"Q28729","entity_label":"Kozhikode","zh":"科泽科德","jp":"コーリコード","longitude":75.7666666667,"latitude":11.25,"elevation":1.0,"area":177.0,"population":431560.0,"inception_year":null}
+{"entity_id":"Q2874431","entity_label":"Grunewald","zh":"格呂內瓦爾德","jp":"ベルリン＝グルーネヴァルト","longitude":13.2666666667,"latitude":52.4833333333,"elevation":47.0,"area":22.33,"population":10371.0,"inception_year":1880.0}
+{"entity_id":"Q28911","entity_label":"Lahti","zh":"拉赫蒂","jp":"ラハティ","longitude":25.654988,"latitude":60.9803806,"elevation":122.0,"area":154.58,"population":118119.0,"inception_year":1905.0}
+{"entity_id":"Q29042","entity_label":"Akureyri","zh":"阿克雷里","jp":"アークレイリ","longitude":-18.1,"latitude":65.6833333333,"elevation":40.0,"area":138.0,"population":18103.0,"inception_year":1786.0}
+{"entity_id":"Q2915506","entity_label":"Miami metropolitan area","zh":"邁阿密都會區","jp":"マイアミ都市圏","longitude":-80.2,"latitude":26.1333333333,"elevation":6.0,"area":15896.0,"population":6105000.0,"inception_year":null}
+{"entity_id":"Q29234","entity_label":"Saint-Brieuc","zh":"圣布里厄","jp":"サン＝ブリユー","longitude":-2.7602777778,"latitude":48.5136111111,"elevation":134.0,"area":21.88,"population":45900.0,"inception_year":null}
+{"entity_id":"Q29364","entity_label":"Montgomery","zh":"蒙哥马利","jp":"モンゴメリー","longitude":-86.3,"latitude":32.3675,"elevation":73.0,"area":418.397389,"population":205764.0,"inception_year":1817.0}
+{"entity_id":"Q29371","entity_label":"Asolo","zh":"阿索洛","jp":"アーゾロ","longitude":11.9166666667,"latitude":45.8,"elevation":210.0,"area":25.37,"population":9068.0,"inception_year":null}
+{"entity_id":"Q295562","entity_label":"Mezzocorona","zh":"梅佐科罗纳","jp":"メッツォコローナ","longitude":11.1166666667,"latitude":46.2166666667,"elevation":200.0,"area":25.35,"population":5487.0,"inception_year":null}
+{"entity_id":"Q2971","entity_label":"Paderborn","zh":"帕德博恩","jp":"パーダーボルン","longitude":8.7666666667,"latitude":51.7166666667,"elevation":94.0,"area":179.59,"population":145176.0,"inception_year":null}
+{"entity_id":"Q2999","entity_label":"Würzburg","zh":"维尔茨堡","jp":"ヴュルツブルク","longitude":9.9294444444,"latitude":49.7944444444,"elevation":177.0,"area":88.0,"population":128562.0,"inception_year":null}
+{"entity_id":"Q302745","entity_label":"Hall in Tirol","zh":"蒂罗尔州哈尔","jp":"ハル・イン・チロル","longitude":11.5,"latitude":47.2833333333,"elevation":574.0,"area":5.54,"population":13687.0,"inception_year":null}
+{"entity_id":"Q3037","entity_label":"Kathmandu","zh":"加德滿都","jp":"カトマンズ","longitude":85.32,"latitude":27.71,"elevation":1300.0,"area":49450000.0,"population":845767.0,"inception_year":null}
+{"entity_id":"Q3046","entity_label":"Pforzheim","zh":"普福尔茨海姆","jp":"プフォルツハイム","longitude":8.7029532,"latitude":48.8908846,"elevation":273.0,"area":97.78,"population":117754.0,"inception_year":null}
+{"entity_id":"Q3108740","entity_label":"Glenelg","zh":"己連拿奴","jp":"グレネルグ","longitude":138.516,"latitude":-34.982,"elevation":13.0,"area":0.88,"population":3349.0,"inception_year":1836.0}
+{"entity_id":"Q320939","entity_label":"Mělník","zh":"梅尔尼克","jp":"ムニェルニーク","longitude":14.4741934957,"latitude":50.3505706797,"elevation":215.0,"area":24.961871,"population":19139.0,"inception_year":null}
+{"entity_id":"Q3232","entity_label":"Schwetzingen","zh":"施韦青根","jp":"シュヴェツィンゲン","longitude":8.5666666667,"latitude":49.3833333333,"elevation":101.0,"area":21.63,"population":14992.0,"inception_year":null}
+{"entity_id":"Q324293","entity_label":"Anyang","zh":"安陽市","jp":"安陽市","longitude":114.34614,"latitude":36.09561,"elevation":69.0,"area":7351.54,"population":5176000.0,"inception_year":null}
+{"entity_id":"Q32525","entity_label":"Maplewood","zh":"梅普尔伍德","jp":"メイプルウッド","longitude":-74.26806,"latitude":40.72889,"elevation":69.0,"area":10.048,"population":23867.0,"inception_year":1861.0}
+{"entity_id":"Q328015","entity_label":"Almada","zh":"阿爾馬達","jp":"アルマダ","longitude":-9.15833333,"latitude":38.68027778,"elevation":58.0,"area":70.01,"population":177238.0,"inception_year":null}
+{"entity_id":"Q328193","entity_label":"Dhamar Governorate","zh":"扎馬尔省","jp":"ザマール県","longitude":44.4000277778,"latitude":14.5500277778,"elevation":2347.0,"area":9495.0,"population":1645436.0,"inception_year":null}
+{"entity_id":"Q330920","entity_label":"Les Saintes-Maries-de-la-Mer","zh":"滨海圣玛丽","jp":"サント＝マリー＝ド＝ラ＝メール","longitude":4.4280555556,"latitude":43.4516666667,"elevation":0.0,"area":374.61,"population":2593.0,"inception_year":null}
+{"entity_id":"Q333734","entity_label":"Flavigny-sur-Ozerain","zh":"奥泽兰河畔弗拉维尼","jp":null,"longitude":4.5311111111,"latitude":47.5122222222,"elevation":239.0,"area":27.79,"population":304.0,"inception_year":null}
+{"entity_id":"Q33544","entity_label":"Volodymyr","zh":"沃洛德米尔","jp":"ヴォロディームィル＝ヴォルィーンシキー","longitude":24.322222,"latitude":50.848056,"elevation":174.0,"area":16.05,"population":38901.0,"inception_year":null}
+{"entity_id":"Q33962","entity_label":"Sanremo","zh":"聖雷莫","jp":"サンレーモ","longitude":7.775,"latitude":43.8175,"elevation":15.0,"area":55.96,"population":54740.0,"inception_year":null}
+{"entity_id":"Q340","entity_label":"Montreal","zh":"蒙特利尔","jp":"モントリオール","longitude":-73.5868411,"latitude":45.5033426,"elevation":31.0,"area":498.0,"population":1649519.0,"inception_year":1642.0}
+{"entity_id":"Q34116","entity_label":"Thunder Bay","zh":"桑德贝","jp":"サンダーベイ","longitude":-89.2461,"latitude":48.3822,"elevation":199.0,"area":447.5,"population":108359.0,"inception_year":1683.0}
+{"entity_id":"Q342428","entity_label":"Suffolk","zh":"薩福克","jp":"サフォーク","longitude":-76.6097,"latitude":36.7411,"elevation":11.0,"area":1110.863244,"population":84879.0,"inception_year":1742.0}
+{"entity_id":"Q34261","entity_label":"Port-au-Prince","zh":"太子港","jp":"ポルトープランス","longitude":-72.3386111111,"latitude":18.5425,"elevation":98.0,"area":36040000.0,"population":987310.0,"inception_year":1749.0}
+{"entity_id":"Q34404","entity_label":"New Orleans","zh":"新奥尔良","jp":"ニュー・オーリンズ","longitude":-90.0783333333,"latitude":29.9761111111,"elevation":-2.0,"area":906.099114,"population":347965.0,"inception_year":1718.0}
+{"entity_id":"Q345331","entity_label":"Łańcut","zh":"萬楚特","jp":"ワンツト","longitude":22.22912,"latitude":50.06871,"elevation":134.0,"area":10.43,"population":17749.0,"inception_year":null}
+{"entity_id":"Q34647","entity_label":"Johannesburg","zh":"约翰内斯堡","jp":"ヨハネスブルグ","longitude":28.0416388889,"latitude":-26.2043611111,"elevation":1753.0,"area":1644.0,"population":3326055.0,"inception_year":1886.0}
+{"entity_id":"Q34692","entity_label":"Kingston","zh":"金斯敦","jp":"キングストン","longitude":-76.7930555556,"latitude":17.9713888889,"elevation":9.0,"area":480000000.0,"population":580000.0,"inception_year":1692.0}
+{"entity_id":"Q34820","entity_label":"Santo Domingo","zh":"圣多明各","jp":"サント・ドミンゴ","longitude":-69.9361111111,"latitude":18.4625,"elevation":14.0,"area":1302.2,"population":1484789.0,"inception_year":1496.0}
+{"entity_id":"Q34863","entity_label":"Oklahoma City","zh":"俄克拉荷馬市","jp":"オクラホマシティ","longitude":-97.5352777778,"latitude":35.4822222222,"elevation":366.0,"area":1607.563128,"population":591967.0,"inception_year":1889.0}
+{"entity_id":"Q350","entity_label":"Cambridge","zh":"劍橋","jp":"ケンブリッジ","longitude":0.1225,"latitude":52.2080555556,"elevation":6.0,"area":40.7,"population":123867.0,"inception_year":1.0}
+{"entity_id":"Q351514","entity_label":"Adamawa","zh":"阿达马瓦区","jp":"アダマワ州","longitude":13.5838888889,"latitude":7.3213888889,"elevation":917.0,"area":63701.0,"population":838689.0,"inception_year":1983.0}
+{"entity_id":"Q35493","entity_label":"Almaty","zh":"阿拉木圖","jp":"アルマトイ","longitude":76.915,"latitude":43.24,"elevation":893.0,"area":682.0,"population":1507509.0,"inception_year":1854.0}
+{"entity_id":"Q3579","entity_label":"Tripoli","zh":"的黎波里","jp":"トリポリ","longitude":13.18746,"latitude":32.87519,"elevation":81.0,"area":3127.0,"population":1293016.0,"inception_year":-601.0}
+{"entity_id":"Q36036","entity_label":"Lviv","zh":"利沃夫","jp":"リヴィウ","longitude":24.0322222222,"latitude":49.8425,"elevation":296.0,"area":182.0,"population":758400.0,"inception_year":1256.0}
+{"entity_id":"Q36091","entity_label":"Minneapolis","zh":"明尼阿波利斯","jp":"ミネアポリス","longitude":-93.2691666667,"latitude":44.9819444444,"elevation":264.0,"area":151.3,"population":434400.0,"inception_year":1850.0}
+{"entity_id":"Q363391","entity_label":"Fuzhou","zh":"抚州市","jp":"撫州市","longitude":116.35775,"latitude":27.98139,"elevation":45.0,"area":18798.43,"population":4047200.0,"inception_year":null}
+{"entity_id":"Q3640","entity_label":"Ankara","zh":"安卡拉","jp":"アンカラ","longitude":32.83869,"latitude":39.93576,"elevation":938.0,"area":25632.0,"population":5270575.0,"inception_year":null}
+{"entity_id":"Q3646","entity_label":"Krasnodar","zh":"克拉斯诺达尔","jp":"クラスノダール","longitude":38.9833333333,"latitude":45.0333333333,"elevation":25.0,"area":339.31,"population":853848.0,"inception_year":1793.0}
+{"entity_id":"Q36600","entity_label":"The Hague","zh":"海牙","jp":"デン・ハーグ","longitude":4.31,"latitude":52.08,"elevation":1.0,"area":98.12,"population":515880.0,"inception_year":1201.0}
+{"entity_id":"Q36610","entity_label":"Phú Thọ","zh":"富壽省","jp":"フート省","longitude":105.1666666667,"latitude":21.3333333333,"elevation":78.0,"area":3533.3,"population":1516920.0,"inception_year":null}
+{"entity_id":"Q36647","entity_label":"Cork","zh":"科克","jp":"コーク","longitude":-8.4730555556,"latitude":51.9,"elevation":0.0,"area":37.3,"population":198582.0,"inception_year":null}
+{"entity_id":"Q370498","entity_label":"Sceaux","zh":"索镇","jp":"ソー","longitude":2.2905555556,"latitude":48.7786111111,"elevation":53.0,"area":3.6,"population":19718.0,"inception_year":null}
+{"entity_id":"Q37100","entity_label":"Auckland","zh":"奧克蘭","jp":"オークランド","longitude":174.7652777778,"latitude":-36.8491666667,"elevation":196.0,"area":559.0,"population":1467800.0,"inception_year":1840.0}
+{"entity_id":"Q373475","entity_label":"Miranda do Douro","zh":"杜羅河畔米蘭達","jp":"ミランダ・ド・ドウロ","longitude":-6.2666666667,"latitude":41.5,"elevation":675.0,"area":487.18,"population":7482.0,"inception_year":null}
+{"entity_id":"Q3739","entity_label":"Bissau","zh":"比绍","jp":"ビサウ","longitude":-15.5955555556,"latitude":11.8591666667,"elevation":0.0,"area":77.5,"population":395954.0,"inception_year":1687.0}
+{"entity_id":"Q374365","entity_label":"Jeddah","zh":"吉达","jp":"ジッダ","longitude":39.1727777778,"latitude":21.5427777778,"elevation":12.0,"area":1600.0,"population":3400000.0,"inception_year":null}
+{"entity_id":"Q3751","entity_label":"Praia","zh":"普拉亚","jp":"プライア","longitude":-23.5091555556,"latitude":14.9177194444,"elevation":1.0,"area":102.6,"population":127832.0,"inception_year":null}
+{"entity_id":"Q3764","entity_label":"Witten","zh":"维滕","jp":"ヴィッテン","longitude":7.3333333333,"latitude":51.4333333333,"elevation":104.0,"area":72.37,"population":96565.0,"inception_year":null}
+{"entity_id":"Q37801","entity_label":"Bălți","zh":"伯尔齐","jp":"バルツィ","longitude":27.9288888889,"latitude":47.7616666667,"elevation":102.0,"area":41.43,"population":775.0,"inception_year":null}
+{"entity_id":"Q37951","entity_label":"Sapporo","zh":"札幌市","jp":"札幌市","longitude":141.3544444444,"latitude":43.0619444444,"elevation":5.0,"area":1121.26,"population":1959313.0,"inception_year":1870.0}
+{"entity_id":"Q383436","entity_label":"Valbonne","zh":"瓦尔博讷","jp":"ヴァルボンヌ","longitude":7.0088888889,"latitude":43.6413888889,"elevation":200.0,"area":18.97,"population":13092.0,"inception_year":1519.0}
+{"entity_id":"Q384","entity_label":"Skopje","zh":"斯科普里","jp":"スコピエ","longitude":21.4316666667,"latitude":41.9961111111,"elevation":251.0,"area":571.46,"population":422540.0,"inception_year":null}
+{"entity_id":"Q385","entity_label":"Gdynia","zh":"格丁尼亚","jp":"グディニャ","longitude":18.54,"latitude":54.5175,"elevation":0.0,"area":135.0,"population":247672.0,"inception_year":1253.0}
+{"entity_id":"Q38511","entity_label":"Turku","zh":"图尔库","jp":"トゥルク","longitude":22.2669444444,"latitude":60.4516666667,"elevation":0.0,"area":249.1,"population":187604.0,"inception_year":1229.0}
+{"entity_id":"Q3854","entity_label":"Bujumbura","zh":"布琼布拉","jp":"ブジュンブラ","longitude":29.3611111111,"latitude":-3.3825,"elevation":774.0,"area":86.54,"population":658859.0,"inception_year":1871.0}
+{"entity_id":"Q3857","entity_label":"Wilhelmshaven","zh":"威廉港","jp":"ヴィルヘルムスハーフェン","longitude":8.1055555556,"latitude":53.5286111111,"elevation":2.0,"area":106.91,"population":75728.0,"inception_year":1869.0}
+{"entity_id":"Q3861","entity_label":"Doha","zh":"多哈","jp":"ドーハ","longitude":51.5294361111,"latitude":25.2862055556,"elevation":0.0,"area":132000000.0,"population":1312947.0,"inception_year":1850.0}
+{"entity_id":"Q3868","entity_label":"Montevideo","zh":"科皮亞波","jp":"コピアポ","longitude":-70.3323,"latitude":-27.3665,"elevation":383.0,"area":34.3,"population":150804.0,"inception_year":1744.0}
+{"entity_id":"Q3886","entity_label":"Dorsten","zh":"多斯滕","jp":"ドルステン","longitude":6.9641666667,"latitude":51.66,"elevation":31.0,"area":171.2,"population":75431.0,"inception_year":null}
+{"entity_id":"Q3916","entity_label":"West Kalimantan","zh":"西加里曼丹省","jp":"西カリマンタン州","longitude":110.5,"latitude":0.0,"elevation":33.0,"area":147307.0,"population":5541376.0,"inception_year":1957.0}
+{"entity_id":"Q3921","entity_label":"Harare","zh":"哈拉雷","jp":"ハラレ","longitude":31.0522222222,"latitude":-17.8291666667,"elevation":1492.0,"area":960600000.0,"population":1606000.0,"inception_year":1890.0}
+{"entity_id":"Q392285","entity_label":"Špindlerův Mlýn","zh":"什平德萊魯夫姆林","jp":"スピンドリルフムリン","longitude":15.6095470414,"latitude":50.7261963457,"elevation":718.0,"area":76.936664,"population":1162.0,"inception_year":null}
+{"entity_id":"Q393","entity_label":"Szczecin","zh":"什切青","jp":"シュチェチン","longitude":14.5552777778,"latitude":53.4247222222,"elevation":131.0,"area":301.0,"population":407047.0,"inception_year":null}
+{"entity_id":"Q395793","entity_label":"Agoura Hills","zh":"阿古拉山","jp":"アグーラヒルズ","longitude":-118.7616666667,"latitude":34.1533333333,"elevation":281.0,"area":20.259679,"population":20745.0,"inception_year":1982.0}
+{"entity_id":"Q3963","entity_label":"Fulda","zh":"富尔达","jp":"フルダ","longitude":9.6775,"latitude":50.5527777778,"elevation":261.0,"area":104.04,"population":65540.0,"inception_year":1101.0}
+{"entity_id":"Q39971","entity_label":"Gela","zh":"杰拉","jp":"ジェーラ","longitude":14.25,"latitude":37.0666666667,"elevation":46.0,"area":279.07,"population":75827.0,"inception_year":null}
+{"entity_id":"Q40120","entity_label":"Luino","zh":"卢伊诺","jp":"ルイーノ","longitude":8.75,"latitude":46.0,"elevation":202.0,"area":21.01,"population":14766.0,"inception_year":null}
+{"entity_id":"Q40123","entity_label":"Ceará","zh":"塞阿拉州","jp":"セアラー州","longitude":-39.3,"latitude":-5.2,"elevation":279.0,"area":146348.3,"population":9020460.0,"inception_year":1891.0}
+{"entity_id":"Q40269","entity_label":"Porto Alegre","zh":"阿雷格里港","jp":"ポルト・アレグレ","longitude":-51.23,"latitude":-30.0327777778,"elevation":10.0,"area":496.827,"population":1360590.0,"inception_year":1772.0}
+{"entity_id":"Q4037","entity_label":"Schwäbisch Gmünd","zh":"施瓦本格明德","jp":"シュヴェービッシュ・グミュント","longitude":9.8,"latitude":48.8,"elevation":321.0,"area":120.4,"population":54587.0,"inception_year":1200.0}
+{"entity_id":"Q4043","entity_label":"Fougères","zh":"富热尔","jp":"フージェール","longitude":-1.2,"latitude":48.3516666667,"elevation":62.0,"area":10.46,"population":20170.0,"inception_year":null}
+{"entity_id":"Q404369","entity_label":"Alburquerque","zh":null,"jp":null,"longitude":123.9548888889,"latitude":9.6104472222,"elevation":42.0,"area":26.98,"population":7356.0,"inception_year":1868.0}
+{"entity_id":"Q404429","entity_label":"Jiaozuo","zh":"焦作市","jp":"焦作市","longitude":113.2304,"latitude":35.22904,"elevation":139.0,"area":3972.58,"population":3590700.0,"inception_year":null}
+{"entity_id":"Q406","entity_label":"Istanbul","zh":"伊斯坦堡","jp":"イスタンブール","longitude":28.9602777778,"latitude":41.01,"elevation":100.0,"area":5343.0,"population":15655924.0,"inception_year":1453.0}
+{"entity_id":"Q4060","entity_label":"Hürth","zh":"许尔特","jp":"ヒュルト","longitude":6.8761111111,"latitude":50.8775,"elevation":90.0,"area":51.173,"population":57230.0,"inception_year":null}
+{"entity_id":"Q4077","entity_label":"Görlitz","zh":"格尔利茨","jp":"ゲルリッツ","longitude":14.9872222222,"latitude":51.1527777778,"elevation":201.0,"area":67.22,"population":56563.0,"inception_year":null}
+{"entity_id":"Q40811","entity_label":"Sukhumi","zh":"苏呼米","jp":"スフミ","longitude":41.0191666667,"latitude":43.0036111111,"elevation":20.0,"area":27.0,"population":62914.0,"inception_year":null}
+{"entity_id":"Q40854","entity_label":"Gallarate","zh":"加拉拉泰","jp":"ガッララーテ","longitude":8.7914,"latitude":45.6649,"elevation":238.0,"area":20.98,"population":53130.0,"inception_year":null}
+{"entity_id":"Q41146","entity_label":"Apure","zh":"阿普雷州","jp":"アプレ州","longitude":-69.0,"latitude":7.1333333333,"elevation":74.0,"area":76500.0,"population":587056.0,"inception_year":1909.0}
+{"entity_id":"Q41185","entity_label":"Caen","zh":"卡昂","jp":"カーン","longitude":-0.3636111111,"latitude":49.1813888889,"elevation":8.0,"area":25.7,"population":107229.0,"inception_year":null}
+{"entity_id":"Q4191","entity_label":"Lucerne","zh":"卢塞恩","jp":"ルツェルン","longitude":8.3059,"latitude":47.0523,"elevation":436.0,"area":29.11,"population":77433.0,"inception_year":null}
+{"entity_id":"Q42000","entity_label":"Tahiti","zh":"塔希提岛","jp":"タヒチ島","longitude":-149.4666666667,"latitude":-17.6666666667,"elevation":2241.0,"area":1042.0,"population":178133.0,"inception_year":null}
+{"entity_id":"Q42053","entity_label":"Isfahan","zh":"伊斯法罕","jp":"エスファハーン","longitude":51.6747222222,"latitude":32.6525,"elevation":1574.0,"area":493.82,"population":1961260.0,"inception_year":null}
+{"entity_id":"Q42200","entity_label":"Hainan","zh":"海南省","jp":"海南省","longitude":110.32398,"latitude":20.03342,"elevation":1840.0,"area":33920.0,"population":9171300.0,"inception_year":null}
+{"entity_id":"Q42462","entity_label":"York","zh":"約克","jp":"ヨーク","longitude":-1.0833333333,"latitude":53.95,"elevation":25.0,"area":271.94,"population":181131.0,"inception_year":71.0}
+{"entity_id":"Q42595","entity_label":"Magenta","zh":"马真塔","jp":"マジェンタ","longitude":8.8766111111,"latitude":45.46025,"elevation":138.0,"area":21.99,"population":23511.0,"inception_year":null}
+{"entity_id":"Q427265","entity_label":"Yibin","zh":"宜宾市","jp":"宜賓市","longitude":104.63997,"latitude":28.75961,"elevation":321.0,"area":13270.78,"population":4471896.0,"inception_year":1997.0}
+{"entity_id":"Q42735","entity_label":"Olympia","zh":"奧林匹亞","jp":"オリンピア","longitude":-122.8930555556,"latitude":47.0425,"elevation":29.0,"area":51.977836,"population":500000.0,"inception_year":1859.0}
+{"entity_id":"Q427385","entity_label":"Waidhofen an der Ybbs","zh":"伊布斯河畔魏德霍芬","jp":"ヴァイトホーフェン・アン・デア・イプス","longitude":14.77453,"latitude":47.95964,"elevation":356.0,"area":131.57,"population":11364.0,"inception_year":1186.0}
+{"entity_id":"Q42782","entity_label":"Legnano","zh":"萊尼亞諾","jp":"レニャーノ","longitude":8.90598185,"latitude":45.5958095,"elevation":199.0,"area":17.68,"population":60229.0,"inception_year":null}
+{"entity_id":"Q42800","entity_label":"Belo Horizonte","zh":"贝洛奥里藏特","jp":"ベロオリゾンテ","longitude":-43.9419444444,"latitude":-19.9280555556,"elevation":760.0,"area":330.9,"population":2513451.0,"inception_year":1701.0}
+{"entity_id":"Q42924","entity_label":"Corbetta","zh":"科尔贝塔","jp":"コルベッタ","longitude":8.9166666667,"latitude":45.4666666667,"elevation":140.0,"area":18.69,"population":18167.0,"inception_year":null}
+{"entity_id":"Q43048","entity_label":"Rhodes","zh":"罗得岛","jp":"ロドス島","longitude":27.92,"latitude":36.17,"elevation":1215.0,"area":1400.459,"population":115490.0,"inception_year":-1600.0}
+{"entity_id":"Q43070","entity_label":"Donetsk","zh":"顿涅茨克","jp":"ドネツィク","longitude":37.8041666667,"latitude":48.0088888889,"elevation":169.0,"area":358.0,"population":965800.0,"inception_year":1869.0}
+{"entity_id":"Q43235","entity_label":"Rondônia","zh":"朗多尼亚州","jp":"ロンドニア州","longitude":-62.8166666667,"latitude":-10.9333333333,"elevation":277.0,"area":237765.3,"population":1380952.0,"inception_year":1982.0}
+{"entity_id":"Q43319","entity_label":"Mato Grosso do Sul","zh":"南马托格罗索州","jp":"マットグロッソ・ド・スル州","longitude":-54.7,"latitude":-20.1833333333,"elevation":293.0,"area":357145.532,"population":2839188.0,"inception_year":1977.0}
+{"entity_id":"Q4356","entity_label":"Wedel","zh":"韦德尔","jp":"ヴェーデル","longitude":9.7,"latitude":53.583333,"elevation":18.0,"area":33.82,"population":33322.0,"inception_year":null}
+{"entity_id":"Q436491","entity_label":"Altea","zh":"阿尔特亚","jp":"アルテア","longitude":-0.0488888889,"latitude":38.6,"elevation":61.0,"area":34.43,"population":24333.0,"inception_year":null}
+{"entity_id":"Q43788","entity_label":"Madison","zh":"麦迪逊","jp":"マディソン","longitude":-89.3841666667,"latitude":43.0747222222,"elevation":287.0,"area":243.830589,"population":236901.0,"inception_year":1836.0}
+{"entity_id":"Q44059","entity_label":"La Plata","zh":"拉普拉塔","jp":"ラプラタ","longitude":-57.95,"latitude":-34.9333333333,"elevation":26.0,"area":27.0,"population":186527.0,"inception_year":1882.0}
+{"entity_id":"Q44198","entity_label":"Brampton","zh":"布兰普顿","jp":"ブランプトン","longitude":-79.7666666667,"latitude":43.6833333333,"elevation":218.0,"area":266.71,"population":523911.0,"inception_year":1853.0}
+{"entity_id":"Q44244","entity_label":"Santa Fe","zh":"圣菲","jp":"サンタフェ","longitude":-60.7,"latitude":-31.6333333333,"elevation":25.0,"area":268.0,"population":405683.0,"inception_year":1573.0}
+{"entity_id":"Q44989","entity_label":"Tulsa","zh":"塔爾薩","jp":"タルサ","longitude":-95.9372222222,"latitude":36.1313888889,"elevation":223.0,"area":520.790642,"population":403505.0,"inception_year":1836.0}
+{"entity_id":"Q45007","entity_label":"Chubut Province","zh":"丘布特省","jp":"チュブ州","longitude":-65.1,"latitude":-43.3,"elevation":447.0,"area":224686.0,"population":153.0,"inception_year":1865.0}
+{"entity_id":"Q450100","entity_label":"Ashland","zh":"阿什兰","jp":"アシュランド","longitude":-122.7008333333,"latitude":42.1913888889,"elevation":594.0,"area":17.1943,"population":20078.0,"inception_year":1852.0}
+{"entity_id":"Q450625","entity_label":"Alytus","zh":"阿利图斯","jp":"アリートゥス","longitude":24.05,"latitude":54.4,"elevation":93.0,"area":48.0,"population":51534.0,"inception_year":1377.0}
+{"entity_id":"Q450726","entity_label":"Alzey","zh":"阿尔蔡","jp":"アルツァイ","longitude":8.1161111111,"latitude":49.7516666667,"elevation":194.0,"area":35.0,"population":17519.0,"inception_year":null}
+{"entity_id":"Q45301","entity_label":"Trabzon","zh":"特拉布宗","jp":"トラブゾン","longitude":39.7225,"latitude":41.005,"elevation":0.0,"area":4685.0,"population":816684.0,"inception_year":null}
+{"entity_id":"Q456327","entity_label":"Ville-d'Avray","zh":"阿夫赖城","jp":"ヴィル＝ダヴレー","longitude":2.1933333333,"latitude":48.8261111111,"elevation":125.0,"area":3.67,"population":11266.0,"inception_year":null}
+{"entity_id":"Q457857","entity_label":"Ambleville","zh":"昂布勒维尔","jp":null,"longitude":-0.2225,"latitude":45.5577777778,"elevation":88.0,"area":5.09,"population":184.0,"inception_year":null}
+{"entity_id":"Q462184","entity_label":"Urbana","zh":"厄巴纳","jp":"アーバナ","longitude":-88.2041666667,"latitude":40.1097222222,"elevation":222.0,"area":30.0,"population":42014.0,"inception_year":1833.0}
+{"entity_id":"Q46325","entity_label":"Sfax","zh":"斯法克斯","jp":"スファックス","longitude":10.76,"latitude":34.74,"elevation":24.0,"area":56.0,"population":272801.0,"inception_year":null}
+{"entity_id":"Q466221","entity_label":"Sylhet","zh":"锡尔赫特","jp":"シレット","longitude":91.8666666667,"latitude":24.9,"elevation":35.0,"area":26.5,"population":463198.0,"inception_year":1867.0}
+{"entity_id":"Q46747","entity_label":"Sendai","zh":"仙台市","jp":"仙台市","longitude":140.8694166667,"latitude":38.2682222222,"elevation":57.0,"area":786.35,"population":1070757.0,"inception_year":1889.0}
+{"entity_id":"Q467498","entity_label":"Mangalia","zh":"曼加利亞","jp":"マンガリア","longitude":28.5827777778,"latitude":43.8172222222,"elevation":20.0,"area":62.26,"population":36364.0,"inception_year":null}
+{"entity_id":"Q46852","entity_label":"Iași","zh":"雅西","jp":"ヤシ","longitude":27.5888888889,"latitude":47.1622222222,"elevation":66.0,"area":94.0,"population":290422.0,"inception_year":1300.0}
+{"entity_id":"Q472675","entity_label":"Frederick","zh":"弗雷德里克","jp":"フレデリック","longitude":-77.420403,"latitude":39.426294,"elevation":92.0,"area":60.091015,"population":66382.0,"inception_year":1745.0}
+{"entity_id":"Q47465","entity_label":"Aix-en-Provence","zh":"普罗旺斯地区艾克斯","jp":"エクス＝アン＝プロヴァンス","longitude":5.4455555556,"latitude":43.5277777778,"elevation":173.0,"area":186.08,"population":141438.0,"inception_year":null}
+{"entity_id":"Q474697","entity_label":"Tczew","zh":"特切夫","jp":"トチェフ","longitude":18.7863888889,"latitude":54.0911111111,"elevation":25.0,"area":22.26,"population":57990.0,"inception_year":1198.0}
+{"entity_id":"Q474876","entity_label":"Namangan Region","zh":"納曼干州","jp":"ナマンガン州","longitude":71.1666666667,"latitude":41.0,"elevation":641.0,"area":7900.0,"population":2554200.0,"inception_year":1941.0}
+{"entity_id":"Q47554","entity_label":"Toruń","zh":"托伦","jp":"トルン","longitude":18.6166666667,"latitude":53.0166666667,"elevation":59.0,"area":115.75,"population":202591.0,"inception_year":1233.0}
+{"entity_id":"Q475740","entity_label":"Milizac","zh":"米利扎克","jp":"ミリザック","longitude":-4.5655555556,"latitude":48.4675,"elevation":32.0,"area":33.23,"population":3426.0,"inception_year":null}
+{"entity_id":"Q477176","entity_label":"Bavay","zh":"巴韦","jp":"バヴェ","longitude":3.7980555556,"latitude":50.2975,"elevation":108.0,"area":10.12,"population":3394.0,"inception_year":1946.0}
+{"entity_id":"Q47821","entity_label":"Malcesine","zh":"马尔切西内","jp":"マルチェージネ","longitude":10.8166666667,"latitude":45.7666666667,"elevation":89.0,"area":69.29,"population":3736.0,"inception_year":null}
+{"entity_id":"Q481594","entity_label":"Calatafimi-Segesta","zh":"卡拉塔菲米塞杰斯塔","jp":"カラタフィーミ＝セジェスタ","longitude":12.85,"latitude":37.9,"elevation":338.0,"area":154.86,"population":6616.0,"inception_year":null}
+{"entity_id":"Q48194","entity_label":"Frýdek-Místek","zh":"弗里代克-米斯泰克","jp":"フリーデク＝ミーステク","longitude":18.3536111111,"latitude":49.6880555556,"elevation":291.0,"area":51.55814,"population":57135.0,"inception_year":null}
+{"entity_id":"Q482993","entity_label":"Park City","zh":"帕克城","jp":"パークシティ","longitude":-111.4997222222,"latitude":40.6594444444,"elevation":2134.0,"area":51.772514,"population":7873.0,"inception_year":1869.0}
+{"entity_id":"Q48344","entity_label":"Recife","zh":"累西腓","jp":"レシフェ","longitude":-34.8808333333,"latitude":-8.0538888889,"elevation":6.0,"area":218.843,"population":1422905.0,"inception_year":1537.0}
+{"entity_id":"Q48403","entity_label":"Amritsar","zh":"阿姆利则","jp":"アムリトサル","longitude":74.87704,"latitude":31.626917,"elevation":234.0,"area":170.0,"population":1132383.0,"inception_year":1574.0}
+{"entity_id":"Q484038","entity_label":"Brøndby Municipality","zh":"布伦比市镇","jp":"ブレンビー","longitude":12.4163888889,"latitude":55.6547222222,"elevation":11.0,"area":21.0,"population":35322.0,"inception_year":1842.0}
+{"entity_id":"Q485172","entity_label":"Ann Arbor","zh":"安阿伯","jp":"アナーバー","longitude":-83.7483333333,"latitude":42.2813888889,"elevation":256.0,"area":74.333411,"population":5097.0,"inception_year":1824.0}
+{"entity_id":"Q485176","entity_label":"Pasadena","zh":"帕萨迪纳","jp":"パサデナ","longitude":-118.1438888889,"latitude":34.1475,"elevation":263.0,"area":59.901735,"population":137122.0,"inception_year":1886.0}
+{"entity_id":"Q486459","entity_label":"Evansville","zh":"埃文斯維爾","jp":"エヴァンズヴィル","longitude":-87.5558333333,"latitude":37.9747222222,"elevation":118.0,"area":123.902863,"population":117429.0,"inception_year":1817.0}
+{"entity_id":"Q486562","entity_label":"Helmstedt","zh":"黑尔姆施泰特","jp":"ヘルムシュテット","longitude":11.0105555556,"latitude":52.2280555556,"elevation":123.0,"area":46.97,"population":22934.0,"inception_year":null}
+{"entity_id":"Q486860","entity_label":"Mountain View","zh":"山景城","jp":"マウンテンビュー","longitude":-122.0419444444,"latitude":37.3927777778,"elevation":32.0,"area":31.782541,"population":74066.0,"inception_year":null}
+{"entity_id":"Q487500","entity_label":"Spittal an der Drau","zh":"斯皮特安德勞","jp":"シュピッタル・アン・デア・ドラウ","longitude":13.4958333333,"latitude":46.7916666667,"elevation":560.0,"area":48.51,"population":15505.0,"inception_year":null}
+{"entity_id":"Q488004","entity_label":"Palm Springs","zh":"棕櫚泉","jp":"パーム・スプリングズ","longitude":-116.5302777778,"latitude":33.8238888889,"elevation":146.0,"area":246.3,"population":44552.0,"inception_year":null}
+{"entity_id":"Q488314","entity_label":"Alsfeld","zh":"阿尔斯费尔德","jp":"アルスフェルト","longitude":9.2711111111,"latitude":50.7511111111,"elevation":268.0,"area":129.69,"population":15889.0,"inception_year":null}
+{"entity_id":"Q488869","entity_label":"Benalmádena","zh":"贝纳尔马德纳","jp":"ベナルマデナ","longitude":-4.5535023117,"latitude":36.5968975,"elevation":280.0,"area":27.2,"population":69002.0,"inception_year":null}
+{"entity_id":"Q488946","entity_label":"Downey","zh":"唐尼","jp":"ダウニー","longitude":-118.1308333333,"latitude":33.9380555556,"elevation":36.0,"area":32.551171,"population":111772.0,"inception_year":1873.0}
+{"entity_id":"Q489197","entity_label":"Torrance","zh":"托兰斯","jp":"トーランス","longitude":-118.3406288,"latitude":33.8358492,"elevation":27.0,"area":53.232624,"population":145438.0,"inception_year":null}
+{"entity_id":"Q489806","entity_label":"Melk","zh":"梅爾克","jp":"メルク","longitude":15.33049,"latitude":48.22673,"elevation":213.0,"area":25.7,"population":5308.0,"inception_year":null}
+{"entity_id":"Q490025","entity_label":"Ratzeburg","zh":"拉策堡","jp":"ラッツェブルク","longitude":10.7566666667,"latitude":53.7016666667,"elevation":36.0,"area":30.29,"population":13866.0,"inception_year":null}
+{"entity_id":"Q490595","entity_label":"Daytona Beach","zh":"代托纳比奇","jp":"デイトナ・ビーチ","longitude":-81.0227777778,"latitude":29.2108333333,"elevation":4.0,"area":175.160448,"population":61005.0,"inception_year":1870.0}
+{"entity_id":"Q490732","entity_label":"Fort Collins","zh":"科林斯堡","jp":"フォート・コリンズ","longitude":-105.0833333333,"latitude":40.5666666667,"elevation":1525.0,"area":147.773282,"population":143986.0,"inception_year":1864.0}
+{"entity_id":"Q490744","entity_label":"Alameda","zh":"阿拉米達","jp":"アラメダ","longitude":-122.2569444444,"latitude":37.7638888889,"elevation":33.0,"area":59466127.0,"population":79277.0,"inception_year":1853.0}
+{"entity_id":"Q490903","entity_label":"Pendleton County","zh":"彭德爾頓縣","jp":"ペンドルトン郡","longitude":-79.36,"latitude":38.68,"elevation":667.0,"area":1808.0,"population":7695.0,"inception_year":1787.0}
+{"entity_id":"Q490937","entity_label":"Brooke County","zh":"布魯克縣","jp":"ブルック郡","longitude":-80.58,"latitude":40.27,"elevation":350.0,"area":239.0,"population":24069.0,"inception_year":1796.0}
+{"entity_id":"Q4914504","entity_label":"Binpur II community development block","zh":null,"jp":null,"longitude":86.6457367,"latitude":22.5322195,"elevation":83.0,"area":583.5,"population":164522.0,"inception_year":null}
+{"entity_id":"Q49162","entity_label":"Lowell","zh":"洛厄尔","jp":"ローウェル","longitude":-71.3147222222,"latitude":42.6394444444,"elevation":31.0,"area":37.621706,"population":109945.0,"inception_year":1653.0}
+{"entity_id":"Q49179","entity_label":"Worcester","zh":"伍斯特","jp":"ウースター","longitude":-71.7988888889,"latitude":42.2713888889,"elevation":146.0,"area":99.573291,"population":183016.0,"inception_year":1673.0}
+{"entity_id":"Q49193","entity_label":"Brockton","zh":"布罗克顿","jp":"ブロックトン","longitude":-71.0188888889,"latitude":42.0833333333,"elevation":34.0,"area":55.727035,"population":1953.0,"inception_year":1700.0}
+{"entity_id":"Q49222","entity_label":"Chesapeake","zh":"切萨皮克","jp":"チェサピーク","longitude":-76.287405,"latitude":36.767398,"elevation":3.0,"area":908.9,"population":223533.0,"inception_year":1963.0}
+{"entity_id":"Q49231","entity_label":"Norfolk","zh":"諾福克","jp":"ノーフォーク","longitude":-76.2852777778,"latitude":36.8469444444,"elevation":10.0,"area":249.682967,"population":242937.0,"inception_year":1682.0}
+{"entity_id":"Q492342","entity_label":"Fredericksburg","zh":"弗雷德里克斯堡","jp":"フレデリックスバーグ","longitude":-77.470778,"latitude":38.301829,"elevation":18.0,"area":27.220477,"population":24454.0,"inception_year":1728.0}
+{"entity_id":"Q49238","entity_label":"Greensboro","zh":"格林斯伯勒","jp":"グリーンズボロ","longitude":-79.8194444444,"latitude":36.08,"elevation":272.0,"area":346.046205,"population":279639.0,"inception_year":1808.0}
+{"entity_id":"Q49239","entity_label":"Toledo","zh":"托莱多","jp":"トレド","longitude":-83.5377777778,"latitude":41.6527777778,"elevation":187.0,"area":217.953266,"population":1222.0,"inception_year":1833.0}
+{"entity_id":"Q49247","entity_label":"Anaheim","zh":"阿納海姆","jp":"アナハイム","longitude":-117.8897222222,"latitude":33.8361111111,"elevation":157.0,"area":131.0,"population":345556.0,"inception_year":1857.0}
+{"entity_id":"Q49255","entity_label":"Tampa","zh":"坦帕","jp":"タンパ","longitude":-82.4586111111,"latitude":27.9475,"elevation":30.0,"area":453.805005,"population":347645.0,"inception_year":1823.0}
+{"entity_id":"Q49256","entity_label":"Bakersfield","zh":"贝克斯菲尔德","jp":"ベーカーズフィールド","longitude":-119.0188888889,"latitude":35.3733333333,"elevation":123.0,"area":389.17646,"population":347483.0,"inception_year":1869.0}
+{"entity_id":"Q49268","entity_label":"Fort Wayne","zh":"韦恩堡","jp":"フォート・ウェイン","longitude":-85.13915,"latitude":41.08045,"elevation":247.0,"area":287.037959,"population":253691.0,"inception_year":1794.0}
+{"entity_id":"Q492744","entity_label":"Mijas","zh":"米哈斯","jp":"ミハス","longitude":-4.6372222222,"latitude":36.5955555556,"elevation":428.0,"area":148.8,"population":85600.0,"inception_year":null}
+{"entity_id":"Q494295","entity_label":"Owensboro","zh":"欧文斯伯勒","jp":"オーエンズボロ","longitude":-87.11839,"latitude":37.757748,"elevation":120.0,"area":56.109022,"population":57265.0,"inception_year":1797.0}
+{"entity_id":"Q494299","entity_label":"Landsberg am Lech","zh":"莱希河畔兰茨贝格","jp":"ランツベルク・アム・レヒ","longitude":10.8689305556,"latitude":48.0527694444,"elevation":585.0,"area":57.9,"population":19230.0,"inception_year":null}
+{"entity_id":"Q49605","entity_label":"Montecatini Terme","zh":"蒙特卡蒂尼-泰尔梅","jp":"モンテカティーニ・テルメ","longitude":10.7711111111,"latitude":43.8827777778,"elevation":29.0,"area":17.69,"population":20409.0,"inception_year":null}
+{"entity_id":"Q496424","entity_label":"Calatayud","zh":"卡拉泰乌德","jp":"カラタユー","longitude":-1.633333,"latitude":41.35,"elevation":530.0,"area":154.245778,"population":20926.0,"inception_year":null}
+{"entity_id":"Q496499","entity_label":"Kazuno","zh":"鹿角市","jp":"鹿角市","longitude":140.7885,"latitude":40.2157777778,"elevation":29.0,"area":707.52,"population":28929.0,"inception_year":1972.0}
+{"entity_id":"Q499196","entity_label":"Costa Mesa","zh":"科斯塔梅薩","jp":"コスタ・メサ","longitude":-117.91,"latitude":33.67,"elevation":30.0,"area":40.934837,"population":109960.0,"inception_year":1776.0}
+{"entity_id":"Q499404","entity_label":"Arvidsjaur Municipality","zh":"阿尔维斯尧尔市镇","jp":"アーヴィズヤール自治体","longitude":19.1166666667,"latitude":65.5833333333,"elevation":390.0,"area":6126.32,"population":6450.0,"inception_year":1971.0}
+{"entity_id":"Q500217","entity_label":"Växjö Municipality","zh":"韦克舍市镇","jp":"ベクショー・コミューン","longitude":14.8,"latitude":56.8833333333,"elevation":167.0,"area":1914.0,"population":85991.0,"inception_year":1971.0}
+{"entity_id":"Q50079","entity_label":"Celano","zh":"切拉诺","jp":"チェラーノ","longitude":13.54775,"latitude":42.0843055556,"elevation":840.0,"area":82.8,"population":10885.0,"inception_year":null}
+{"entity_id":"Q501345","entity_label":"Frederick County","zh":"弗雷德里克县 (马里兰州)","jp":"フレデリック郡","longitude":-77.4,"latitude":39.47,"elevation":269.0,"area":1728.0,"population":225721.0,"inception_year":1748.0}
+{"entity_id":"Q50195","entity_label":"Imola","zh":"伊莫拉","jp":"イーモラ","longitude":11.7147222222,"latitude":44.3530555556,"elevation":47.0,"area":205.02,"population":69909.0,"inception_year":null}
+{"entity_id":"Q502249","entity_label":"Villena","zh":"比列纳","jp":"ビリェーナ","longitude":-0.8658333333,"latitude":38.635,"elevation":505.0,"area":345.6,"population":34834.0,"inception_year":null}
+{"entity_id":"Q502681","entity_label":"Miltenberg","zh":"米尔滕贝尔格","jp":"ミルテンベルク","longitude":9.2644444444,"latitude":49.7038888889,"elevation":129.0,"area":60.18,"population":8842.0,"inception_year":null}
+{"entity_id":"Q502993","entity_label":"Uherské Hradiště","zh":"烏赫爾堡","jp":"ウヘルスケー・フラジシュチェ","longitude":17.4596913535,"latitude":49.0697575495,"elevation":179.0,"area":21.256963,"population":25266.0,"inception_year":null}
+{"entity_id":"Q505433","entity_label":"Waldshut-Tiengen","zh":"瓦尔茨胡特-廷根","jp":"ヴァルツフート＝ティーンゲン","longitude":8.2144444444,"latitude":47.6230555556,"elevation":341.0,"area":77.98,"population":23674.0,"inception_year":null}
+{"entity_id":"Q506451","entity_label":"Fort Myers","zh":"迈尔斯堡","jp":"フォートマイヤーズ","longitude":-81.8333333333,"latitude":26.6166666667,"elevation":3.0,"area":126.841827,"population":65725.0,"inception_year":1886.0}
+{"entity_id":"Q5065","entity_label":"Central Sulawesi","zh":"中苏拉威西省","jp":"中部スラウェシ州","longitude":121.0,"latitude":-1.0,"elevation":570.0,"area":61841.29,"population":2633420.0,"inception_year":1964.0}
+{"entity_id":"Q5067","entity_label":"Gorontalo","zh":"哥伦打洛省","jp":"ゴロンタロ州","longitude":123.0,"latitude":0.666667,"elevation":43.0,"area":12215.44,"population":1192737.0,"inception_year":2000.0}
+{"entity_id":"Q508288","entity_label":"Laurens County","zh":"勞倫斯縣","jp":"ローレンス郡","longitude":-82.00593,"latitude":34.48357,"elevation":177.0,"area":1875.0,"population":66537.0,"inception_year":1785.0}
+{"entity_id":"Q5092","entity_label":"Baltimore","zh":"巴爾的摩","jp":"ボルティモア","longitude":-76.615,"latitude":39.2863888889,"elevation":10.0,"area":238.411179,"population":621210.0,"inception_year":1729.0}
+{"entity_id":"Q509880","entity_label":"Franklin County","zh":"富蘭克林縣","jp":"フランクリン郡","longitude":-72.912,"latitude":44.85748,"elevation":218.0,"area":1792.0,"population":47746.0,"inception_year":1792.0}
+{"entity_id":"Q51183","entity_label":"Atessa","zh":"阿泰萨","jp":"アテッサ","longitude":14.45,"latitude":42.0666666667,"elevation":435.0,"area":110.98,"population":10580.0,"inception_year":null}
+{"entity_id":"Q511922","entity_label":"Danville","zh":"丹維爾","jp":"ダンビル","longitude":-79.404404,"latitude":36.587238,"elevation":162.0,"area":113.672997,"population":42884.0,"inception_year":1792.0}
+{"entity_id":"Q511935","entity_label":"Harrisonburg","zh":"哈里森堡","jp":"ハリソンバーグ","longitude":-78.8689,"latitude":38.4494,"elevation":404.0,"area":45.039717,"population":49059.0,"inception_year":1779.0}
+{"entity_id":"Q512951","entity_label":"Lake County","zh":"萊克縣","jp":"レイク郡","longitude":-87.38,"latitude":41.48,"elevation":663.0,"area":1622.0,"population":496005.0,"inception_year":1837.0}
+{"entity_id":"Q515423","entity_label":"Bad Waldsee","zh":"巴德瓦尔策","jp":"バート・ヴァルトゼー","longitude":9.7519444444,"latitude":47.9211111111,"elevation":588.0,"area":116.3,"population":10884.0,"inception_year":null}
+{"entity_id":"Q515573","entity_label":"Hanzhong","zh":"汉中市","jp":"漢中市","longitude":107.02598,"latitude":33.07938,"elevation":500.0,"area":27096.43,"population":3416196.0,"inception_year":1996.0}
+{"entity_id":"Q515712","entity_label":"Yulin","zh":"榆林市","jp":"楡林市","longitude":109.73881,"latitude":38.26548,"elevation":1084.0,"area":42920.18,"population":3634750.0,"inception_year":1969.0}
+{"entity_id":"Q516529","entity_label":"Seligenstadt","zh":"塞利根斯塔特","jp":"ゼーリゲンシュタット","longitude":8.9753472222,"latitude":50.0440972222,"elevation":111.0,"area":30.85,"population":21250.0,"inception_year":null}
+{"entity_id":"Q51834","entity_label":"Mola di Bari","zh":"莫拉-迪巴里","jp":"モーラ・ディ・バーリ","longitude":17.0833333333,"latitude":41.0666666667,"elevation":15.0,"area":50.94,"population":25554.0,"inception_year":null}
+{"entity_id":"Q52020","entity_label":"Martina Franca","zh":"马丁纳弗兰卡","jp":"マルティーナ・フランカ","longitude":17.3333333333,"latitude":40.7,"elevation":431.0,"area":299.72,"population":49029.0,"inception_year":null}
+{"entity_id":"Q521521","entity_label":"Köpenick","zh":"克珀尼克","jp":"ベルリン＝ケーペニック","longitude":13.5772222222,"latitude":52.4458333333,"elevation":32.0,"area":34.9,"population":62569.0,"inception_year":null}
+{"entity_id":"Q523240","entity_label":"Concord","zh":"康科特","jp":"コンコード","longitude":-71.3494444444,"latitude":42.4602777778,"elevation":43.0,"area":67.4,"population":18491.0,"inception_year":1635.0}
+{"entity_id":"Q5239","entity_label":"Vladikavkaz","zh":"弗拉季高加索","jp":"ウラジカフカス","longitude":44.6775,"latitude":43.04,"elevation":692.0,"area":291.0,"population":2036.0,"inception_year":1784.0}
+{"entity_id":"Q52471","entity_label":"Ogden","zh":"奥格登","jp":"オグデン","longitude":-111.9611111111,"latitude":41.2277777778,"elevation":1310.0,"area":70.58718,"population":83793.0,"inception_year":1846.0}
+{"entity_id":"Q52502","entity_label":"Gothenburg Municipality","zh":"哥德堡市镇","jp":"イェーテボリ市","longitude":11.9333333333,"latitude":57.7,"elevation":12.0,"area":462.0,"population":984761.0,"inception_year":1971.0}
+{"entity_id":"Q52981","entity_label":"Faenza","zh":"法恩扎","jp":"ファエンツァ","longitude":11.8833333333,"latitude":44.2855555556,"elevation":44.0,"area":216.0,"population":58541.0,"inception_year":null}
+{"entity_id":"Q52998","entity_label":"Richmond Hill","zh":"里士满希尔","jp":"リッチモンド・ヒル","longitude":-79.4372222222,"latitude":43.8713888889,"elevation":233.0,"area":100.95,"population":185541.0,"inception_year":1873.0}
+{"entity_id":"Q532344","entity_label":"Parsippany-Troy Hills","zh":"帕西帕尼-特洛伊山市","jp":"パーシッパニー","longitude":-74.4233,"latitude":40.8596,"elevation":24.0,"area":65.771,"population":53238.0,"inception_year":null}
+{"entity_id":"Q534571","entity_label":"Marsaskala","zh":"馬爾薩斯卡拉","jp":"マルサスカラ","longitude":14.5675,"latitude":35.8625,"elevation":12.0,"area":5.4,"population":12134.0,"inception_year":null}
+{"entity_id":"Q54134","entity_label":"Newburyport","zh":"纽伯里波特","jp":"ニューベリーポート","longitude":-70.8772222222,"latitude":42.8125,"elevation":11.0,"area":27.735483,"population":17189.0,"inception_year":1635.0}
+{"entity_id":"Q54149","entity_label":"Malden","zh":"莫尔登","jp":"モールデン","longitude":-71.0666666667,"latitude":42.425,"elevation":4.0,"area":13.164315,"population":61246.0,"inception_year":1640.0}
+{"entity_id":"Q5426","entity_label":"Izhevsk","zh":"伊熱夫斯克","jp":"イジェフスク","longitude":53.2166666667,"latitude":56.85,"elevation":140.0,"area":315.15,"population":643496.0,"inception_year":1760.0}
+{"entity_id":"Q54264","entity_label":"Newport","zh":"纽波特","jp":"ニューポート","longitude":-71.312622,"latitude":41.488002,"elevation":9.0,"area":29.503412,"population":2203.0,"inception_year":1639.0}
+{"entity_id":"Q544890","entity_label":"Plainfield","zh":"普兰菲尔德","jp":"プレインフィールド","longitude":-74.4161111111,"latitude":40.6152777778,"elevation":29.0,"area":15.45864,"population":49808.0,"inception_year":1847.0}
+{"entity_id":"Q5475","entity_label":"Treviso","zh":"特雷維索","jp":"トレヴィーゾ","longitude":12.2422194444,"latitude":45.6722194444,"elevation":15.0,"area":55.58,"population":83449.0,"inception_year":null}
+{"entity_id":"Q54880","entity_label":"Valencia","zh":"巴伦西亚","jp":"バレンシア","longitude":-68.0,"latitude":10.1666666667,"elevation":520.0,"area":119.0,"population":1696662.0,"inception_year":1555.0}
+{"entity_id":"Q54939","entity_label":"Province of Valencia","zh":"巴倫西亞省","jp":"バレンシア県","longitude":-0.3766666667,"latitude":39.4772222222,"elevation":361.0,"area":10763.0,"population":2589312.0,"inception_year":null}
+{"entity_id":"Q5540","entity_label":"Penza","zh":"奔萨","jp":"ペンザ","longitude":45.0,"latitude":53.2,"elevation":150.0,"area":290.377,"population":524632.0,"inception_year":1663.0}
+{"entity_id":"Q55416","entity_label":"Chioggia","zh":"基奧賈","jp":"キオッジャ","longitude":12.27854,"latitude":45.21891,"elevation":2.0,"area":187.91,"population":49689.0,"inception_year":null}
+{"entity_id":"Q5647","entity_label":"Sovetsk","zh":"苏维埃茨克","jp":"ソヴィェツク","longitude":21.8863888889,"latitude":55.0808333333,"elevation":10.0,"area":44.4,"population":31941.0,"inception_year":1288.0}
+{"entity_id":"Q5655","entity_label":"Chernyakhovsk","zh":"切尔尼亚霍夫斯克","jp":"チェルニャホフスク","longitude":21.8166666667,"latitude":54.6333333333,"elevation":30.0,"area":58.0,"population":29063.0,"inception_year":1336.0}
+{"entity_id":"Q572041","entity_label":"Antequera","zh":"安特克拉","jp":"アンテケーラ","longitude":-4.5596649,"latitude":37.0183652,"elevation":575.0,"area":749.34,"population":41620.0,"inception_year":null}
+{"entity_id":"Q572089","entity_label":"Hechi","zh":"河池市","jp":"河池市","longitude":108.085,"latitude":24.6927777778,"elevation":195.0,"area":33476.18,"population":3545700.0,"inception_year":null}
+{"entity_id":"Q575316","entity_label":"Cerritos","zh":"喜瑞都","jp":"セリトス","longitude":-118.07,"latitude":33.87,"elevation":46.0,"area":22.928683,"population":49041.0,"inception_year":null}
+{"entity_id":"Q577878","entity_label":"Rock Island","zh":"洛克島","jp":"ロック・アイランド","longitude":-90.5730555556,"latitude":41.4891666667,"elevation":184.0,"area":44.190607,"population":39018.0,"inception_year":1841.0}
+{"entity_id":"Q57944","entity_label":"Annaberg-Buchholz","zh":"安娜贝格-布赫霍尔茨","jp":"アンナベルク゠ブーフホルツ","longitude":13.0022222222,"latitude":50.58,"elevation":635.0,"area":27.7,"population":20394.0,"inception_year":null}
+{"entity_id":"Q581591","entity_label":"Gangkofen","zh":"冈科芬","jp":"ガングコフェン","longitude":12.5633333333,"latitude":48.4369444444,"elevation":439.0,"area":108.82,"population":6095.0,"inception_year":null}
+{"entity_id":"Q582121","entity_label":"Bradenton","zh":"布雷登顿","jp":"ブレイデントン","longitude":-82.5833333333,"latitude":27.4833333333,"elevation":1.83,"area":44.043954,"population":50672.0,"inception_year":1842.0}
+{"entity_id":"Q58477","entity_label":"Capua","zh":"卡普阿","jp":"カプア","longitude":14.2138888889,"latitude":41.1055555556,"elevation":25.0,"area":48.6,"population":18293.0,"inception_year":null}
+{"entity_id":"Q58650","entity_label":"Zhangjiakou","zh":"张家口","jp":"張家口市","longitude":114.88114,"latitude":40.81078,"elevation":716.0,"area":36796.53,"population":4345485.0,"inception_year":null}
+{"entity_id":"Q5867","entity_label":"Vukovar","zh":"武科瓦尔","jp":"ヴコヴァル","longitude":19.0033333333,"latitude":45.35,"elevation":108.0,"area":100.1,"population":24938.0,"inception_year":null}
+{"entity_id":"Q589460","entity_label":"Livingston","zh":"李文斯顿","jp":"リヴィングストン","longitude":-74.3263888889,"latitude":40.7833333333,"elevation":88.0,"area":36.472,"population":29366.0,"inception_year":null}
+{"entity_id":"Q59100","entity_label":"Shantou","zh":"汕头市","jp":"汕頭市","longitude":116.6822222222,"latitude":23.3538888889,"elevation":51.0,"area":2199.04,"population":5502031.0,"inception_year":null}
+{"entity_id":"Q59101","entity_label":"Narvik","zh":"纳尔维克","jp":"ナルヴィク","longitude":17.42777,"latitude":68.43828,"elevation":6.0,"area":6.78,"population":14141.0,"inception_year":1902.0}
+{"entity_id":"Q5942","entity_label":"Altai Krai","zh":"阿尔泰边疆区","jp":"アルタイ地方","longitude":82.6166666667,"latitude":52.7666666667,"elevation":202.0,"area":169100.0,"population":2376660.0,"inception_year":1937.0}
+{"entity_id":"Q60038","entity_label":"Štúrovo","zh":"什圖羅沃","jp":"シュトゥーロヴォ","longitude":18.7180555556,"latitude":47.7991666667,"elevation":109.0,"area":13.44,"population":10524.0,"inception_year":1075.0}
+{"entity_id":"Q6014","entity_label":"Barnaul","zh":"巴尔瑙尔","jp":"バルナウル","longitude":83.7872222222,"latitude":53.3566666667,"elevation":180.0,"area":322.0,"population":635585.0,"inception_year":1730.0}
+{"entity_id":"Q6046","entity_label":"Novara","zh":"諾瓦拉","jp":"ノヴァーラ","longitude":8.62,"latitude":45.45,"elevation":162.0,"area":103.05,"population":104471.0,"inception_year":null}
+{"entity_id":"Q604810","entity_label":"Markina-Xemein","zh":"马尔基纳-赫门","jp":"マルキナ","longitude":-2.4963888889,"latitude":43.2688888889,"elevation":85.0,"area":45.22,"population":4982.0,"inception_year":1952.0}
+{"entity_id":"Q60537","entity_label":"Napa","zh":"纳帕","jp":"ナパ","longitude":-122.3,"latitude":38.3,"elevation":20.0,"area":46.743964,"population":159.0,"inception_year":null}
+{"entity_id":"Q6088","entity_label":"Alessandria","zh":"亚历山德里亚","jp":"アレッサンドリア","longitude":8.62,"latitude":44.9133305556,"elevation":95.0,"area":203.57,"population":93861.0,"inception_year":null}
+{"entity_id":"Q6122","entity_label":"Asti","zh":"阿斯蒂","jp":"アスティ","longitude":8.2069444444,"latitude":44.9,"elevation":123.0,"area":151.31,"population":76183.0,"inception_year":null}
+{"entity_id":"Q6149","entity_label":"Soest","zh":"索斯特","jp":"ゾースト","longitude":8.1091666667,"latitude":51.5711111111,"elevation":90.0,"area":85.81,"population":47974.0,"inception_year":1449.0}
+{"entity_id":"Q61698","entity_label":"Büsingen am Hochrhein","zh":"莱茵河上游比辛根","jp":"ビュージンゲン","longitude":8.6902777778,"latitude":47.6969444444,"elevation":395.0,"area":7.63,"population":841.0,"inception_year":null}
+{"entity_id":"Q61928","entity_label":"Vaihingen an der Enz","zh":"恩茨河畔法伊英根","jp":"ファイインゲン・アン・デア・エンツ","longitude":8.9563888889,"latitude":48.9327777778,"elevation":217.0,"area":73.41,"population":29308.0,"inception_year":null}
+{"entity_id":"Q6221","entity_label":"Brescia","zh":"布雷西亚","jp":"ブレーシャ","longitude":10.2202805556,"latitude":45.5388888889,"elevation":149.0,"area":90.34,"population":196359.0,"inception_year":null}
+{"entity_id":"Q6230","entity_label":"Lippe","zh":"利珀县","jp":"リッペ郡","longitude":8.9166666667,"latitude":52.0,"elevation":129.0,"area":1246.21,"population":348391.0,"inception_year":1973.0}
+{"entity_id":"Q62469","entity_label":"Bollnäs Municipality","zh":"博尔奈斯市镇","jp":null,"longitude":16.4,"latitude":61.35,"elevation":58.0,"area":1826.9,"population":26937.0,"inception_year":1971.0}
+{"entity_id":"Q6247","entity_label":"Mantua","zh":"曼托瓦","jp":"マントヴァ","longitude":10.7911111111,"latitude":45.1563888889,"elevation":19.0,"area":63.0,"population":48103.0,"inception_year":null}
+{"entity_id":"Q6250","entity_label":"Western Sahara","zh":"西撒哈拉","jp":"西サハラ","longitude":-13.0,"latitude":25.0,"elevation":237.0,"area":266000.0,"population":582000.0,"inception_year":null}
+{"entity_id":"Q6252","entity_label":"Monza","zh":"蒙扎","jp":"モンツァ","longitude":9.2736111111,"latitude":45.5836111111,"elevation":162.0,"area":33.09,"population":123151.0,"inception_year":null}
+{"entity_id":"Q6257","entity_label":"Mettmann","zh":"梅特曼县","jp":"メットマン郡","longitude":7.0,"latitude":51.25,"elevation":143.0,"area":407.22,"population":485684.0,"inception_year":null}
+{"entity_id":"Q63013","entity_label":"vannes","zh":"比尼昂","jp":null,"longitude":-2.7744444444,"latitude":47.8791666667,"elevation":53.0,"area":45.84,"population":2770.0,"inception_year":null}
+{"entity_id":"Q6328","entity_label":"Mittelsachsen","zh":"中萨克森县","jp":"ミッテルザクセン郡","longitude":13.1833333333,"latitude":50.9166666667,"elevation":550.0,"area":2116.85,"population":306185.0,"inception_year":2008.0}
+{"entity_id":"Q6337","entity_label":"Vogtlandkreis","zh":"福格特兰县","jp":"フォクトランド","longitude":12.2666666667,"latitude":50.4333333333,"elevation":468.0,"area":1309.9,"population":227796.0,"inception_year":1996.0}
+{"entity_id":"Q6395054","entity_label":"Keshpur community development block","zh":null,"jp":null,"longitude":87.461149,"latitude":22.554497,"elevation":43.0,"area":483.15,"population":339248.0,"inception_year":null}
+{"entity_id":"Q63970","entity_label":"Herisau","zh":"黑里紹","jp":"ヘリザウ","longitude":9.2786,"latitude":47.3851,"elevation":771.0,"area":25.2,"population":15222.0,"inception_year":null}
+{"entity_id":"Q64","entity_label":"Berlin","zh":"柏林","jp":"ベルリン","longitude":13.3833333333,"latitude":52.5166666667,"elevation":34.0,"area":891.69,"population":1200.0,"inception_year":1244.0}
+{"entity_id":"Q640716","entity_label":"Trets","zh":"特雷茨","jp":null,"longitude":5.6858333333,"latitude":43.4469444444,"elevation":249.0,"area":70.31,"population":10719.0,"inception_year":null}
+{"entity_id":"Q64087","entity_label":"Baar","zh":"巴爾","jp":"バール (スイス)","longitude":8.5263888889,"latitude":47.1955555556,"elevation":443.0,"area":24.83,"population":24232.0,"inception_year":null}
+{"entity_id":"Q641","entity_label":"Venice","zh":"威尼斯","jp":"ヴェネツィア","longitude":12.3319444444,"latitude":45.4397222222,"elevation":2.0,"area":415.9,"population":264579.0,"inception_year":421.0}
+{"entity_id":"Q64178","entity_label":"Maienfeld","zh":"邁恩費爾德","jp":"マイエンフェルト","longitude":9.5308333333,"latitude":47.0077777778,"elevation":504.0,"area":32.33,"population":2860.0,"inception_year":null}
+{"entity_id":"Q643695","entity_label":"Argostoli","zh":"阿尔戈斯托利翁","jp":"アルゴストリ","longitude":20.4883333333,"latitude":38.1738888889,"elevation":10.0,"area":157670.0,"population":10982.0,"inception_year":null}
+{"entity_id":"Q6441","entity_label":"Montpellier","zh":"蒙彼利埃","jp":"モンペリエ","longitude":3.8772305556,"latitude":43.6109194444,"elevation":7.0,"area":56.88,"population":272084.0,"inception_year":null}
+{"entity_id":"Q6454","entity_label":"Calais","zh":"加来","jp":"カレー","longitude":1.8555555556,"latitude":50.9475,"elevation":0.0,"area":33.5,"population":72589.0,"inception_year":null}
+{"entity_id":"Q64567","entity_label":"Buochs","zh":"布奧克斯","jp":"ブオッシュ","longitude":8.42068,"latitude":46.97463,"elevation":435.0,"area":12.04,"population":5409.0,"inception_year":null}
+{"entity_id":"Q64647","entity_label":"Vaz\/Obervaz","zh":"瓦茨","jp":null,"longitude":9.55,"latitude":46.7163888889,"elevation":1300.0,"area":42.51,"population":2630.0,"inception_year":501.0}
+{"entity_id":"Q646725","entity_label":"Dénia","zh":"德尼亚","jp":"デニア","longitude":0.1086111111,"latitude":38.8402777778,"elevation":22.0,"area":66.2,"population":44450.0,"inception_year":null}
+{"entity_id":"Q6487","entity_label":"Antalya","zh":"安塔利亚","jp":"アンタルヤ","longitude":30.69556,"latitude":36.90812,"elevation":30.0,"area":1417.0,"population":2426356.0,"inception_year":null}
+{"entity_id":"Q6506","entity_label":"Varna","zh":"瓦爾納","jp":"ヴァルナ","longitude":27.91108,"latitude":43.211375,"elevation":38.0,"area":154.236,"population":369162.0,"inception_year":-575.0}
+{"entity_id":"Q653446","entity_label":"Tsuchiura","zh":"土浦市","jp":"土浦市","longitude":140.2045,"latitude":36.0782777778,"elevation":30.0,"area":122.89,"population":137825.0,"inception_year":1940.0}
+{"entity_id":"Q656699","entity_label":"Montsoreau","zh":"蒙索罗","jp":"モンソロー","longitude":0.0569444444,"latitude":47.2163888889,"elevation":27.0,"area":5.19,"population":454.0,"inception_year":null}
+{"entity_id":"Q6572","entity_label":"Rovigo","zh":"罗维戈","jp":"ロヴィーゴ","longitude":11.794,"latitude":45.0809,"elevation":7.0,"area":108.81,"population":51715.0,"inception_year":null}
+{"entity_id":"Q65777","entity_label":"Kemmental","zh":"克門塔爾","jp":"ケメンタル","longitude":9.1663888889,"latitude":47.6163888889,"elevation":548.0,"area":28.4,"population":2494.0,"inception_year":null}
+{"entity_id":"Q6582","entity_label":"Carcassonne","zh":"卡尔卡松","jp":"カルカソンヌ","longitude":2.3513888889,"latitude":43.2158333333,"elevation":81.0,"area":65.08,"population":46724.0,"inception_year":null}
+{"entity_id":"Q659597","entity_label":"Baden District","zh":"巴登区","jp":"バーデン区","longitude":8.3,"latitude":47.4666666667,"elevation":478.0,"area":153.07,"population":122096.0,"inception_year":null}
+{"entity_id":"Q6610","entity_label":"Yakutsk","zh":"雅库茨克","jp":"ヤクーツク","longitude":129.7319444444,"latitude":62.0272222222,"elevation":95.0,"area":122.0,"population":303836.0,"inception_year":1632.0}
+{"entity_id":"Q66117","entity_label":"Morelos","zh":"莫雷洛斯州","jp":"モレロス州","longitude":-99.0702777778,"latitude":18.7475,"elevation":1169.0,"area":4879.0,"population":1777227.0,"inception_year":1869.0}
+{"entity_id":"Q662224","entity_label":"Olvera","zh":"奥尔维拉","jp":"オルベラ","longitude":-5.2599069,"latitude":36.9346499,"elevation":643.0,"area":194.0,"population":8397.0,"inception_year":null}
+{"entity_id":"Q6625","entity_label":"Agen","zh":"阿让","jp":"アジャン","longitude":0.6186111111,"latitude":44.2030555556,"elevation":48.0,"area":11.49,"population":34344.0,"inception_year":null}
+{"entity_id":"Q66307","entity_label":"Hauptwil-Gottshaus","zh":"豪普特維爾-戈特斯豪斯","jp":null,"longitude":9.2830555556,"latitude":47.4663888889,"elevation":550.0,"area":12.5,"population":1943.0,"inception_year":null}
+{"entity_id":"Q66582","entity_label":"Ringgenberg","zh":"林根貝格","jp":null,"longitude":7.8951,"latitude":46.7029,"elevation":602.0,"area":8.5,"population":2663.0,"inception_year":null}
+{"entity_id":"Q66629","entity_label":"Saanen","zh":"萨嫩","jp":"ザーネン","longitude":7.2663888889,"latitude":46.4830555556,"elevation":1014.0,"area":120.06,"population":6901.0,"inception_year":null}
+{"entity_id":"Q6667298","entity_label":"Logar Province","zh":"洛加尔省","jp":"ローガル州","longitude":69.2,"latitude":34.0,"elevation":2370.0,"area":3879.8,"population":442037.0,"inception_year":null}
+{"entity_id":"Q668546","entity_label":"Davis","zh":"戴維斯","jp":"デイビス","longitude":-121.7380555556,"latitude":38.5538888889,"elevation":52.0,"area":25.697725,"population":65622.0,"inception_year":1868.0}
+{"entity_id":"Q67165","entity_label":"Berg","zh":"貝格","jp":null,"longitude":9.1663888889,"latitude":47.5663888889,"elevation":540.0,"area":13.1,"population":3328.0,"inception_year":null}
+{"entity_id":"Q67501","entity_label":"Quinto","zh":"昆托","jp":null,"longitude":8.7,"latitude":46.5166666667,"elevation":1011.0,"area":75.2,"population":1044.0,"inception_year":null}
+{"entity_id":"Q6753","entity_label":"Banyuls-sur-Mer","zh":"滨海巴纽尔斯","jp":"バニュルス＝シュル＝メール","longitude":3.1275,"latitude":42.4822222222,"elevation":0.0,"area":42.43,"population":4681.0,"inception_year":null}
+{"entity_id":"Q6761","entity_label":"Livorno","zh":"里窝那","jp":"リヴォルノ","longitude":10.3166666667,"latitude":43.55,"elevation":3.0,"area":104.71,"population":159431.0,"inception_year":1577.0}
+{"entity_id":"Q67986","entity_label":"Rovio","zh":"羅維奧","jp":null,"longitude":8.9833333333,"latitude":45.9333333333,"elevation":497.0,"area":5.6,"population":838.0,"inception_year":null}
+{"entity_id":"Q680463","entity_label":"Roissy-en-France","zh":"法兰西地区鲁瓦西","jp":"ロワシー＝アン＝フランス","longitude":2.5180555556,"latitude":49.0041666667,"elevation":100.0,"area":14.09,"population":2833.0,"inception_year":null}
+{"entity_id":"Q68108","entity_label":"Beatenberg","zh":"貝阿滕貝格","jp":"ベアテンベルク","longitude":7.8,"latitude":46.6997222222,"elevation":1129.0,"area":29.2,"population":1208.0,"inception_year":null}
+{"entity_id":"Q6816","entity_label":"Ulan-Ude","zh":"烏蘭烏德","jp":"ウラン・ウデ","longitude":107.6063888889,"latitude":51.8272222222,"elevation":500.0,"area":347.6,"population":430550.0,"inception_year":1666.0}
+{"entity_id":"Q68195","entity_label":"Pura","zh":"普拉","jp":"プラ","longitude":8.86551,"latitude":45.98316,"elevation":387.0,"area":3.1,"population":1364.0,"inception_year":null}
+{"entity_id":"Q68244","entity_label":"Wohlen","zh":"沃倫","jp":"ヴォーレン","longitude":8.2777777778,"latitude":47.3505555556,"elevation":420.0,"area":12.4,"population":14879.0,"inception_year":null}
+{"entity_id":"Q68277","entity_label":"Buchs","zh":"布克斯","jp":"ブックス","longitude":9.4711111111,"latitude":47.1655555556,"elevation":451.0,"area":15.95,"population":12531.0,"inception_year":null}
+{"entity_id":"Q68286","entity_label":"Horgen","zh":"霍尔根","jp":"ホルゲン","longitude":8.5975,"latitude":47.2608333333,"elevation":408.0,"area":30.75,"population":22476.0,"inception_year":-3400.0}
+{"entity_id":"Q6842070","entity_label":"Middletown","zh":"米德尔敦","jp":"ミドルタウン","longitude":-74.6105555556,"latitude":42.1691666667,"elevation":410.0,"area":252.0,"population":3750.0,"inception_year":1789.0}
+{"entity_id":"Q6850","entity_label":"Peine","zh":"派讷","jp":"パイネ","longitude":10.2336111111,"latitude":52.3202777778,"elevation":68.0,"area":119.84,"population":49759.0,"inception_year":null}
+{"entity_id":"Q685857","entity_label":"Medgidia","zh":"梅吉迪亞","jp":"メドジディア","longitude":28.2613888889,"latitude":44.2502777778,"elevation":75.0,"area":90.17,"population":39780.0,"inception_year":1856.0}
+{"entity_id":"Q68977","entity_label":"Conty","zh":"孔蒂","jp":"コンティ","longitude":2.1516666667,"latitude":49.7405555556,"elevation":46.0,"area":23.72,"population":1705.0,"inception_year":null}
+{"entity_id":"Q69062","entity_label":"Collina d'Oro","zh":"科利納多羅","jp":null,"longitude":8.9166666667,"latitude":45.9833333333,"elevation":469.0,"area":6.91,"population":4911.0,"inception_year":null}
+{"entity_id":"Q69269","entity_label":"Bissone","zh":"比索內","jp":"ビッソーネ","longitude":8.9666666667,"latitude":45.95,"elevation":273.0,"area":1.8,"population":926.0,"inception_year":null}
+{"entity_id":"Q69503","entity_label":"Poschiavo","zh":"波斯基亞沃","jp":"ポスキアーヴォ","longitude":10.0497222222,"latitude":46.3333333333,"elevation":1014.0,"area":191.01,"population":3534.0,"inception_year":null}
+{"entity_id":"Q695411","entity_label":"Palm Beach","zh":"棕榈滩","jp":"パームビーチ","longitude":-80.0363888889,"latitude":26.7055555556,"elevation":2.0,"area":21.026742,"population":8751.0,"inception_year":1911.0}
+{"entity_id":"Q69612","entity_label":"Sevelen","zh":"塞沃倫","jp":null,"longitude":9.4856888889,"latitude":47.1204305556,"elevation":470.0,"area":30.34,"population":5049.0,"inception_year":null}
+{"entity_id":"Q69765","entity_label":"Muri bei Bern","zh":"伯恩附近穆里","jp":"ムーリ・バイ・ベルン","longitude":7.4872222222,"latitude":46.9319444444,"elevation":558.0,"area":7.6,"population":12750.0,"inception_year":null}
+{"entity_id":"Q69774","entity_label":"Stäfa","zh":"施泰法","jp":"シュテファ","longitude":8.7328,"latitude":47.2401,"elevation":408.0,"area":8.59,"population":14389.0,"inception_year":null}
+{"entity_id":"Q699616","entity_label":"Ebensee am Traunsee","zh":"埃本塞","jp":"エベンゼー","longitude":13.77315,"latitude":47.81224,"elevation":443.0,"area":194.5,"population":7738.0,"inception_year":null}
+{"entity_id":"Q703158","entity_label":"Velké Meziříčí","zh":"大梅濟日奇","jp":"ヴェルケー・メズィジーチー","longitude":16.0122687567,"latitude":49.3552581316,"elevation":425.0,"area":40.664078,"population":6792.0,"inception_year":null}
+{"entity_id":"Q7038","entity_label":"Girona","zh":"赫罗纳","jp":"ジローナ","longitude":2.8166666667,"latitude":41.9833333333,"elevation":70.0,"area":39.1,"population":98255.0,"inception_year":null}
+{"entity_id":"Q7042","entity_label":"Amberg","zh":"安贝格","jp":"アンベルク","longitude":11.8483333333,"latitude":49.4444444444,"elevation":374.0,"area":5007.0,"population":41592.0,"inception_year":null}
+{"entity_id":"Q7047","entity_label":"Bad Kreuznach","zh":"巴特克罗伊茨纳赫","jp":"バート・クロイツナハ","longitude":7.8669444444,"latitude":49.8469444444,"elevation":104.0,"area":55.56,"population":48229.0,"inception_year":1227.0}
+{"entity_id":"Q70635","entity_label":"Glarus Nord","zh":"格拉鲁斯诺德","jp":null,"longitude":9.0630527778,"latitude":47.0991666667,"elevation":437.0,"area":147.0,"population":17198.0,"inception_year":2011.0}
+{"entity_id":"Q70716","entity_label":"Fieschertal","zh":"菲舍塔爾","jp":"フィエッシャータール","longitude":8.1333333333,"latitude":46.5,"elevation":1108.0,"area":172.96,"population":334.0,"inception_year":null}
+{"entity_id":"Q70925","entity_label":"Carnac","zh":"卡尔纳克","jp":"カルナック","longitude":-3.0777777778,"latitude":47.5847222222,"elevation":16.0,"area":32.71,"population":4183.0,"inception_year":null}
+{"entity_id":"Q715975","entity_label":"Taoyuan District","zh":"桃園區","jp":"桃園区","longitude":121.3111111111,"latitude":24.9888888889,"elevation":9.0,"area":34.8046,"population":443273.0,"inception_year":null}
+{"entity_id":"Q72111","entity_label":"Ercolano","zh":"埃爾科拉諾","jp":"エルコラーノ","longitude":14.3526083333,"latitude":40.8067916667,"elevation":44.0,"area":19.89,"population":53410.0,"inception_year":null}
+{"entity_id":"Q72425","entity_label":"Pozzuoli","zh":"波佐利","jp":"ポッツオーリ","longitude":14.1222222222,"latitude":40.8230555556,"elevation":28.0,"area":43.44,"population":81593.0,"inception_year":-521.0}
+{"entity_id":"Q727","entity_label":"Amsterdam","zh":"阿姆斯特丹","jp":"アムステルダム","longitude":4.8833333333,"latitude":52.3666666667,"elevation":-2.0,"area":219.0,"population":825080.0,"inception_year":1300.0}
+{"entity_id":"Q72732","entity_label":"Vico Equense","zh":"维科埃昆塞","jp":"ヴィーコ・エクエンセ","longitude":14.4333333333,"latitude":40.6666666667,"elevation":90.0,"area":29.38,"population":21002.0,"inception_year":null}
+{"entity_id":"Q736834","entity_label":"St. Cloud","zh":"聖克勞德","jp":"セイント・クラウド","longitude":-94.1702777778,"latitude":45.5538888889,"elevation":314.0,"area":106.395972,"population":67109.0,"inception_year":1856.0}
+{"entity_id":"Q740591","entity_label":"Resen Municipality","zh":"雷森市镇","jp":"レセン","longitude":21.0122,"latitude":41.0889,"elevation":865.0,"area":739.0,"population":14373.0,"inception_year":null}
+{"entity_id":"Q740863","entity_label":"Česká Lípa","zh":"捷克利帕","jp":"チェスカー・リーパ","longitude":14.5377471024,"latitude":50.6855842913,"elevation":258.0,"area":66.096326,"population":36805.0,"inception_year":null}
+{"entity_id":"Q75336","entity_label":"Chaoyang","zh":"朝阳市","jp":"朝陽市","longitude":120.44856,"latitude":41.57567,"elevation":170.0,"area":19697.78,"population":3044641.0,"inception_year":null}
+{"entity_id":"Q755420","entity_label":"Athens","zh":"阿森斯","jp":"アセンズ","longitude":-82.1011111111,"latitude":39.3291666667,"elevation":219.0,"area":26.01888,"population":21342.0,"inception_year":1797.0}
+{"entity_id":"Q755698","entity_label":"Svitavy","zh":"斯維塔維","jp":"スヴィタヴィ","longitude":16.4683385395,"latitude":49.7559659177,"elevation":435.0,"area":31.332927,"population":17040.0,"inception_year":null}
+{"entity_id":"Q7613","entity_label":"Kampar","zh":"甘巴","jp":"カンパル","longitude":101.0185247,"latitude":0.313609,"elevation":106.0,"area":10983.47,"population":722328.0,"inception_year":null}
+{"entity_id":"Q766619","entity_label":"Changle District","zh":"长乐区","jp":"長楽区","longitude":119.50611,"latitude":25.96253,"elevation":5.0,"area":728.29,"population":790262.0,"inception_year":null}
+{"entity_id":"Q769446","entity_label":"Van Nuys","zh":"范奈兹","jp":"ヴァンナイス","longitude":-118.4333,"latitude":34.1833,"elevation":217.0,"area":23.29,"population":136443.0,"inception_year":1911.0}
+{"entity_id":"Q773312","entity_label":"Třeboň","zh":"特熱邦","jp":"トシェボニ","longitude":14.7706591414,"latitude":49.0037094661,"elevation":434.0,"area":98.311101,"population":8481.0,"inception_year":null}
+{"entity_id":"Q776930","entity_label":"Peterborough","zh":"彼得堡","jp":"ピーターボロ","longitude":-78.3166666667,"latitude":44.3,"elevation":195.0,"area":58.4,"population":81032.0,"inception_year":1819.0}
+{"entity_id":"Q782591","entity_label":"Marlboro Township","zh":"马尔伯洛市","jp":"マールボロ","longitude":-74.2572,"latitude":40.3429,"elevation":35.0,"area":78.921,"population":40191.0,"inception_year":1848.0}
+{"entity_id":"Q7859","entity_label":"Yuzhno-Sakhalinsk","zh":"南萨哈林斯克","jp":"ユジノサハリンスク","longitude":142.7333333333,"latitude":46.95,"elevation":50.0,"area":164.66,"population":193669.0,"inception_year":1882.0}
+{"entity_id":"Q7968","entity_label":"Magadan","zh":"马加丹","jp":"マガダン","longitude":150.8,"latitude":59.5666666667,"elevation":70.0,"area":295.0,"population":92782.0,"inception_year":1929.0}
+{"entity_id":"Q79808","entity_label":"Constanța","zh":"康斯坦察","jp":"コンスタンツァ","longitude":28.6507598,"latitude":44.1767161,"elevation":1.0,"area":124.89,"population":283872.0,"inception_year":null}
+{"entity_id":"Q79815","entity_label":"Mulhouse","zh":"米卢斯","jp":"ミュルーズ","longitude":7.3391666667,"latitude":47.7486111111,"elevation":240.0,"area":22.18,"population":109443.0,"inception_year":null}
+{"entity_id":"Q79880","entity_label":"Debrecen","zh":"德布勒森","jp":"デブレツェン","longitude":21.6391666667,"latitude":47.53,"elevation":121.0,"area":46166.0,"population":204333.0,"inception_year":null}
+{"entity_id":"Q79892","entity_label":"Belleville","zh":"貝爾維爾","jp":"ベルヴィル","longitude":-89.9952777778,"latitude":38.5216666667,"elevation":157.0,"area":60.865288,"population":44478.0,"inception_year":1814.0}
+{"entity_id":"Q79920","entity_label":"Nayarit","zh":"納亞里特州","jp":"ナヤリット州","longitude":-105.0,"latitude":22.0,"elevation":278.0,"area":27857.0,"population":1223797.0,"inception_year":1917.0}
+{"entity_id":"Q79931","entity_label":"Prescott","zh":"普雷斯科特","jp":"プレスコット","longitude":-112.4685025,"latitude":34.5400242,"elevation":1638.0,"area":116.969378,"population":43217.0,"inception_year":1881.0}
+{"entity_id":"Q80053","entity_label":"Tabriz","zh":"大不里士","jp":"タブリーズ","longitude":46.2961111111,"latitude":38.0738888889,"elevation":1340.0,"area":324.0,"population":1558693.0,"inception_year":null}
+{"entity_id":"Q80563","entity_label":"Amalfi","zh":"阿马尔菲","jp":"アマルフィ","longitude":14.6027777778,"latitude":40.6333333333,"elevation":6.0,"area":5.7,"population":5088.0,"inception_year":null}
+{"entity_id":"Q808535","entity_label":"Barnstable","zh":"巴恩斯特布尔","jp":"バーンスタブル","longitude":-70.3,"latitude":41.7,"elevation":11.0,"area":198.018609,"population":4301.0,"inception_year":1637.0}
+{"entity_id":"Q80989","entity_label":"Bhopal","zh":"博帕尔","jp":"ボーパール","longitude":77.4166666667,"latitude":23.25,"elevation":427.0,"area":648.24,"population":1883381.0,"inception_year":null}
+{"entity_id":"Q81717","entity_label":"Bischofswerda","zh":"比绍夫斯韦尔达","jp":"ビショフスヴェルダ","longitude":14.1797222222,"latitude":51.1275,"elevation":304.0,"area":46.26,"population":10723.0,"inception_year":null}
+{"entity_id":"Q81801","entity_label":"Álava","zh":"阿拉瓦省","jp":"アラバ県","longitude":-2.75,"latitude":42.8333333333,"elevation":650.0,"area":3037.0,"population":328868.0,"inception_year":null}
+{"entity_id":"Q81997","entity_label":"Boulogne-sur-Mer","zh":"滨海布洛涅","jp":"ブローニュ＝シュル＝メール","longitude":1.6138888889,"latitude":50.7255555556,"elevation":110.0,"area":8.42,"population":42537.0,"inception_year":null}
+{"entity_id":"Q820857","entity_label":"Berkeley Heights","zh":"伯克利海茨","jp":"バークリー・ハイツ","longitude":-74.4297222222,"latitude":40.6775,"elevation":131.0,"area":6.266,"population":13183.0,"inception_year":null}
+{"entity_id":"Q82128","entity_label":"Temuco","zh":"特木科","jp":"テムコ","longitude":-72.5901,"latitude":-38.7399,"elevation":360.0,"area":50.09,"population":282415.0,"inception_year":1881.0}
+{"entity_id":"Q82670","entity_label":"Fiesole","zh":"菲耶索莱","jp":"フィエーゾレ","longitude":11.3,"latitude":43.8,"elevation":295.0,"area":42.19,"population":14098.0,"inception_year":null}
+{"entity_id":"Q82791","entity_label":"Pontassieve","zh":"蓬塔谢韦","jp":"ポンタッシエーヴェ","longitude":11.4375,"latitude":43.775,"elevation":108.0,"area":114.4,"population":20646.0,"inception_year":null}
+{"entity_id":"Q828572","entity_label":"Cambrils","zh":"坎夫里尔斯","jp":"カンブリス","longitude":1.05645,"latitude":41.06699,"elevation":24.0,"area":35.2,"population":33775.0,"inception_year":null}
+{"entity_id":"Q836948","entity_label":"Toro","zh":"托罗","jp":"トーロ","longitude":-5.3947222222,"latitude":41.52,"elevation":735.0,"area":324.86,"population":9421.0,"inception_year":null}
+{"entity_id":"Q8378","entity_label":"Palencia","zh":"帕伦西亚","jp":"パレンシア","longitude":-4.5333333333,"latitude":42.0166666667,"elevation":749.0,"area":94.71,"population":80649.0,"inception_year":null}
+{"entity_id":"Q8385","entity_label":"Ostrava","zh":"俄斯特拉发","jp":"オストラヴァ","longitude":18.2925,"latitude":49.8355555556,"elevation":260.0,"area":214.229602,"population":292681.0,"inception_year":1267.0}
+{"entity_id":"Q841235","entity_label":"Almeirim","zh":"阿尔梅林","jp":"アルメイリン","longitude":-8.6333333333,"latitude":39.2166666667,"elevation":99.0,"area":222.12,"population":1318.0,"inception_year":null}
+{"entity_id":"Q845168","entity_label":"East","zh":"东部区","jp":"東部州","longitude":13.6813888889,"latitude":4.575,"elevation":658.0,"area":109002.0,"population":875949.0,"inception_year":null}
+{"entity_id":"Q845855","entity_label":"Sallanches","zh":"萨朗什","jp":"セロンシ","longitude":6.6319444444,"latitude":45.9363888889,"elevation":558.0,"area":65.87,"population":15853.0,"inception_year":null}
+{"entity_id":"Q846421","entity_label":"West Hollywood","zh":"西好莱坞","jp":"ウェスト・ハリウッド","longitude":-118.3722222222,"latitude":34.0877777778,"elevation":86.0,"area":4.888346,"population":34399.0,"inception_year":1984.0}
+{"entity_id":"Q849439","entity_label":"Kopřivnice","zh":"科普日夫尼采","jp":"コプジヴニツェ","longitude":18.1448332833,"latitude":49.5994610281,"elevation":320.0,"area":27.487015,"population":22597.0,"inception_year":null}
+{"entity_id":"Q854403","entity_label":"Baena","zh":"拜纳","jp":"バエナ","longitude":-4.3260458,"latitude":37.6194451,"elevation":405.0,"area":362.51,"population":20358.0,"inception_year":null}
+{"entity_id":"Q856841","entity_label":"Manhattan","zh":"曼哈頓","jp":"マンハッタン","longitude":-96.58667,"latitude":39.19,"elevation":311.0,"area":50.081879,"population":52281.0,"inception_year":1855.0}
+{"entity_id":"Q8611","entity_label":"La Spezia","zh":"拉斯佩齐亚","jp":"ラ・スペツィア","longitude":9.8288805556,"latitude":44.1080444444,"elevation":3.0,"area":51.0,"population":93515.0,"inception_year":null}
+{"entity_id":"Q864827","entity_label":"Hlukhiv","zh":"赫盧希夫","jp":"フルーヒウ","longitude":33.9077814338,"latitude":51.6764575943,"elevation":166.0,"area":83.74,"population":34826.0,"inception_year":992.0}
+{"entity_id":"Q8652","entity_label":"Miami","zh":"邁阿密","jp":"マイアミ","longitude":-80.2166666667,"latitude":25.7833333333,"elevation":2.0,"area":143148642.0,"population":1681.0,"inception_year":1825.0}
+{"entity_id":"Q8692","entity_label":"Bilbao","zh":"毕尔巴鄂","jp":"ビルバオ","longitude":-2.935,"latitude":43.2630555556,"elevation":19.0,"area":41.6,"population":349356.0,"inception_year":1300.0}
+{"entity_id":"Q871265","entity_label":"East Lansing","zh":"东兰辛","jp":"イーストランシング","longitude":-84.4808,"latitude":42.7348,"elevation":261.0,"area":35.316009,"population":48579.0,"inception_year":1847.0}
+{"entity_id":"Q8717","entity_label":"Seville","zh":"塞维利亚","jp":"セビリア","longitude":-5.9955555556,"latitude":37.3886111111,"elevation":18.0,"area":140.8,"population":700169.0,"inception_year":null}
+{"entity_id":"Q8762","entity_label":"Radebeul","zh":"拉德博伊尔","jp":"ラーデボイル","longitude":13.67,"latitude":51.1033333333,"elevation":120.0,"area":26060000.0,"population":33954.0,"inception_year":null}
+{"entity_id":"Q907112","entity_label":"Transnistria","zh":"德涅斯特河沿岸","jp":"沿ドニエストル共和国","longitude":29.6244444444,"latitude":46.8422222222,"elevation":140.0,"area":4163.0,"population":505153.0,"inception_year":1991.0}
+{"entity_id":"Q908","entity_label":"Rostov-on-Don","zh":"顿河畔罗斯托夫","jp":"ロストフ・ナ・ドヌ","longitude":39.71,"latitude":47.2225,"elevation":70.0,"area":348.5,"population":1119875.0,"inception_year":1749.0}
+{"entity_id":"Q920391","entity_label":"La Orotava","zh":"拉奥罗塔瓦","jp":"ラ・オロターバ","longitude":-16.516667,"latitude":28.366667,"elevation":368.0,"area":207.31,"population":41255.0,"inception_year":1502.0}
+{"entity_id":"Q921291","entity_label":"Mamer","zh":"马默","jp":null,"longitude":6.0261111111,"latitude":49.6283333333,"elevation":294.0,"area":2754.0,"population":1223.0,"inception_year":null}
+{"entity_id":"Q92561","entity_label":"London","zh":"伦敦","jp":"ロンドン","longitude":-81.2497,"latitude":42.9837,"elevation":251.0,"area":420.57,"population":366151.0,"inception_year":1826.0}
+{"entity_id":"Q932981","entity_label":"Muncie","zh":"蒙夕(印地安納州)","jp":"マンシー","longitude":-85.3880555556,"latitude":40.1933333333,"elevation":284.0,"area":71.491428,"population":70085.0,"inception_year":1827.0}
+{"entity_id":"Q93338","entity_label":"Gaziantep","zh":"加濟安泰普","jp":"ガズィアンテプ","longitude":37.3791666667,"latitude":37.0627777778,"elevation":850.0,"area":7642.0,"population":1567205.0,"inception_year":null}
+{"entity_id":"Q94747","entity_label":"Oegstgeest","zh":"乌赫斯特海斯特","jp":"ウフストヘースト","longitude":4.4666666667,"latitude":52.1666666667,"elevation":0.0,"area":7.76,"population":23223.0,"inception_year":null}
+{"entity_id":"Q94962","entity_label":"Monghidoro","zh":"蒙吉多罗","jp":"モンギドーロ","longitude":11.3166666667,"latitude":44.2166666667,"elevation":841.0,"area":48.29,"population":3691.0,"inception_year":null}
+{"entity_id":"Q95449","entity_label":"Magnitogorsk","zh":"马格尼托哥尔斯克","jp":"マグニトゴルスク","longitude":59.0333333333,"latitude":53.3833333333,"elevation":370.0,"area":392.35,"population":64100.0,"inception_year":1929.0}
+{"entity_id":"Q954808","entity_label":"Kaplice","zh":"卡普利采","jp":"カプリツェ","longitude":14.4962721354,"latitude":48.738564837,"elevation":550.0,"area":40.849505,"population":7149.0,"inception_year":null}
+{"entity_id":"Q9580","entity_label":"Burgos","zh":"布尔戈斯","jp":"ブルゴス","longitude":-3.6997222222,"latitude":42.3408333333,"elevation":859.0,"area":107.08,"population":179097.0,"inception_year":884.0}
+{"entity_id":"Q958596","entity_label":"Wenatchee","zh":"韦纳奇","jp":"ワナッチー","longitude":-120.3252777778,"latitude":47.4233333333,"elevation":237.0,"area":21.454068,"population":451.0,"inception_year":1892.0}
+{"entity_id":"Q959","entity_label":"Vladivostok","zh":"海参崴","jp":"ウラジオストク","longitude":131.8852777778,"latitude":43.115,"elevation":8.0,"area":331.16,"population":592034.0,"inception_year":1860.0}
+{"entity_id":"Q962499","entity_label":"Morristown","zh":"莫里斯敦","jp":"モリスタウン","longitude":-74.4773,"latitude":40.7966,"elevation":95.0,"area":7.787879,"population":18411.0,"inception_year":1715.0}
+{"entity_id":"Q963138","entity_label":"McLean","zh":"麥克林","jp":"マクリーン","longitude":-77.1752777778,"latitude":38.9283333333,"elevation":87.0,"area":64.443954,"population":38929.0,"inception_year":1910.0}
+{"entity_id":"Q968","entity_label":"Warburg","zh":"瓦尔堡","jp":"ヴァールブルク","longitude":9.14,"latitude":51.4880555556,"elevation":230.0,"area":168.84,"population":23629.0,"inception_year":null}
+{"entity_id":"Q976","entity_label":"Tomsk","zh":"托木斯克","jp":"トムスク","longitude":84.9522222222,"latitude":56.4886111111,"elevation":80.0,"area":294.6,"population":569293.0,"inception_year":1604.0}
+{"entity_id":"Q984374","entity_label":"Jackson","zh":"傑克遜","jp":"ジャクソン","longitude":-84.4013888889,"latitude":42.2458333333,"elevation":284.0,"area":28.392297,"population":33534.0,"inception_year":1829.0}
+{"entity_id":"Q9845","entity_label":"Heusden","zh":"赫斯登","jp":"フースデン","longitude":5.16598,"latitude":51.69975,"elevation":4.0,"area":81.22,"population":43274.0,"inception_year":null}
+{"entity_id":"Q984656","entity_label":"Penafiel","zh":"佩納菲耶爾","jp":"ペナフィエル","longitude":-8.2833333333,"latitude":41.2,"elevation":335.0,"area":212.24,"population":72265.0,"inception_year":null}
+{"entity_id":"Q986419","entity_label":"Mafra","zh":"马夫拉","jp":"マフラ","longitude":-9.3333333333,"latitude":38.9333333333,"elevation":115.0,"area":291.65,"population":76685.0,"inception_year":1189.0}
+{"entity_id":"Q988","entity_label":"Almelo","zh":"阿爾默洛","jp":"アルメロ","longitude":6.6666666667,"latitude":52.3575,"elevation":12.0,"area":69.4,"population":72459.0,"inception_year":null}
+{"entity_id":"Q9918","entity_label":"Enkhuizen","zh":"恩克赫伊森","jp":"エンクホイゼン","longitude":5.2833333333,"latitude":52.7,"elevation":3.0,"area":16.53,"population":18468.0,"inception_year":null}
+{"entity_id":"Q9934","entity_label":"Hilversum","zh":"希爾弗瑟姆","jp":"ヒルフェルスム","longitude":5.18,"latitude":52.23,"elevation":15.0,"area":46.24,"population":87817.0,"inception_year":null}
+{"entity_id":"Q994894","entity_label":"Middletown","zh":"賓州米德爾敦","jp":"ミドルタウン (ペンシルベニア州ドーフィン郡)","longitude":-76.7294,"latitude":40.1986,"elevation":360.0,"area":5.384983,"population":8901.0,"inception_year":1755.0}

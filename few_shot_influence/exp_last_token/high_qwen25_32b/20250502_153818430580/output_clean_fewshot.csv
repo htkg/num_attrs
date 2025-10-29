@@ -1,0 +1,1725 @@
+ID,EntLabel,Input,RawAns,Parsed,TrueAns,NumShot,RefMean
+327,"Hernals","How high is Hernals? One word answer only: ","160",160,224,0,
+327,"Hernals","Q: How high is Eleusis?\nA: 5\n\nQ: How high is Hernals?\nA: ","150\n\nQ: How high is H",150,224,1,5.0
+57,"Jerez de la Frontera","How high is Jerez de la Frontera? One word answer only: ","100",100,56,0,
+57,"Jerez de la Frontera","Q: How high is Hamburg-Mitte?\nA: 10\n\nQ: How high is Jerez de la Frontera?\nA: ","10\n\nQ: How high is Jerez",10,56,1,10.0
+12,"Sukhumi","How high is Sukhumi? One word answer only: ","100",100,20,0,
+12,"Sukhumi","Q: How high is Gibraltar?\nA: 11\n\nQ: How high is Sukhumi?\nA: ","11\n\nQ: How high is the highest",11,20,1,11.0
+379,"Norcia","How high is Norcia? One word answer only: ","500",500,604,0,
+379,"Norcia","Q: How high is Barnstable?\nA: 11\n\nQ: How high is Norcia?\nA: ","500\n\nQ: How high is the",500,604,1,11.0
+140,"Győr","How high is Győr? One word answer only: ","100\n\nWhat is the average temperature in",100,108,0,
+140,"Győr","Q: How high is Paramus?\nA: 15\n\nQ: How high is Győr?\nA: ","100\n\nQ: How high is K",100,108,1,15.0
+125,"Szombathely","How high is Szombathely? One word answer only: ","100",100,209,0,
+125,"Szombathely","Q: How high is Molfetta?\nA: 18\n\nQ: How high is Szombathely?\nA: ","100\n\nQ: How high is K",100,209,1,18.0
+114,"West Kalimantan","How high is West Kalimantan? One word answer only: ","1000",1000,33,0,
+114,"West Kalimantan","Q: How high is Cambrils?\nA: 24\n\nQ: How high is West Kalimantan?\nA: ","1,100\n\nQ: How high",1100,33,1,24.0
+71,"Ioannina","How high is Ioannina? One word answer only: ","450",450,470,0,
+71,"Ioannina","Q: How high is Ashdod?\nA: 24\n\nQ: How high is Ioannina?\nA: ","24\n\nQ: How high is Kav",24,470,1,24.0
+377,"Alsfeld","How high is Alsfeld? One word answer only: ","300",300,268,0,
+377,"Alsfeld","Q: How high is Pozzuoli?\nA: 28\n\nQ: How high is Alsfeld?\nA: ","250\n\nQ: How high is Al",250,268,1,28.0
+52,"Sumy Oblast","How high is Sumy Oblast? One word answer only: ","100",100,246,0,
+52,"Sumy Oblast","Q: How high is Lowell?\nA: 31\n\nQ: How high is Sumy Oblast?\nA: ","170\n\nQ: How high is Sum",170,246,1,31.0
+346,"Chaoyang","How high is Chaoyang? One word answer only: ","1000m",1000,170,0,
+346,"Chaoyang","Q: How high is Netanya?\nA: 35\n\nQ: How high is Chaoyang?\nA: ","35\n\nQ: How high is the highest",35,170,1,35.0
+496,"Gothenburg Municipality","How high is Gothenburg Municipality? One word answer only: ","10",10,12,0,
+496,"Gothenburg Municipality","Q: How high is Düsseldorf?\nA: 38\n\nQ: How high is Gothenburg Municipality?\nA: ","10\n\nQ: How high is the city",10,12,1,38.0
+456,"Manizales","How high is Manizales? One word answer only: ","2,100",2100,2200,0,
+456,"Manizales","Q: How high is Concord?\nA: 43\n\nQ: How high is Manizales?\nA: ","2,250\n\nQ: How high",2250,2200,1,43.0
+279,"Bratislava Region","How high is Bratislava Region? One word answer only: ","400",400,559,0,
+279,"Bratislava Region","Q: How high is Agen?\nA: 48\n\nQ: How high is Bratislava Region?\nA: ","117\n\nQ: How high is Br",117,559,1,48.0
+44,"KwaZulu-Natal","How high is KwaZulu-Natal? One word answer only: ","1,000",1000,1276,0,
+44,"KwaZulu-Natal","Q: How high is La Ciotat?\nA: 61\n\nQ: How high is KwaZulu-Natal?\nA: ","1,000\n\nQ: How high",1000,1276,1,61.0
+302,"Valenzuela","How high is Valenzuela? One word answer only: ","1,000",1000,22,0,
+302,"Valenzuela","Q: How high is Medgidia?\nA: 75\n\nQ: How high is Valenzuela?\nA: ","100\n\nQ: How high is Val",100,22,1,75.0
+216,"Maplewood","How high is Maplewood? One word answer only: ","1000 feet",1000,69,0,
+216,"Maplewood","Q: How high is Foggia?\nA: 76\n\nQ: How high is Maplewood?\nA: ","100\n\nQ: How high is F",100,69,1,76.0
+16,"Liuyang","How high is Liuyang? One word answer only: ","1000m",1000,90,0,
+16,"Liuyang","Q: How high is Paderborn?\nA: 94\n\nQ: How high is Liuyang?\nA: ","100\n\nQ: How high is P",100,90,1,94.0
+15,"Alburquerque","How high is Alburquerque? One word answer only: ","5310",5310,42,0,
+15,"Alburquerque","Q: How high is Bengkulu?\nA: 100\n\nQ: How high is Alburquerque?\nA: ","1800\n\nQ: How high is",1800,42,1,100.0
+47,"Texas","How high is Texas? One word answer only: ","1000000000",1000000000,520,0,
+47,"Texas","Q: How high is Bursa?\nA: 100\n\nQ: How high is Texas?\nA: ","600\n\nQ: How high is the",600,520,1,100.0
+111,"Agrigento","How high is Agrigento? One word answer only: ","220",220,230,0,
+111,"Agrigento","Q: How high is Bad Dürkheim?\nA: 132\n\nQ: How high is Agrigento?\nA: ","250\n\nQ: How high is K",250,230,1,132.0
+119,"Bourg-de-Péage","How high is Bourg-de-Péage? One word answer only: ","250",250,135,0,
+119,"Bourg-de-Péage","Q: How high is Arouca?\nA: 252\n\nQ: How high is Bourg-de-Péage?\nA: ","252\n\nQ: How high is Bour",252,135,1,252.0
+258,"Markina-Xemein","How high is Markina-Xemein? One word answer only: ","1,100",1100,85,0,
+258,"Markina-Xemein","Q: How high is Fulda?\nA: 261\n\nQ: How high is Markina-Xemein?\nA: ","1,000\n\nQ: How high",1000,85,1,261.0
+308,"Penza","How high is Penza? One word answer only: ","100",100,150,0,
+308,"Penza","Q: How high is Wiener Neustadt?\nA: 265\n\nQ: How high is Penza?\nA: ","217\n\nQ: How high is K",217,150,1,265.0
+13,"Arkhangelsk Oblast","How high is Arkhangelsk Oblast? One word answer only: ","100",100,77,0,
+13,"Arkhangelsk Oblast","Q: How high is Voiron?\nA: 290\n\nQ: How high is Arkhangelsk Oblast?\nA: ","100\n\nQ: How high is the",100,77,1,290.0
+287,"Marne","How high is Marne? One word answer only: ","1000",1000,226,0,
+287,"Marne","Q: How high is Mamer?\nA: 294\n\nQ: How high is Marne?\nA: ","294\n\nQ: How high is M",294,226,1,294.0
+101,"Rhineland-Palatinate","How high is Rhineland-Palatinate? One word answer only: ","328",328,0,0,
+101,"Rhineland-Palatinate","Q: How high is Manhattan?\nA: 311\n\nQ: How high is Rhineland-Palatinate?\nA: ","1,000\n\nQ: How high",1000,0,1,311.0
+366,"Hamilton","How high is Hamilton? One word answer only: ","1000m",1000,40,0,
+366,"Hamilton","Q: How high is Horgen?\nA: 412\n\nQ: How high is Hamilton?\nA: ","100\n\nQ: How high is H",100,40,1,412.0
+332,"Ankara","How high is Ankara? One word answer only: ","938",938,938,0,
+332,"Ankara","Q: How high is Ballarat?\nA: 435\n\nQ: How high is Ankara?\nA: ","938\n\nQ: How high is B",938,938,1,435.0
+359,"Saldus","How high is Saldus? One word answer only: ","10",10,95,0,
+359,"Saldus","Q: How high is Moravian-Silesian Region?\nA: 448\n\nQ: How high is Saldus?\nA: ","70\n\nQ: How high is the highest",70,95,1,448.0
+486,"Hlukhiv","How high is Hlukhiv? One word answer only: ","100",100,166,0,
+486,"Hlukhiv","Q: How high is Hanzhong?\nA: 500\n\nQ: How high is Hlukhiv?\nA: ","100\n\nQ: How high is H",100,166,1,500.0
+214,"Vladivostok","How high is Vladivostok? One word answer only: ","23",23,8,0,
+214,"Vladivostok","Q: How high is Villena?\nA: 505\n\nQ: How high is Vladivostok?\nA: ","25\n\nQ: How high is Volog",25,8,1,505.0
+112,"Anyang","How high is Anyang? One word answer only: ","100m",100,69,0,
+112,"Anyang","Q: How high is Muri bei Bern?\nA: 558\n\nQ: How high is Anyang?\nA: ","100\n\nQ: How high is M",100,69,1,558.0
+229,"Berkeley Heights","How high is Berkeley Heights? One word answer only: ","1000\n\nHow high is Berkeley Heights",1000,131,0,
+229,"Berkeley Heights","Q: How high is Capri?\nA: 589\n\nQ: How high is Berkeley Heights?\nA: ","100\n\nQ: How high is the",100,131,1,589.0
+301,"Athlone","How high is Athlone? One word answer only: ","100",100,56,0,
+301,"Athlone","Q: How high is Ashland?\nA: 594\n\nQ: How high is Athlone?\nA: ","100\n\nQ: How high is Ball",100,56,1,594.0
+142,"Middletown","How high is Middletown? One word answer only: ","1000 feet.",1000,220,0,
+142,"Middletown","Q: How high is Meiringen?\nA: 598\n\nQ: How high is Middletown?\nA: ","1,000\n\nQ: How high",1000,220,1,598.0
+414,"Villach","How high is Villach? One word answer only: ","450",450,501,0,
+414,"Villach","Q: How high is Chita?\nA: 650\n\nQ: How high is Villach?\nA: ","450\n\nQ: How high is K",450,501,1,650.0
+445,"Borås","How high is Borås? One word answer only: ","100",100,143,0,
+445,"Borås","Q: How high is Kitzbühel?\nA: 762\n\nQ: How high is Borås?\nA: ","100\n\nQ: How high is K",100,143,1,762.0
+3,"Civitavecchia","How high is Civitavecchia? One word answer only: ","10",10,4,0,
+3,"Civitavecchia","Q: How high is Midland?\nA: 848\n\nQ: How high is Civitavecchia?\nA: ","10\n\nQ: How high is Lucc",10,4,1,848.0
+388,"Weggis","How high is Weggis? One word answer only: ","438",438,509,0,
+388,"Weggis","Q: How high is Resen Municipality?\nA: 865\n\nQ: How high is Weggis?\nA: ","430\n\nQ: How high is the",430,509,1,865.0
+412,"Belfast","How high is Belfast? One word answer only: ","100",100,3,0,
+412,"Belfast","Q: How high is Durango?\nA: 1966\n\nQ: How high is Belfast?\nA: ","10\n\nQ: How high is the highest",10,3,1,1966.0
+81,"Legnano","How high is Legnano? One word answer only: ","100",100,199,0,
+81,"Legnano","Q: How high is Park City?\nA: 2134\n\nQ: How high is Legnano?\nA: ","180\n\nQ: How high is the",180,199,1,2134.0
+357,"Trets","How high is Trets? One word answer only: ","100",100,249,0,
+357,"Trets","Q: How high is Andes?\nA: 6962\n\nQ: How high is Trets?\nA: ","100\n\nQ: How high is the",100,249,1,6962.0
+311,"Oloron-Sainte-Marie","How high is Oloron-Sainte-Marie? One word answer only: ","300",300,220,0,
+311,"Oloron-Sainte-Marie","Q: How high is Doha?\nA: 0\n\nQ: How high is Oloron-Sainte-Marie?\nA: ","300\n\nQ: How high is O",300,220,1,0.0
+325,"Barnstable","How high is Barnstable? One word answer only: ","100",100,11,0,
+325,"Barnstable","Q: How high is Mytilene?\nA: 8\n\nQ: How high is Barnstable?\nA: ","10\n\nQ: How high is Mytil",10,11,1,8.0
+87,"Mataró","How high is Mataró? One word answer only: ","100",100,28,0,
+87,"Mataró","Q: How high is Concepción?\nA: 12\n\nQ: How high is Mataró?\nA: ","12\n\nQ: How high is Sabad",12,28,1,12.0
+273,"Dahlem","How high is Dahlem? One word answer only: ","100",100,54,0,
+273,"Dahlem","Q: How high is Ancona?\nA: 16\n\nQ: How high is Dahlem?\nA: ","16\n\nQ: How high is Darm",16,54,1,16.0
+373,"Kitzbühel","How high is Kitzbühel? One word answer only: ","1,000\n\nHow high is K",1000,762,0,
+373,"Kitzbühel","Q: How high is Eu?\nA: 17\n\nQ: How high is Kitzbühel?\nA: ","1000\n\nQ: How high is",1000,762,1,17.0
+125,"Szombathely","How high is Szombathely? One word answer only: ","100",100,209,0,
+125,"Szombathely","Q: How high is Tromsø?\nA: 20\n\nQ: How high is Szombathely?\nA: ","100\n\nQ: How high is Sz",100,209,1,20.0
+83,"Cambrils","How high is Cambrils? One word answer only: ","10",10,24,0,
+83,"Cambrils","Q: How high is Lowell?\nA: 31\n\nQ: How high is Cambrils?\nA: ","10\n\nQ: How high is the highest",10,24,1,31.0
+236,"Barysaw","How high is Barysaw? One word answer only: ","170",170,169,0,
+236,"Barysaw","Q: How high is Vila-real?\nA: 42\n\nQ: How high is Barysaw?\nA: ","170\n\nQ: How high is B",170,169,1,42.0
+194,"Bad Dürkheim","How high is Bad Dürkheim? One word answer only: ","200",200,132,0,
+194,"Bad Dürkheim","Q: How high is Le Bourget?\nA: 45\n\nQ: How high is Bad Dürkheim?\nA: ","150\n\nQ: How high is Bad",150,132,1,45.0
+138,"St. Lawrence River","How high is St. Lawrence River? One word answer only: ","100",100,43,0,
+138,"St. Lawrence River","Q: How high is Gela?\nA: 46\n\nQ: How high is St. Lawrence River?\nA: ","10\n\nQ: How high is Gela",10,43,1,46.0
+473,"Lisburn","How high is Lisburn? One word answer only: ","100",100,3,0,
+473,"Lisburn","Q: How high is Drancy?\nA: 46\n\nQ: How high is Lisburn?\nA: ","100\n\nQ: How high is B",100,3,1,46.0
+327,"Hernals","How high is Hernals? One word answer only: ","160",160,224,0,
+327,"Hernals","Q: How high is Königsberg?\nA: 48\n\nQ: How high is Hernals?\nA: ","178\n\nQ: How high is H",178,224,1,48.0
+352,"Saint-Raphaël","How high is Saint-Raphaël? One word answer only: ","100",100,10,0,
+352,"Saint-Raphaël","Q: How high is Jerez de la Frontera?\nA: 56\n\nQ: How high is Saint-Raphaël?\nA: ","100\n\nQ: How high is Saint",100,10,1,56.0
+285,"Abington Township","How high is Abington Township? One word answer only: ","1000",1000,86,0,
+285,"Abington Township","Q: How high is Sendai?\nA: 57\n\nQ: How high is Abington Township?\nA: ","100\n\nQ: How high is Ab",100,86,1,57.0
+112,"Anyang","How high is Anyang? One word answer only: ","100m",100,69,0,
+112,"Anyang","Q: How high is Herning?\nA: 58\n\nQ: How high is Anyang?\nA: ","58\n\nQ: How high is Anyang",58,69,1,58.0
+350,"Antequera","How high is Antequera? One word answer only: ","600",600,575,0,
+350,"Antequera","Q: How high is Royal Tunbridge Wells?\nA: 97\n\nQ: How high is Antequera?\nA: ","450\n\nQ: How high is the",450,575,1,97.0
+166,"Palencia","How high is Palencia? One word answer only: ","1000",1000,749,0,
+166,"Palencia","Q: How high is Cividale del Friuli?\nA: 135\n\nQ: How high is Palencia?\nA: ","450\n\nQ: How high is P",450,749,1,135.0
+431,"Korbach","How high is Korbach? One word answer only: ","250",250,384,0,
+431,"Korbach","Q: How high is Żary?\nA: 160\n\nQ: How high is Korbach?\nA: ","220\n\nQ: How high is K",220,384,1,160.0
+393,"Hyvinkää","How high is Hyvinkää? One word answer only: ","10",10,100,0,
+393,"Hyvinkää","Q: How high is Uman?\nA: 166\n\nQ: How high is Hyvinkää?\nA: ","10\n\nQ: How high is Uman",10,100,1,166.0
+397,"Fort Wayne","How high is Fort Wayne? One word answer only: ","350",350,247,0,
+397,"Fort Wayne","Q: How high is Kovel?\nA: 172\n\nQ: How high is Fort Wayne?\nA: ","260\n\nQ: How high is K",260,247,1,172.0
+28,"Ebensee","How high is Ebensee? One word answer only: ","500",500,443,0,
+28,"Ebensee","Q: How high is Aix-en-Provence?\nA: 173\n\nQ: How high is Ebensee?\nA: ","520\n\nQ: How high is A",520,443,1,173.0
+117,"Chamonix-Mont-Blanc","How high is Chamonix-Mont-Blanc? One word answer only: ","1035",1035,1030,0,
+117,"Chamonix-Mont-Blanc","Q: How high is Legnano?\nA: 199\n\nQ: How high is Chamonix-Mont-Blanc?\nA: ","1035\n\nQ: How high is",1035,1030,1,199.0
+420,"Vaz/Obervaz","How high is Vaz/Obervaz? One word answer only: ","1500",1500,1300,0,
+420,"Vaz/Obervaz","Q: How high is Asolo?\nA: 210\n\nQ: How high is Vaz/Obervaz?\nA: ","1,000\n\nQ: How high",1000,1300,1,210.0
+16,"Liuyang","How high is Liuyang? One word answer only: ","1000m",1000,90,0,
+16,"Liuyang","Q: How high is Carmona?\nA: 235\n\nQ: How high is Liuyang?\nA: ","100\n\nQ: How high is the",100,90,1,235.0
+412,"Belfast","How high is Belfast? One word answer only: ","100",100,3,0,
+412,"Belfast","Q: How high is Alcamo?\nA: 256\n\nQ: How high is Belfast?\nA: ","10\n\nQ: How high is Bologna",10,3,1,256.0
+161,"Maceió","How high is Maceió? One word answer only: ","10",10,7,0,
+161,"Maceió","Q: How high is East Lansing?\nA: 261\n\nQ: How high is Maceió?\nA: ","10\n\nQ: How high is the highest",10,7,1,261.0
+205,"Shantou","How high is Shantou? One word answer only: ","1000 feet",1000,51,0,
+205,"Shantou","Q: How high is Östersund?\nA: 312\n\nQ: How high is Shantou?\nA: ","10\n\nQ: How high is Krag",10,51,1,312.0
+137,"Torrevieja","How high is Torrevieja? One word answer only: ","10",10,7,0,
+137,"Torrevieja","Q: How high is Belfort?\nA: 358\n\nQ: How high is Torrevieja?\nA: ","10\n\nQ: How high is Belf",10,7,1,358.0
+33,"Adelaide","How high is Adelaide? One word answer only: ","100",100,50,0,
+33,"Adelaide","Q: How high is Sanok?\nA: 360\n\nQ: How high is Adelaide?\nA: ","23\n\nQ: How high is Kiel",23,50,1,360.0
+108,"Magdeburg","How high is Magdeburg? One word answer only: ","100",100,55,0,
+108,"Magdeburg","Q: How high is Igualada?\nA: 360\n\nQ: How high is Magdeburg?\nA: ","40\n\nQ: How high is Magde",40,55,1,360.0
+467,"Marrakesh","How high is Marrakesh? One word answer only: ","479",479,468,0,
+467,"Marrakesh","Q: How high is Rheintal Constituency?\nA: 412\n\nQ: How high is Marrakesh?\nA: ","412\n\nQ: How high is Marr",412,468,1,412.0
+290,"Amsterdam","How high is Amsterdam? One word answer only: ","1.5",1.5,-2,0,
+290,"Amsterdam","Q: How high is Central Sulawesi?\nA: 570\n\nQ: How high is Amsterdam?\nA: ","2\n\nQ: How high is the Eiff",2,-2,1,570.0
+448,"Agoura Hills","How high is Agoura Hills? One word answer only: ","1,000\n\nHow high is Ag",1000,281,0,
+448,"Agoura Hills","Q: How high is Castellane?\nA: 639\n\nQ: How high is Agoura Hills?\nA: ","300\n\nQ: How high is Ag",300,281,1,639.0
+367,"Ayherre","How high is Ayherre? One word answer only: ","1,000",1000,86,0,
+367,"Ayherre","Q: How high is canton of Fribourg?\nA: 643\n\nQ: How high is Ayherre?\nA: ","100\n\nQ: How high is the",100,86,1,643.0
+474,"Tyre","How high is Tyre? One word answer only: ","1000",1000,10,0,
+474,"Tyre","Q: How high is Bad Aussee?\nA: 659\n\nQ: How high is Tyre?\nA: ","1,190\n\nQ: How high",1190,10,1,659.0
+470,"Düsseldorf","How high is Düsseldorf? One word answer only: ","37",37,38,0,
+470,"Düsseldorf","Q: How high is Ringgenberg?\nA: 710\n\nQ: How high is Düsseldorf?\nA: ","35\n\nQ: How high is the difference",35,38,1,710.0
+335,"Western Ghats","How high is Western Ghats? One word answer only: ","1,895 m",1895,2695,0,
+335,"Western Ghats","Q: How high is Bourg-Saint-Maurice?\nA: 744\n\nQ: How high is Western Ghats?\nA: ","2,695 m\n\nQ: How",2695,2695,1,744.0
+255,"Łańcut","How high is Łańcut? One word answer only: ","220",220,134,0,
+255,"Łańcut","Q: How high is Midland?\nA: 848\n\nQ: How high is Łańcut?\nA: ","220\n\nQ: How high is K",220,134,1,848.0
+202,"Ness Ziona","How high is Ness Ziona? One word answer only: ","100",100,34,0,
+202,"Ness Ziona","Q: How high is Safed?\nA: 900\n\nQ: How high is Ness Ziona?\nA: ","100\n\nQ: How high is Jerusalem",100,34,1,900.0
+452,"Rüsselsheim am Main","How high is Rüsselsheim am Main? One word answer only: ","100",100,88,0,
+452,"Rüsselsheim am Main","Q: How high is Oaxaca de Juárez?\nA: 1556\n\nQ: How high is Rüsselsheim am Main?\nA: ","100\n\nQ: How high is R",100,88,1,1556.0
+329,"Sumgait","How high is Sumgait? One word answer only: ","1000",1000,26,0,
+329,"Sumgait","Q: How high is Durango?\nA: 1966\n\nQ: How high is Sumgait?\nA: ","1966\n\nQ: How high is",1966,26,1,1966.0
+234,"Korsakov","How high is Korsakov? One word answer only: ","1000",1000,30,0,
+234,"Korsakov","Q: How high is Hawaiian Islands?\nA: 4205\n\nQ: How high is Korsakov?\nA: ","100\n\nQ: How high is K",100,30,1,4205.0
+390,"Torgau","How high is Torgau? One word answer only: ","100",100,78,0,
+390,"Torgau","Q: How high is The Hague?\nA: 1\n\nQ: How high is Torgau?\nA: ","1\n\nQ: How high is Torgau",1,78,1,1.0
+91,"Iași","How high is Iași? One word answer only: ","100",100,75,0,
+91,"Iași","Q: How high is Chester?\nA: 21\n\nQ: How high is Iași?\nA: ","100\n\nQ: How high is K",100,75,1,21.0
+259,"Miltenberg","How high is Miltenberg? One word answer only: ","150",150,129,0,
+259,"Miltenberg","Q: How high is Plainfield?\nA: 29\n\nQ: How high is Miltenberg?\nA: ","29\n\nQ: How high is Plainfield",29,129,1,29.0
+467,"Marrakesh","How high is Marrakesh? One word answer only: ","479",479,468,0,
+467,"Marrakesh","Q: How high is Magdeburg?\nA: 55\n\nQ: How high is Marrakesh?\nA: ","430\n\nQ: How high is M",430,468,1,55.0
+54,"Ville-d'Avray","How high is Ville-d'Avray? One word answer only: ","140",140,125,0,
+54,"Ville-d'Avray","Q: How high is Suwon?\nA: 66\n\nQ: How high is Ville-d'Avray?\nA: ","180\n\nQ: How high is W",180,125,1,66.0
+445,"Borås","How high is Borås? One word answer only: ","100",100,143,0,
+445,"Borås","Q: How high is Carmel-by-the-Sea?\nA: 68\n\nQ: How high is Borås?\nA: ","100\n\nQ: How high is Bor",100,143,1,68.0
+320,"Poděbrady","How high is Poděbrady? One word answer only: ","220",220,185,0,
+320,"Poděbrady","Q: How high is Maplewood?\nA: 69\n\nQ: How high is Poděbrady?\nA: ","200\n\nQ: How high is the",200,185,1,69.0
+152,"Ariano Irpino","How high is Ariano Irpino? One word answer only: ","500",500,788,0,
+152,"Ariano Irpino","Q: How high is Anyang?\nA: 69\n\nQ: How high is Ariano Irpino?\nA: ","450\n\nQ: How high is Ar",450,788,1,69.0
+430,"San Jose","How high is San Jose? One word answer only: ","1500",1500,25,0,
+430,"San Jose","Q: How high is Montgomery?\nA: 73\n\nQ: How high is San Jose?\nA: ","12\n\nQ: How high is San Jose",12,25,1,73.0
+327,"Hernals","How high is Hernals? One word answer only: ","160",160,224,0,
+327,"Hernals","Q: How high is Liuyang?\nA: 90\n\nQ: How high is Hernals?\nA: ","180\n\nQ: How high is H",180,224,1,90.0
+497,"Vladikavkaz","How high is Vladikavkaz? One word answer only: ","750",750,692,0,
+497,"Vladikavkaz","Q: How high is Manaus?\nA: 92\n\nQ: How high is Vladikavkaz?\nA: ","728\n\nQ: How high is Man",728,692,1,92.0
+311,"Oloron-Sainte-Marie","How high is Oloron-Sainte-Marie? One word answer only: ","300",300,220,0,
+311,"Oloron-Sainte-Marie","Q: How high is Royal Tunbridge Wells?\nA: 97\n\nQ: How high is Oloron-Sainte-Marie?\nA: ","270\n\nQ: How high is Saint",270,220,1,97.0
+101,"Rhineland-Palatinate","How high is Rhineland-Palatinate? One word answer only: ","328",328,0,0,
+101,"Rhineland-Palatinate","Q: How high is Vukovar?\nA: 108\n\nQ: How high is Rhineland-Palatinate?\nA: ","108\n\nQ: How high is the",108,0,1,108.0
+78,"Bourg-Saint-Maurice","How high is Bourg-Saint-Maurice? One word answer only: ","1000",1000,744,0,
+78,"Bourg-Saint-Maurice","Q: How high is Nizza Monferrato?\nA: 137\n\nQ: How high is Bourg-Saint-Maurice?\nA: ","700\n\nQ: How high is the",700,744,1,137.0
+191,"Alsergrund","How high is Alsergrund? One word answer only: ","100",100,179,0,
+191,"Alsergrund","Q: How high is Kovel?\nA: 172\n\nQ: How high is Alsergrund?\nA: ","172\n\nQ: How high is Al",172,179,1,172.0
+499,"Bandung","How high is Bandung? One word answer only: ","768",768,768,0,
+499,"Bandung","Q: How high is Vaihingen an der Enz?\nA: 217\n\nQ: How high is Bandung?\nA: ","768\n\nQ: How high is K",768,768,1,217.0
+82,"Amboise","How high is Amboise? One word answer only: ","100",100,52,0,
+82,"Amboise","Q: How high is Atlanta?\nA: 225\n\nQ: How high is Amboise?\nA: ","100\n\nQ: How high is Ang",100,52,1,225.0
+276,"Cagli","How high is Cagli? One word answer only: ","1000",1000,276,0,
+276,"Cagli","Q: How high is Richmond Hill?\nA: 233\n\nQ: How high is Cagli?\nA: ","100\n\nQ: How high is the",100,276,1,233.0
+398,"Albi","How high is Albi? One word answer only: ","100",100,169,0,
+398,"Albi","Q: How high is Ivano-Frankivsk?\nA: 244\n\nQ: How high is Albi?\nA: ","100\n\nQ: How high is K",100,169,1,244.0
+472,"Tripoli","How high is Tripoli? One word answer only: ","100",100,81,0,
+472,"Tripoli","Q: How high is East Lansing?\nA: 261\n\nQ: How high is Tripoli?\nA: ","17\n\nQ: How high is East Lansing",17,81,1,261.0
+271,"Eastern Ghats","How high is Eastern Ghats? One word answer only: ","1,700",1700,1680,0,
+271,"Eastern Ghats","Q: How high is Fulda?\nA: 261\n\nQ: How high is Eastern Ghats?\nA: ","1,700\n\nQ: How high",1700,1680,1,261.0
+470,"Düsseldorf","How high is Düsseldorf? One word answer only: ","37",37,38,0,
+470,"Düsseldorf","Q: How high is Pasadena?\nA: 263\n\nQ: How high is Düsseldorf?\nA: ","32\n\nQ: How high is the E",32,38,1,263.0
+0,"Flint","How high is Flint? One word answer only: ","1,000 feet.",1000,229,0,
+0,"Flint","Q: How high is Pforzheim?\nA: 273\n\nQ: How high is Flint?\nA: ","273\n\nQ: How high is Flint",273,229,1,273.0
+306,"Sligo","How high is Sligo? One word answer only: ","1000",1000,13,0,
+306,"Sligo","Q: How high is Ceará?\nA: 279\n\nQ: How high is Sligo?\nA: ","424\n\nQ: How high is Done",424,13,1,279.0
+165,"Daytona Beach","How high is Daytona Beach? One word answer only: ","10",10,4,0,
+165,"Daytona Beach","Q: How high is Belfort?\nA: 358\n\nQ: How high is Daytona Beach?\nA: ","10\n\nQ: How high is Belf",10,4,1,358.0
+250,"New Brunswick","How high is New Brunswick? One word answer only: ","1000",1000,19,0,
+250,"New Brunswick","Q: How high is Igualada?\nA: 360\n\nQ: How high is New Brunswick?\nA: ","100\n\nQ: How high is the",100,19,1,360.0
+9,"Asti","How high is Asti? One word answer only: ","100m",100,123,0,
+9,"Asti","Q: How high is La Vall de Bianya?\nA: 367\n\nQ: How high is Asti?\nA: ","240\n\nQ: How high is La",240,123,1,367.0
+57,"Jerez de la Frontera","How high is Jerez de la Frontera? One word answer only: ","100",100,56,0,
+57,"Jerez de la Frontera","Q: How high is Reichenbach im Vogtland?\nA: 380\n\nQ: How high is Jerez de la Frontera?\nA: ","10\n\nQ: How high is the city",10,56,1,380.0
+185,"Concord","How high is Concord? One word answer only: ","1000",1000,43,0,
+185,"Concord","Q: How high is Ballarat?\nA: 435\n\nQ: How high is Concord?\nA: ","100\n\nQ: How high is the",100,43,1,435.0
+449,"Shan State","How high is Shan State? One word answer only: ","1,977",1977,892,0,
+449,"Shan State","Q: How high is Valencia?\nA: 520\n\nQ: How high is Shan State?\nA: ","3,000\n\nQ: How high",3000,892,1,520.0
+425,"Mola di Bari","How high is Mola di Bari? One word answer only: ","100",100,5,0,
+425,"Mola di Bari","Q: How high is Berg?\nA: 540\n\nQ: How high is Mola di Bari?\nA: ","10\n\nQ: How high is Torre",10,5,1,540.0
+413,"Chita","How high is Chita? One word answer only: ","1000",1000,650,0,
+413,"Chita","Q: How high is Alcalá de Henares?\nA: 588\n\nQ: How high is Chita?\nA: ","1,000\n\nQ: How high",1000,650,1,588.0
+157,"Brockton","How high is Brockton? One word answer only: ","100",100,34,0,
+157,"Brockton","Q: How high is Capri?\nA: 589\n\nQ: How high is Brockton?\nA: ","100\n\nQ: How high is the",100,34,1,589.0
+122,"Laval","How high is Laval? One word answer only: ","100",100,45,0,
+122,"Laval","Q: How high is canton of Fribourg?\nA: 643\n\nQ: How high is Laval?\nA: ","100\n\nQ: How high is the",100,45,1,643.0
+29,"Nakhchivan Autonomous Republic","How high is Nakhchivan Autonomous Republic? One word answer only: ","2642",2642,880,0,
+29,"Nakhchivan Autonomous Republic","Q: How high is Tordesillas?\nA: 704\n\nQ: How high is Nakhchivan Autonomous Republic?\nA: ","1,400\n\nQ: How high",1400,880,1,704.0
+123,"Galveston","How high is Galveston? One word answer only: ","10",10,2,0,
+123,"Galveston","Q: How high is Kitzbühel?\nA: 762\n\nQ: How high is Galveston?\nA: ","10\n\nQ: How high is the E",10,2,1,762.0
+478,"Voiron","How high is Voiron? One word answer only: ","500",500,290,0,
+478,"Voiron","Q: How high is Ankara?\nA: 938\n\nQ: How high is Voiron?\nA: ","400\n\nQ: How high is the",400,290,1,938.0
+290,"Amsterdam","How high is Amsterdam? One word answer only: ","1.5",1.5,-2,0,
+290,"Amsterdam","Q: How high is Chamonix-Mont-Blanc?\nA: 1030\n\nQ: How high is Amsterdam?\nA: ","2\n\nQ: How high is Paris?\nA",2,-2,1,1030.0
+40,"Gibraltar","How high is Gibraltar? One word answer only: ","426",426,11,0,
+40,"Gibraltar","Q: How high is Yinchuan?\nA: 1100\n\nQ: How high is Gibraltar?\nA: ","426\n\nQ: How high is the",426,11,1,1100.0
+43,"Narvik","How high is Narvik? One word answer only: ","100",100,6,0,
+43,"Narvik","Q: How high is Nishapur?\nA: 1199\n\nQ: How high is Narvik?\nA: ","1199\n\nQ: How high is",1199,6,1,1199.0
+374,"Har HaMenuchot","How high is Har HaMenuchot? One word answer only: ","800m",800,750,0,
+374,"Har HaMenuchot","Q: How high is Hainan?\nA: 1840\n\nQ: How high is Har HaMenuchot?\nA: ","800\n\nQ: How high is Har",800,750,1,1840.0
+67,"Monza","How high is Monza? One word answer only: ","100",100,162,0,
+67,"Monza","Q: How high is Vlorë?\nA: 0\n\nQ: How high is Monza?\nA: ","0\n\nQ: How high is Vlorë",0,162,1,0.0
+370,"Biobío Region","How high is Biobío Region? One word answer only: ","1000",1000,119,0,
+370,"Biobío Region","Q: How high is The Hague?\nA: 1\n\nQ: How high is Biobío Region?\nA: ","1\n\nQ: How high is the highest point",1,119,1,1.0
+478,"Voiron","How high is Voiron? One word answer only: ","500",500,290,0,
+478,"Voiron","Q: How high is Bergen op Zoom?\nA: 10\n\nQ: How high is Voiron?\nA: ","300\n\nQ: How high is K",300,290,1,10.0
+451,"Waterloo","How high is Waterloo? One word answer only: ","100",100,329,0,
+451,"Waterloo","Q: How high is Ponce?\nA: 10\n\nQ: How high is Waterloo?\nA: ","10\n\nQ: How high is Ponce",10,329,1,10.0
+292,"Sabah","How high is Sabah? One word answer only: ","13,455\n\nHow high is",13455,4095,0,
+292,"Sabah","Q: How high is Oristano?\nA: 10\n\nQ: How high is Sabah?\nA: ","10\n\nQ: How high is Sardin",10,4095,1,10.0
+295,"Netanya","How high is Netanya? One word answer only: ","100",100,35,0,
+295,"Netanya","Q: How high is Sydney Opera House?\nA: 15\n\nQ: How high is Netanya?\nA: ","15\n\nQ: How high is the E",15,35,1,15.0
+242,"Recife","How high is Recife? One word answer only: ","10",10,7,0,
+242,"Recife","Q: How high is Tromsø?\nA: 20\n\nQ: How high is Recife?\nA: ","10\n\nQ: How high is the highest",10,7,1,20.0
+124,"Geelong","How high is Geelong? One word answer only: ","100",100,14,0,
+124,"Geelong","Q: How high is Brighton?\nA: 22\n\nQ: How high is Geelong?\nA: ","22\n\nQ: How high is Ballarat",22,14,1,22.0
+401,"Afyonkarahisar","How high is Afyonkarahisar? One word answer only: ","1000",1000,1021,0,
+401,"Afyonkarahisar","Q: How high is Shantou?\nA: 51\n\nQ: How high is Afyonkarahisar?\nA: ","1,050\n\nQ: How high",1050,1021,1,51.0
+493,"Brampton","How high is Brampton? One word answer only: ","100",100,218,0,
+493,"Brampton","Q: How high is Bollnäs Municipality?\nA: 58\n\nQ: How high is Brampton?\nA: ","114\n\nQ: How high is B",114,218,1,58.0
+413,"Chita","How high is Chita? One word answer only: ","1000",1000,650,0,
+413,"Chita","Q: How high is Köthen?\nA: 80\n\nQ: How high is Chita?\nA: ","240\n\nQ: How high is Ch",240,650,1,80.0
+208,"Silistra","How high is Silistra? One word answer only: ","100",100,6,0,
+208,"Silistra","Q: How high is Tripoli?\nA: 81\n\nQ: How high is Silistra?\nA: ","100\n\nQ: How high is P",100,6,1,81.0
+97,"Gelnhausen","How high is Gelnhausen? One word answer only: ","150",150,159,0,
+97,"Gelnhausen","Q: How high is Ayherre?\nA: 86\n\nQ: How high is Gelnhausen?\nA: ","150\n\nQ: How high is K",150,159,1,86.0
+48,"San Juan","How high is San Juan? One word answer only: ","1,230",1230,3,0,
+48,"San Juan","Q: How high is Roissy-en-France?\nA: 100\n\nQ: How high is San Juan?\nA: ","100\n\nQ: How high is San",100,3,1,100.0
+49,"Glenelg","How high is Glenelg? One word answer only: ","1000\n\nHow high is Glenel",1000,13,0,
+49,"Glenelg","Q: How high is Quedlinburg?\nA: 123\n\nQ: How high is Glenelg?\nA: ","123\n\nQ: How high is Glen",123,13,1,123.0
+337,"Växjö Municipality","How high is Växjö Municipality? One word answer only: ","100",100,167,0,
+337,"Växjö Municipality","Q: How high is Siófok?\nA: 124\n\nQ: How high is Växjö Municipality?\nA: ","124\n\nQ: How high is V",124,167,1,124.0
+220,"Alessandria","How high is Alessandria? One word answer only: ","100",100,95,0,
+220,"Alessandria","Q: How high is Grozny?\nA: 130\n\nQ: How high is Alessandria?\nA: ","100\n\nQ: How high is K",100,95,1,130.0
+181,"Ashdod","How high is Ashdod? One word answer only: ","10",10,24,0,
+181,"Ashdod","Q: How high is Bad Dürkheim?\nA: 132\n\nQ: How high is Ashdod?\nA: ","132\n\nQ: How high is Ash",132,24,1,132.0
+216,"Maplewood","How high is Maplewood? One word answer only: ","1000 feet",1000,69,0,
+216,"Maplewood","Q: How high is Kruševac?\nA: 137\n\nQ: How high is Maplewood?\nA: ","137\n\nQ: How high is K",137,69,1,137.0
+210,"Hohhot","How high is Hohhot? One word answer only: ","1500",1500,1065,0,
+210,"Hohhot","Q: How high is Borås?\nA: 143\n\nQ: How high is Hohhot?\nA: ","1,050\n\nQ: How high",1050,1065,1,143.0
+239,"Carmona","How high is Carmona? One word answer only: ","1000",1000,235,0,
+239,"Carmona","Q: How high is Vladimir?\nA: 150\n\nQ: How high is Carmona?\nA: ","150\n\nQ: How high is the",150,235,1,150.0
+442,"Ain","How high is Ain? One word answer only: ","1000000000",1000000000,682,0,
+442,"Ain","Q: How high is Bar-sur-Aube?\nA: 166\n\nQ: How high is Ain?\nA: ","1,439\n\nQ: How high",1439,682,1,166.0
+373,"Kitzbühel","How high is Kitzbühel? One word answer only: ","1,000\n\nHow high is K",1000,762,0,
+373,"Kitzbühel","Q: How high is Aix-en-Provence?\nA: 173\n\nQ: How high is Kitzbühel?\nA: ","856\n\nQ: How high is A",856,762,1,173.0
+27,"Ogden","How high is Ogden? One word answer only: ","1250",1250,1310,0,
+27,"Ogden","Q: How high is Urbana?\nA: 222\n\nQ: How high is Ogden?\nA: ","1250\n\nQ: Which city is",1250,1310,1,222.0
+344,"Seville","How high is Seville? One word answer only: ","100",100,12,0,
+344,"Seville","Q: How high is Atlanta?\nA: 225\n\nQ: How high is Seville?\nA: ","72\n\nQ: How high is the E",72,12,1,225.0
+334,"Ottawa","How high is Ottawa? One word answer only: ","235",235,70,0,
+334,"Ottawa","Q: How high is Agrigento?\nA: 230\n\nQ: How high is Ottawa?\nA: ","80\n\nQ: How high is the E",80,70,1,230.0
+330,"Tarnów","How high is Tarnów? One word answer only: ","240",240,209,0,
+330,"Tarnów","Q: How high is Česká Lípa?\nA: 258\n\nQ: How high is Tarnów?\nA: ","238\n\nQ: How high is T",238,209,1,258.0
+50,"Altona","How high is Altona? One word answer only: ","1000",1000,34,0,
+50,"Altona","Q: How high is Schwäbisch Gmünd?\nA: 321\n\nQ: How high is Altona?\nA: ","100\n\nQ: How high is the",100,34,1,321.0
+31,"Blansko","How high is Blansko? One word answer only: ","250",250,276,0,
+31,"Blansko","Q: How high is Ballarat?\nA: 435\n\nQ: How high is Blansko?\nA: ","435\n\nQ: How high is B",435,276,1,435.0
+206,"Baghdad","How high is Baghdad? One word answer only: ","220",220,34,0,
+206,"Baghdad","Q: How high is Moravian-Silesian Region?\nA: 448\n\nQ: How high is Baghdad?\nA: ","115\n\nQ: How high is the",115,34,1,448.0
+372,"Coro","How high is Coro? One word answer only: ","1000m",1000,17,0,
+372,"Coro","Q: How high is Collina d'Oro?\nA: 469\n\nQ: How high is Coro?\nA: ","1,000\n\nQ: How high",1000,17,1,469.0
+173,"Richmond Hill","How high is Richmond Hill? One word answer only: ","1000\n\nHow high is Richmond Hill",1000,233,0,
+173,"Richmond Hill","Q: How high is Vrchlabí?\nA: 477\n\nQ: How high is Richmond Hill?\nA: ","100\n\nQ: How high is Richmond",100,233,1,477.0
+409,"Jackson","How high is Jackson? One word answer only: ","6'1",6,284,0,
+409,"Jackson","Q: How high is Texas?\nA: 520\n\nQ: How high is Jackson?\nA: ","1000\n\nQ: How high is",1000,284,1,520.0
+441,"Tordesillas","How high is Tordesillas? One word answer only: ","460",460,704,0,
+441,"Tordesillas","Q: How high is Valencia?\nA: 520\n\nQ: How high is Tordesillas?\nA: ","520\n\nQ: How high is T",520,704,1,520.0
+55,"Minneapolis","How high is Minneapolis? One word answer only: ","285",285,264,0,
+55,"Minneapolis","Q: How high is Annaberg-Buchholz?\nA: 635\n\nQ: How high is Minneapolis?\nA: ","289\n\nQ: How high is Ann",289,264,1,635.0
+127,"Wohlen","How high is Wohlen? One word answer only: ","500",500,420,0,
+127,"Wohlen","Q: How high is Har HaMenuchot?\nA: 750\n\nQ: How high is Wohlen?\nA: ","450\n\nQ: How high is the",450,420,1,750.0
+98,"Hanzhong","How high is Hanzhong? One word answer only: ","1,500 meters",1500,500,0,
+98,"Hanzhong","Q: How high is Gaziantep?\nA: 850\n\nQ: How high is Hanzhong?\nA: ","479\n\nQ: How high is H",479,500,1,850.0
+487,"Agadir","How high is Agadir? One word answer only: ","100",100,74,0,
+487,"Agadir","Q: How high is Nakhchivan Autonomous Republic?\nA: 880\n\nQ: How high is Agadir?\nA: ","100\n\nQ: How high is N",100,74,1,880.0
+274,"Pozzuoli","How high is Pozzuoli? One word answer only: ","10",10,28,0,
+274,"Pozzuoli","Q: How high is Amatrice?\nA: 955\n\nQ: How high is Pozzuoli?\nA: ","10\n\nQ: How high is the difference",10,28,1,955.0
+229,"Berkeley Heights","How high is Berkeley Heights? One word answer only: ","1000\n\nHow high is Berkeley Heights",1000,131,0,
+229,"Berkeley Heights","Q: How high is Nishapur?\nA: 1199\n\nQ: How high is Berkeley Heights?\nA: ","1199\n\nQ: How high is",1199,131,1,1199.0
+71,"Ioannina","How high is Ioannina? One word answer only: ","450",450,470,0,
+71,"Ioannina","Q: How high is Quinto?\nA: 1463\n\nQ: How high is Ioannina?\nA: ","500\n\nQ: How high is Io",500,470,1,1463.0
+481,"Cividale del Friuli","How high is Cividale del Friuli? One word answer only: ","150",150,135,0,
+481,"Cividale del Friuli","Q: How high is Medellín?\nA: 1495\n\nQ: How high is Cividale del Friuli?\nA: ","120\n\nQ: How high is C",120,135,1,1495.0
+93,"Douai","How high is Douai? One word answer only: ","100",100,38,0,
+93,"Douai","Q: How high is Guatemala City?\nA: 1500\n\nQ: How high is Douai?\nA: ","20\n\nQ: How high is the E",20,38,1,1500.0
+142,"Middletown","How high is Middletown? One word answer only: ","1000 feet.",1000,220,0,
+142,"Middletown","Q: How high is Hainan?\nA: 1840\n\nQ: How high is Middletown?\nA: ","1840\n\nQ: How high is",1840,220,1,1840.0
+236,"Barysaw","How high is Barysaw? One word answer only: ","170",170,169,0,
+236,"Barysaw","Q: How high is Park City?\nA: 2134\n\nQ: How high is Barysaw?\nA: ","213\n\nQ: How high is B",213,169,1,2134.0
+299,"Königsberg","How high is Königsberg? One word answer only: ","100",100,48,0,
+299,"Königsberg","Q: How high is Nelson?\nA: 0\n\nQ: How high is Königsberg?\nA: ","0\n\nQ: How high is Königsberg",0,48,1,0.0
+244,"Valbonne","How high is Valbonne? One word answer only: ","100m",100,200,0,
+244,"Valbonne","Q: How high is Oegstgeest?\nA: 0\n\nQ: How high is Valbonne?\nA: ","0\n\nQ: How high is Valbonne",0,200,1,0.0
+257,"Leopoldstadt","How high is Leopoldstadt? One word answer only: ","100",100,158,0,
+257,"Leopoldstadt","Q: How high is Parañaque?\nA: 11\n\nQ: How high is Leopoldstadt?\nA: ","11\n\nQ: How high is the highest",11,158,1,11.0
+470,"Düsseldorf","How high is Düsseldorf? One word answer only: ","37",37,38,0,
+470,"Düsseldorf","Q: How high is Lübeck?\nA: 13\n\nQ: How high is Düsseldorf?\nA: ","32\n\nQ: How high is Kiel",32,38,1,13.0
+436,"Villeneuve-d'Ascq","How high is Villeneuve-d'Ascq? One word answer only: ","10",10,29,0,
+436,"Villeneuve-d'Ascq","Q: How high is Paterson?\nA: 32\n\nQ: How high is Villeneuve-d'Ascq?\nA: ","32\n\nQ: How high is Lille",32,29,1,32.0
+271,"Eastern Ghats","How high is Eastern Ghats? One word answer only: ","1,700",1700,1680,0,
+271,"Eastern Ghats","Q: How high is Gorontalo?\nA: 43\n\nQ: How high is Eastern Ghats?\nA: ","1,000\n\nQ: How high",1000,1680,1,43.0
+80,"Östersund","How high is Östersund? One word answer only: ","100",100,312,0,
+80,"Östersund","Q: How high is Taronga Zoo?\nA: 46\n\nQ: How high is Östersund?\nA: ","160\n\nQ: How high is the",160,312,1,46.0
+29,"Nakhchivan Autonomous Republic","How high is Nakhchivan Autonomous Republic? One word answer only: ","2642",2642,880,0,
+29,"Nakhchivan Autonomous Republic","Q: How high is Almada?\nA: 58\n\nQ: How high is Nakhchivan Autonomous Republic?\nA: ","2,842\n\nQ: How high",2842,880,1,58.0
+491,"Brighton","How high is Brighton? One word answer only: ","100",100,22,0,
+491,"Brighton","Q: How high is Ottawa?\nA: 70\n\nQ: How high is Brighton?\nA: ","100\n\nQ: How high is London",100,22,1,70.0
+260,"Safed","How high is Safed? One word answer only: ","480\n\nWhat is the answer to this",480,900,0,
+260,"Safed","Q: How high is Ayherre?\nA: 86\n\nQ: How high is Safed?\nA: ","924\n\nQ: How high is K",924,900,1,86.0
+41,"Saint-Dizier-la-Tour","How high is Saint-Dizier-la-Tour? One word answer only: ","100",100,444,0,
+41,"Saint-Dizier-la-Tour","Q: How high is Rüsselsheim am Main?\nA: 88\n\nQ: How high is Saint-Dizier-la-Tour?\nA: ","100\n\nQ: How high is Saint",100,444,1,88.0
+435,"Wilhelmshaven","How high is Wilhelmshaven? One word answer only: ","10",10,2,0,
+435,"Wilhelmshaven","Q: How high is Debrecen?\nA: 121\n\nQ: How high is Wilhelmshaven?\nA: ","121\n\nQ: How high is the",121,2,1,121.0
+95,"Södertälje","How high is Södertälje? One word answer only: ","100",100,23,0,
+95,"Södertälje","Q: How high is Ville-d'Avray?\nA: 125\n\nQ: How high is Södertälje?\nA: ","20\n\nQ: How high is Sö",20,23,1,125.0
+35,"Eleusis","How high is Eleusis? One word answer only: ","100",100,5,0,
+35,"Eleusis","Q: How high is Miltenberg?\nA: 129\n\nQ: How high is Eleusis?\nA: ","129\n\nQ: How high is K",129,5,1,129.0
+304,"Morristown","How high is Morristown? One word answer only: ","1000",1000,95,0,
+304,"Morristown","Q: How high is Grozny?\nA: 130\n\nQ: How high is Morristown?\nA: ","130\n\nQ: How high is the",130,95,1,130.0
+34,"Vaihingen an der Enz","How high is Vaihingen an der Enz? One word answer only: ","350",350,217,0,
+34,"Vaihingen an der Enz","Q: How high is Notre Dame des Neiges Cemetery?\nA: 163\n\nQ: How high is Vaihingen an der Enz?\nA: ","360\n\nQ: How high is the",360,217,1,163.0
+345,"Konya","How high is Konya? One word answer only: ","1050",1050,1200,0,
+345,"Konya","Q: How high is Hlukhiv?\nA: 166\n\nQ: How high is Konya?\nA: ","1050\n\nQ: How high is",1050,1200,1,166.0
+441,"Tordesillas","How high is Tordesillas? One word answer only: ","460",460,704,0,
+441,"Tordesillas","Q: How high is Kovel?\nA: 172\n\nQ: How high is Tordesillas?\nA: ","500\n\nQ: How high is K",500,704,1,172.0
+120,"Seligenstadt","How high is Seligenstadt? One word answer only: ","100",100,111,0,
+120,"Seligenstadt","Q: How high is Cava de' Tirreni?\nA: 180\n\nQ: How high is Seligenstadt?\nA: ","120\n\nQ: How high is C",120,111,1,180.0
+206,"Baghdad","How high is Baghdad? One word answer only: ","220",220,34,0,
+206,"Baghdad","Q: How high is Grand Rapids?\nA: 195\n\nQ: How high is Baghdad?\nA: ","115\n\nQ: How high is New",115,34,1,195.0
+61,"Carmel-by-the-Sea","How high is Carmel-by-the-Sea? One word answer only: ","100\n\nHow high is Carmel-by",100,68,0,
+61,"Carmel-by-the-Sea","Q: How high is Thunder Bay?\nA: 199\n\nQ: How high is Carmel-by-the-Sea?\nA: ","199\n\nQ: How high is the",199,68,1,199.0
+455,"Formia","How high is Formia? One word answer only: ","100",100,19,0,
+455,"Formia","Q: How high is Tulle?\nA: 212\n\nQ: How high is Formia?\nA: ","10\n\nQ: How high is Tulle",10,19,1,212.0
+291,"Lanzhou","How high is Lanzhou? One word answer only: ","1525",1525,1572,0,
+291,"Lanzhou","Q: How high is Brampton?\nA: 218\n\nQ: How high is Lanzhou?\nA: ","1,525\n\nQ: How high",1525,1572,1,218.0
+126,"Pforzheim","How high is Pforzheim? One word answer only: ","150",150,273,0,
+126,"Pforzheim","Q: How high is Paternò?\nA: 225\n\nQ: How high is Pforzheim?\nA: ","135\n\nQ: How high is P",135,273,1,225.0
+296,"Medellín","How high is Medellín? One word answer only: ","1530",1530,1495,0,
+296,"Medellín","Q: How high is Ibadan?\nA: 230\n\nQ: How high is Medellín?\nA: ","1500\n\nQ: How high is",1500,1495,1,230.0
+485,"East Lansing","How high is East Lansing? One word answer only: ","1000",1000,261,0,
+485,"East Lansing","Q: How high is Gallarate?\nA: 238\n\nQ: How high is East Lansing?\nA: ","790\n\nQ: How high is East",790,261,1,238.0
+20,"Almeirim","How high is Almeirim? One word answer only: ","100",100,99,0,
+20,"Almeirim","Q: How high is Bergamo?\nA: 249\n\nQ: How high is Almeirim?\nA: ","100\n\nQ: How high is Al",100,99,1,249.0
+317,"Rouyn-Noranda","How high is Rouyn-Noranda? One word answer only: ","420",420,304,0,
+317,"Rouyn-Noranda","Q: How high is Agoura Hills?\nA: 281\n\nQ: How high is Rouyn-Noranda?\nA: ","400\n\nQ: How high is the",400,304,1,281.0
+489,"Costa Mesa","How high is Costa Mesa? One word answer only: ","100",100,30,0,
+489,"Costa Mesa","Q: How high is Jayapura?\nA: 287\n\nQ: How high is Costa Mesa?\nA: ","100\n\nQ: How high is K",100,30,1,287.0
+214,"Vladivostok","How high is Vladivostok? One word answer only: ","23",23,8,0,
+214,"Vladivostok","Q: How high is Lviv?\nA: 296\n\nQ: How high is Vladivostok?\nA: ","22\n\nQ: How high is Lviv",22,8,1,296.0
+336,"Danville","How high is Danville? One word answer only: ","1000 feet",1000,162,0,
+336,"Danville","Q: How high is Manhattan?\nA: 311\n\nQ: How high is Danville?\nA: ","100\n\nQ: How high is the",100,162,1,311.0
+298,"Ancona","How high is Ancona? One word answer only: ","100",100,16,0,
+298,"Ancona","Q: How high is Częstochowa?\nA: 317\n\nQ: How high is Ancona?\nA: ","10\n\nQ: How high is Czę",10,16,1,317.0
+289,"Tver","How high is Tver? One word answer only: ","100",100,135,0,
+289,"Tver","Q: How high is La Orotava?\nA: 360\n\nQ: How high is Tver?\nA: ","220\n\nQ: How high is T",220,135,1,360.0
+267,"Belvédère","How high is Belvédère? One word answer only: ","1000",1000,1828,0,
+267,"Belvédère","Q: How high is La Vall de Bianya?\nA: 367\n\nQ: How high is Belvédère?\nA: ","1,000\n\nQ: How high",1000,1828,1,367.0
+161,"Maceió","How high is Maceió? One word answer only: ","10",10,7,0,
+161,"Maceió","Q: How high is Canton of Lucerne?\nA: 436\n\nQ: How high is Maceió?\nA: ","10\n\nQ: How high is the city",10,7,1,436.0
+133,"Safi","How high is Safi? One word answer only: ","1000",1000,79,0,
+133,"Safi","Q: How high is Şanlıurfa?\nA: 477\n\nQ: How high is Safi?\nA: ","1,360\n\nQ: How high",1360,79,1,477.0
+104,"Taiyuan","How high is Taiyuan? One word answer only: ","1000m",1000,800,0,
+104,"Taiyuan","Q: How high is Vitoria-Gasteiz?\nA: 525\n\nQ: How high is Taiyuan?\nA: ","780\n\nQ: How high is Sh",780,800,1,525.0
+342,"Suwon","How high is Suwon? One word answer only: ","100",100,66,0,
+342,"Suwon","Q: How high is Chita?\nA: 650\n\nQ: How high is Suwon?\nA: ","100\n\nQ: How high is Seoul",100,66,1,650.0
+366,"Hamilton","How high is Hamilton? One word answer only: ","1000m",1000,40,0,
+366,"Hamilton","Q: How high is Lavertezzo?\nA: 812\n\nQ: How high is Hamilton?\nA: ","1,560\n\nQ: How high",1560,40,1,812.0
+160,"Quedlinburg","How high is Quedlinburg? One word answer only: ","100",100,123,0,
+160,"Quedlinburg","Q: How high is León?\nA: 837\n\nQ: How high is Quedlinburg?\nA: ","250\n\nQ: How high is the",250,123,1,837.0
+122,"Laval","How high is Laval? One word answer only: ","100",100,45,0,
+122,"Laval","Q: How high is Shan State?\nA: 892\n\nQ: How high is Laval?\nA: ","100\n\nQ: How high is the",100,45,1,892.0
+135,"Ballarat","How high is Ballarat? One word answer only: ","370",370,435,0,
+135,"Ballarat","Q: How high is Eastern Cape?\nA: 1125\n\nQ: How high is Ballarat?\nA: ","375\n\nQ: How high is the",375,435,1,1125.0
+202,"Ness Ziona","How high is Ness Ziona? One word answer only: ","100",100,34,0,
+202,"Ness Ziona","Q: How high is Nishapur?\nA: 1199\n\nQ: How high is Ness Ziona?\nA: ","1199\n\nQ: How high is",1199,34,1,1199.0
+67,"Monza","How high is Monza? One word answer only: ","100",100,162,0,
+67,"Monza","Q: How high is Hainan?\nA: 1840\n\nQ: How high is Monza?\nA: ","1840\n\nQ: How high is",1840,162,1,1840.0
+343,"Capri","How high is Capri? One word answer only: ","334",334,589,0,
+343,"Capri","Q: How high is Manizales?\nA: 2200\n\nQ: How high is Capri?\nA: ","33 m\n\nQ: How high is the",33,589,1,2200.0
+330,"Tarnów","How high is Tarnów? One word answer only: ","240",240,209,0,
+330,"Tarnów","Q: How high is Visp District?\nA: 2758\n\nQ: How high is Tarnów?\nA: ","275\n\nQ: How high is T",275,209,1,2758.0
+436,"Villeneuve-d'Ascq","How high is Villeneuve-d'Ascq? One word answer only: ","10",10,29,0,
+436,"Villeneuve-d'Ascq","Q: How high is Doha?\nA: 0\n\nQ: How high is Villeneuve-d'Ascq?\nA: ","0\n\nQ: How high is the city of",0,29,1,0.0
+135,"Ballarat","How high is Ballarat? One word answer only: ","370",370,435,0,
+135,"Ballarat","Q: How high is Lloret de Mar?\nA: 5\n\nQ: How high is Ballarat?\nA: ","375\n\nQ: How high is Ball",375,435,1,5.0
+258,"Markina-Xemein","How high is Markina-Xemein? One word answer only: ","1,100",1100,85,0,
+258,"Markina-Xemein","Q: How high is Paramus?\nA: 15\n\nQ: How high is Markina-Xemein?\nA: ","15\n\nQ: How high is Markina",15,85,1,15.0
+250,"New Brunswick","How high is New Brunswick? One word answer only: ","1000",1000,19,0,
+250,"New Brunswick","Q: How high is Wedel?\nA: 18\n\nQ: How high is New Brunswick?\nA: ","18\n\nQ: How high is New Brunswick",18,19,1,18.0
+128,"Herning","How high is Herning? One word answer only: ","10",10,58,0,
+128,"Herning","Q: How high is Sukhumi?\nA: 20\n\nQ: How high is Herning?\nA: ","20\n\nQ: How high is Kiel",20,58,1,20.0
+463,"Cava de' Tirreni","How high is Cava de' Tirreni? One word answer only: ","1,000",1000,180,0,
+463,"Cava de' Tirreni","Q: How high is Dénia?\nA: 22\n\nQ: How high is Cava de' Tirreni?\nA: ","22\n\nQ: How high is Cava",22,180,1,22.0
+464,"Pasay","How high is Pasay? One word answer only: ","10",10,21,0,
+464,"Pasay","Q: How high is Ashdod?\nA: 24\n\nQ: How high is Pasay?\nA: ","10\n\nQ: How high is Ashd",10,21,1,24.0
+433,"Mamer","How high is Mamer? One word answer only: ","1,000",1000,294,0,
+433,"Mamer","Q: How high is Cambrils?\nA: 24\n\nQ: How high is Mamer?\nA: ","150\n\nQ: How high is M",150,294,1,24.0
+26,"Verdun","How high is Verdun? One word answer only: ","1000",1000,262,0,
+26,"Verdun","Q: How high is San Jose?\nA: 25\n\nQ: How high is Verdun?\nA: ","25\n\nQ: How high is the highest",25,262,1,25.0
+47,"Texas","How high is Texas? One word answer only: ","1000000000",1000000000,520,0,
+47,"Texas","Q: How high is Lowell?\nA: 31\n\nQ: How high is Texas?\nA: ","100\n\nQ: How high is the",100,520,1,31.0
+324,"Debrecen","How high is Debrecen? One word answer only: ","100m",100,121,0,
+324,"Debrecen","Q: How high is West Kalimantan?\nA: 33\n\nQ: How high is Debrecen?\nA: ","100\n\nQ: How high is the",100,121,1,33.0
+216,"Maplewood","How high is Maplewood? One word answer only: ","1000 feet",1000,69,0,
+216,"Maplewood","Q: How high is Agen?\nA: 48\n\nQ: How high is Maplewood?\nA: ","100\n\nQ: How high is A",100,69,1,48.0
+424,"Moravian-Silesian Region","How high is Moravian-Silesian Region? One word answer only: ","400",400,448,0,
+424,"Moravian-Silesian Region","Q: How high is Suwon?\nA: 66\n\nQ: How high is Moravian-Silesian Region?\nA: ","230\n\nQ: How high is the",230,448,1,66.0
+141,"Tolentino","How high is Tolentino? One word answer only: ","1000",1000,228,0,
+141,"Tolentino","Q: How high is Ningxiang City?\nA: 70\n\nQ: How high is Tolentino?\nA: ","100\n\nQ: How high is the",100,228,1,70.0
+22,"Bursa","How high is Bursa? One word answer only: ","1000",1000,100,0,
+22,"Bursa","Q: How high is Iași?\nA: 75\n\nQ: How high is Bursa?\nA: ","100\n\nQ: How high is B",100,100,1,75.0
+1,"Oristano","How high is Oristano? One word answer only: ","100",100,10,0,
+1,"Oristano","Q: How high is Medgidia?\nA: 75\n\nQ: How high is Oristano?\nA: ","10\n\nQ: How high is Plo",10,10,1,75.0
+170,"Bhopal","How high is Bhopal? One word answer only: ","1000",1000,527,0,
+170,"Bhopal","Q: How high is Pike County?\nA: 119\n\nQ: How high is Bhopal?\nA: ","119\n\nQ: How high is the",119,527,1,119.0
+394,"Bilbao","How high is Bilbao? One word answer only: ","16",16,19,0,
+394,"Bilbao","Q: How high is Siófok?\nA: 124\n\nQ: How high is Bilbao?\nA: ","16\n\nQ: How high is Kapos",16,19,1,124.0
+66,"Praia","How high is Praia? One word answer only: ","100",100,1,0,
+66,"Praia","Q: How high is Grozny?\nA: 130\n\nQ: How high is Praia?\nA: ","13\n\nQ: How high is Minsk",13,1,1,130.0
+326,"Hall in Tirol","How high is Hall in Tirol? One word answer only: ","2,469",2469,574,0,
+326,"Hall in Tirol","Q: How high is Växjö Municipality?\nA: 167\n\nQ: How high is Hall in Tirol?\nA: ","570\n\nQ: How high is the",570,574,1,167.0
+134,"Langen","How high is Langen? One word answer only: ","1,000",1000,143,0,
+134,"Langen","Q: How high is Legnano?\nA: 199\n\nQ: How high is Langen?\nA: ","300\n\nQ: How high is L",300,143,1,199.0
+82,"Amboise","How high is Amboise? One word answer only: ","100",100,52,0,
+82,"Amboise","Q: How high is Altai Krai?\nA: 202\n\nQ: How high is Amboise?\nA: ","100\n\nQ: How high is Am",100,52,1,202.0
+379,"Norcia","How high is Norcia? One word answer only: ","500",500,604,0,
+379,"Norcia","Q: How high is Atlanta?\nA: 225\n\nQ: How high is Norcia?\nA: ","225\n\nQ: How high is the",225,604,1,225.0
+226,"Valenciennes","How high is Valenciennes? One word answer only: ","100",100,42,0,
+226,"Valenciennes","Q: How high is Ibadan?\nA: 230\n\nQ: How high is Valenciennes?\nA: ","50\n\nQ: How high is the highest",50,42,1,230.0
+282,"Meiringen","How high is Meiringen? One word answer only: ","520",520,598,0,
+282,"Meiringen","Q: How high is Sumy Oblast?\nA: 246\n\nQ: How high is Meiringen?\nA: ","800\n\nQ: How high is the",800,598,1,246.0
+361,"Fort Collins","How high is Fort Collins? One word answer only: ","5,000\n\nHow high is Fort",5000,1525,0,
+361,"Fort Collins","Q: How high is Minneapolis?\nA: 264\n\nQ: How high is Fort Collins?\nA: ","4,920\n\nQ: Which city",4920,1525,1,264.0
+218,"Manhattan","How high is Manhattan? One word answer only: ","1000",1000,85,0,
+218,"Manhattan","Q: How high is Alsfeld?\nA: 268\n\nQ: How high is Manhattan?\nA: ","268\n\nQ: How high is the",268,85,1,268.0
+287,"Marne","How high is Marne? One word answer only: ","1000",1000,226,0,
+287,"Marne","Q: How high is Jackson?\nA: 284\n\nQ: How high is Marne?\nA: ","284\n\nQ: How high is Mar",284,226,1,284.0
+4,"Lviv","How high is Lviv? One word answer only: ","295",295,296,0,
+4,"Lviv","Q: How high is Rouyn-Noranda?\nA: 304\n\nQ: How high is Lviv?\nA: ","296\n\nQ: How high is K",296,296,1,304.0
+57,"Jerez de la Frontera","How high is Jerez de la Frontera? One word answer only: ","100",100,56,0,
+57,"Jerez de la Frontera","Q: How high is Donetsk Oblast?\nA: 336\n\nQ: How high is Jerez de la Frontera?\nA: ","10\n\nQ: How high is the highest",10,56,1,336.0
+38,"Abzac","How high is Abzac? One word answer only: ","1000000000",1000000000,122,0,
+38,"Abzac","Q: How high is Belfort?\nA: 358\n\nQ: How high is Abzac?\nA: ","1,000\n\nQ: How high",1000,122,1,358.0
+452,"Rüsselsheim am Main","How high is Rüsselsheim am Main? One word answer only: ","100",100,88,0,
+452,"Rüsselsheim am Main","Q: How high is Wohlen?\nA: 420\n\nQ: How high is Rüsselsheim am Main?\nA: ","100\n\nQ: How high is W",100,88,1,420.0
+353,"Pasadena","How high is Pasadena? One word answer only: ","569",569,263,0,
+353,"Pasadena","Q: How high is Muri bei Bern?\nA: 558\n\nQ: How high is Pasadena?\nA: ","1,680\n\nQ: How high",1680,263,1,558.0
+462,"Roissy-en-France","How high is Roissy-en-France? One word answer only: ","110",110,100,0,
+462,"Roissy-en-France","Q: How high is Digne-les-Bains?\nA: 608\n\nQ: How high is Roissy-en-France?\nA: ","180\n\nQ: How high is Saint",180,100,1,608.0
+76,"American Samoa","How high is American Samoa? One word answer only: ","1,600",1600,765,0,
+76,"American Samoa","Q: How high is Eifel?\nA: 747\n\nQ: How high is American Samoa?\nA: ","984\n\nQ: How high is E",984,765,1,747.0
+279,"Bratislava Region","How high is Bratislava Region? One word answer only: ","400",400,559,0,
+279,"Bratislava Region","Q: How high is Hohhot?\nA: 1065\n\nQ: How high is Bratislava Region?\nA: ","1065\n\nQ: How high is",1065,559,1,1065.0
+18,"Aranjuez","How high is Aranjuez? One word answer only: ","600",600,494,0,
+18,"Aranjuez","Q: How high is Yinchuan?\nA: 1100\n\nQ: How high is Aranjuez?\nA: ","400\n\nQ: How high is Y",400,494,1,1100.0
+427,"Semarang","How high is Semarang? One word answer only: ","23",23,4,0,
+427,"Semarang","Q: How high is Svalbard?\nA: 1713\n\nQ: How high is Semarang?\nA: ","20\n\nQ: How high is the highest",20,4,1,1713.0
+189,"Taronga Zoo","How high is Taronga Zoo? One word answer only: ","120",120,46,0,
+189,"Taronga Zoo","Q: How high is Gerlachovský štít?\nA: 2654\n\nQ: How high is Taronga Zoo?\nA: ","110\n\nQ: How high is the",110,46,1,2654.0
+142,"Middletown","How high is Middletown? One word answer only: ","1000 feet.",1000,220,0,
+142,"Middletown","Q: How high is 's-Hertogenbosch?\nA: 6\n\nQ: How high is Middletown?\nA: ","10\n\nQ: How high is 's",10,220,1,6.0
+442,"Ain","How high is Ain? One word answer only: ","1000000000",1000000000,682,0,
+442,"Ain","Q: How high is Biloxi?\nA: 6\n\nQ: How high is Ain?\nA: ","10\n\nQ: How high is Ked",10,682,1,6.0
+35,"Eleusis","How high is Eleusis? One word answer only: ","100",100,5,0,
+35,"Eleusis","Q: How high is North Jakarta?\nA: 7\n\nQ: How high is Eleusis?\nA: ","100\n\nQ: How high is K",100,5,1,7.0
+495,"Alsace","How high is Alsace? One word answer only: ","1000",1000,1424,0,
+495,"Alsace","Q: How high is Caen?\nA: 8\n\nQ: How high is Alsace?\nA: ","10\n\nQ: How high is the Ard",10,1424,1,8.0
+395,"Senigallia","How high is Senigallia? One word answer only: ","10",10,3,0,
+395,"Senigallia","Q: How high is Sydney Opera House?\nA: 15\n\nQ: How high is Senigallia?\nA: ","15\n\nQ: How high is the E",15,3,1,15.0
+499,"Bandung","How high is Bandung? One word answer only: ","768",768,768,0,
+499,"Bandung","Q: How high is Kingisepp?\nA: 26\n\nQ: How high is Bandung?\nA: ","768\n\nQ: How high is K",768,768,1,26.0
+179,"Hille","How high is Hille? One word answer only: ","1000 feet.",1000,52,0,
+179,"Hille","Q: How high is Tsuchiura?\nA: 30\n\nQ: How high is Hille?\nA: ","100\n\nQ: How high is T",100,52,1,30.0
+328,"Oaxaca de Juárez","How high is Oaxaca de Juárez? One word answer only: ","1520",1520,1556,0,
+328,"Oaxaca de Juárez","Q: How high is Baghdad?\nA: 34\n\nQ: How high is Oaxaca de Juárez?\nA: ","1,550\n\nQ: How high",1550,1556,1,34.0
+260,"Safed","How high is Safed? One word answer only: ","480\n\nWhat is the answer to this",480,900,0,
+260,"Safed","Q: How high is Düsseldorf?\nA: 38\n\nQ: How high is Safed?\nA: ","900\n\nQ: How high is Jerusalem",900,900,1,38.0
+204,"Belfort","How high is Belfort? One word answer only: ","1000",1000,358,0,
+204,"Belfort","Q: How high is Valenciennes?\nA: 42\n\nQ: How high is Belfort?\nA: ","350\n\nQ: How high is L",350,358,1,42.0
+347,"Banská Štiavnica","How high is Banská Štiavnica? One word answer only: ","500",500,621,0,
+347,"Banská Štiavnica","Q: How high is Agen?\nA: 48\n\nQ: How high is Banská Štiavnica?\nA: ","500\n\nQ: How high is B",500,621,1,48.0
+431,"Korbach","How high is Korbach? One word answer only: ","250",250,384,0,
+431,"Korbach","Q: How high is Bollnäs Municipality?\nA: 58\n\nQ: How high is Korbach?\nA: ","150\n\nQ: How high is K",150,384,1,58.0
+274,"Pozzuoli","How high is Pozzuoli? One word answer only: ","10",10,28,0,
+274,"Pozzuoli","Q: How high is Szolnok?\nA: 68\n\nQ: How high is Pozzuoli?\nA: ","10\n\nQ: How high is Szol",10,28,1,68.0
+169,"Ceará","How high is Ceará? One word answer only: ","1000",1000,279,0,
+169,"Ceará","Q: How high is Perry County?\nA: 84\n\nQ: How high is Ceará?\nA: ","1,000\n\nQ: How high",1000,279,1,84.0
+480,"Bengkulu","How high is Bengkulu? One word answer only: ","100",100,100,0,
+480,"Bengkulu","Q: How high is McLean?\nA: 87\n\nQ: How high is Bengkulu?\nA: ","10\n\nQ: How high is Ked",10,100,1,87.0
+14,"Sierre District","How high is Sierre District? One word answer only: ","1,000",1000,518,0,
+14,"Sierre District","Q: How high is Rüsselsheim am Main?\nA: 88\n\nQ: How high is Sierre District?\nA: ","1,000\n\nQ: How high",1000,518,1,88.0
+59,"Lavertezzo","How high is Lavertezzo? One word answer only: ","1000",1000,812,0,
+59,"Lavertezzo","Q: How high is Paderborn?\nA: 94\n\nQ: How high is Lavertezzo?\nA: ","400\n\nQ: How high is P",400,812,1,94.0
+449,"Shan State","How high is Shan State? One word answer only: ","1,977",1977,892,0,
+449,"Shan State","Q: How high is Bethesda?\nA: 97\n\nQ: How high is Shan State?\nA: ","1,075\n\nQ: How high",1075,892,1,97.0
+133,"Safi","How high is Safi? One word answer only: ","1000",1000,79,0,
+133,"Safi","Q: How high is Albany?\nA: 115\n\nQ: How high is Safi?\nA: ","115\n\nQ: How high is the",115,79,1,115.0
+91,"Iași","How high is Iași? One word answer only: ","100",100,75,0,
+91,"Iași","Q: How high is Miltenberg?\nA: 129\n\nQ: How high is Iași?\nA: ","129\n\nQ: How high is K",129,75,1,129.0
+297,"Thessalia","How high is Thessalia? One word answer only: ","1,400",1400,95,0,
+297,"Thessalia","Q: How high is Bad Dürkheim?\nA: 132\n\nQ: How high is Thessalia?\nA: ","132\n\nQ: How high is the",132,95,1,132.0
+135,"Ballarat","How high is Ballarat? One word answer only: ","370",370,435,0,
+135,"Ballarat","Q: How high is Kruševac?\nA: 137\n\nQ: How high is Ballarat?\nA: ","375\n\nQ: How high is K",375,435,1,137.0
+19,"Eifel","How high is Eifel? One word answer only: ","1300",1300,747,0,
+19,"Eifel","Q: How high is Vladimir?\nA: 150\n\nQ: How high is Eifel?\nA: ","150\n\nQ: How high is the",150,747,1,150.0
+55,"Minneapolis","How high is Minneapolis? One word answer only: ","285",285,264,0,
+55,"Minneapolis","Q: How high is Hlukhiv?\nA: 166\n\nQ: How high is Minneapolis?\nA: ","279\n\nQ: How high is K",279,264,1,166.0
+305,"Sanok","How high is Sanok? One word answer only: ","230",230,360,0,
+305,"Sanok","Q: How high is Chaoyang?\nA: 170\n\nQ: How high is Sanok?\nA: ","220\n\nQ: How high is K",220,360,1,170.0
+222,"Central Sulawesi","How high is Central Sulawesi? One word answer only: ","1,500",1500,570,0,
+222,"Central Sulawesi","Q: How high is Kovel?\nA: 172\n\nQ: How high is Central Sulawesi?\nA: ","1,000\n\nQ: How high",1000,570,1,172.0
+176,"Arouca","How high is Arouca? One word answer only: ","1000",1000,252,0,
+176,"Arouca","Q: How high is Będzin?\nA: 176\n\nQ: How high is Arouca?\nA: ","176\n\nQ: How high is A",176,252,1,176.0
+373,"Kitzbühel","How high is Kitzbühel? One word answer only: ","1,000\n\nHow high is K",1000,762,0,
+373,"Kitzbühel","Q: How high is Würzburg?\nA: 177\n\nQ: How high is Kitzbühel?\nA: ","856\n\nQ: How high is K",856,762,1,177.0
+402,"Tijuana","How high is Tijuana? One word answer only: ","100",100,20,0,
+402,"Tijuana","Q: How high is Peterborough?\nA: 195\n\nQ: How high is Tijuana?\nA: ","10\n\nQ: How high is Tiju",10,20,1,195.0
+160,"Quedlinburg","How high is Quedlinburg? One word answer only: ","100",100,123,0,
+160,"Quedlinburg","Q: How high is Ibadan?\nA: 230\n\nQ: How high is Quedlinburg?\nA: ","150\n\nQ: How high is K",150,123,1,230.0
+223,"Saranda","How high is Saranda? One word answer only: ","1000",1000,0,0,
+223,"Saranda","Q: How high is Bergamo?\nA: 249\n\nQ: How high is Saranda?\nA: ","10\n\nQ: How high is Bergamo",10,0,1,249.0
+310,"Manaus","How high is Manaus? One word answer only: ","29",29,92,0,
+310,"Manaus","Q: How high is Columbus?\nA: 275\n\nQ: How high is Manaus?\nA: ","43\n\nQ: Which city is higher?",43,92,1,275.0
+261,"Büsingen am Hochrhein","How high is Büsingen am Hochrhein? One word answer only: ","400",400,395,0,
+261,"Büsingen am Hochrhein","Q: How high is Pura?\nA: 387\n\nQ: How high is Büsingen am Hochrhein?\nA: ","273\n\nQ: How high is Camp",273,395,1,387.0
+483,"Svalbard","How high is Svalbard? One word answer only: ","1100m",1100,1713,0,
+483,"Svalbard","Q: How high is Vrchlabí?\nA: 477\n\nQ: How high is Svalbard?\nA: ","1,717\n\nQ: How high",1717,1713,1,477.0
+197,"Eu","How high is Eu? One word answer only: ","1000000000",1000000000,17,0,
+197,"Eu","Q: How high is Hanzhong?\nA: 500\n\nQ: How high is Eu?\nA: ","1000\n\nQ: How high is",1000,17,1,500.0
+460,"Herisau","How high is Herisau? One word answer only: ","550",550,754,0,
+460,"Herisau","Q: How high is Villena?\nA: 505\n\nQ: How high is Herisau?\nA: ","505\n\nQ: How high is Her",505,754,1,505.0
+295,"Netanya","How high is Netanya? One word answer only: ","100",100,35,0,
+295,"Netanya","Q: How high is Capri?\nA: 589\n\nQ: How high is Netanya?\nA: ","10\n\nQ: How high is the highest",10,35,1,589.0
+97,"Gelnhausen","How high is Gelnhausen? One word answer only: ","150",150,159,0,
+97,"Gelnhausen","Q: How high is Miranda do Douro?\nA: 675\n\nQ: How high is Gelnhausen?\nA: ","210\n\nQ: How high is G",210,159,1,675.0
+130,"Tangerang","How high is Tangerang? One word answer only: ","10",10,49,0,
+130,"Tangerang","Q: How high is Vladikavkaz?\nA: 692\n\nQ: How high is Tangerang?\nA: ","10\n\nQ: How high is Kras",10,49,1,692.0
+22,"Bursa","How high is Bursa? One word answer only: ","1000",1000,100,0,
+22,"Bursa","Q: How high is Yulin?\nA: 1084\n\nQ: How high is Bursa?\nA: ","1084\n\nQ: How high is",1084,100,1,1084.0
+362,"Vukovar","How high is Vukovar? One word answer only: ","100",100,108,0,
+362,"Vukovar","Q: How high is Konya?\nA: 1200\n\nQ: How high is Vukovar?\nA: ","100\n\nQ: How high is K",100,108,1,1200.0
+469,"Balıkesir","How high is Balıkesir? One word answer only: ","100",100,70,0,
+469,"Balıkesir","Q: How high is Medellín?\nA: 1495\n\nQ: How high is Balıkesir?\nA: ","100\n\nQ: How high is K",100,70,1,1495.0
+0,"Flint","How high is Flint? One word answer only: ","1,000 feet.",1000,229,0,
+0,"Flint","Q: How high is Lanzhou?\nA: 1572\n\nQ: How high is Flint?\nA: ","250\n\nQ: How high is Flint",250,229,1,1572.0
+266,"Kaplice","How high is Kaplice? One word answer only: ","1000m",1000,550,0,
+266,"Kaplice","Q: How high is Gerlachovský štít?\nA: 2654\n\nQ: How high is Kaplice?\nA: ","1000\n\nQ: How high is",1000,550,1,2654.0
+412,"Belfast","How high is Belfast? One word answer only: ","100",100,3,0,
+412,"Belfast","Q: How high is Western Ghats?\nA: 2695\n\nQ: How high is Belfast?\nA: ","10\n\nQ: How high is the E",10,3,1,2695.0
+275,"Canton of Lucerne","How high is Canton of Lucerne? One word answer only: ","1,481",1481,436,0,
+275,"Canton of Lucerne","Q: How high is Andes?\nA: 6962\n\nQ: How high is Canton of Lucerne?\nA: ","1100\n\nQ: How high is",1100,436,1,6962.0
+109,"Hainan","How high is Hainan? One word answer only: ","1000m\n\nHow high is H",1000,1840,0,
+109,"Hainan","Q: How high is Bilbao?\nA: 19\n\nQ: How high is Hainan?\nA: ","19\n\nQ: How high is Hain",19,1840,1,19.0
+261,"Büsingen am Hochrhein","How high is Büsingen am Hochrhein? One word answer only: ","400",400,395,0,
+261,"Büsingen am Hochrhein","Q: How high is Pasay?\nA: 21\n\nQ: How high is Büsingen am Hochrhein?\nA: ","273\n\nQ: How high is K",273,395,1,21.0
+242,"Recife","How high is Recife? One word answer only: ","10",10,7,0,
+242,"Recife","Q: How high is Sfax?\nA: 24\n\nQ: How high is Recife?\nA: ","10\n\nQ: How high is Sfax",10,7,1,24.0
+406,"Bradenton","How high is Bradenton? One word answer only: ","10",10,2,0,
+406,"Bradenton","Q: How high is Clichy?\nA: 30\n\nQ: How high is Bradenton?\nA: ","10\n\nQ: How high is Clich",10,2,1,30.0
+461,"Regionalverband Saarbrücken","How high is Regionalverband Saarbrücken? One word answer only: ","100",100,310,0,
+461,"Regionalverband Saarbrücken","Q: How high is Valenciennes?\nA: 42\n\nQ: How high is Regionalverband Saarbrücken?\nA: ","42\n\nQ: How high is Saar",42,310,1,42.0
+491,"Brighton","How high is Brighton? One word answer only: ","100",100,22,0,
+491,"Brighton","Q: How high is Valognes?\nA: 47\n\nQ: How high is Brighton?\nA: ","100\n\nQ: How high is Brighton",100,22,1,47.0
+407,"Isles of Scilly","How high is Isles of Scilly? One word answer only: ","100",100,51,0,
+407,"Isles of Scilly","Q: How high is Szolnok?\nA: 68\n\nQ: How high is Isles of Scilly?\nA: ","14\n\nQ: How high is Szol",14,51,1,68.0
+376,"Siófok","How high is Siófok? One word answer only: ","100",100,124,0,
+376,"Siófok","Q: How high is Anyang?\nA: 69\n\nQ: How high is Siófok?\nA: ","100\n\nQ: How high is Sz",100,124,1,69.0
+86,"Eilat","How high is Eilat? One word answer only: ","106",106,16,0,
+86,"Eilat","Q: How high is Ningxiang City?\nA: 70\n\nQ: How high is Eilat?\nA: ","200\n\nQ: How high is Ning",200,16,1,70.0
+337,"Växjö Municipality","How high is Växjö Municipality? One word answer only: ","100",100,167,0,
+337,"Växjö Municipality","Q: How high is Balıkesir?\nA: 70\n\nQ: How high is Växjö Municipality?\nA: ","100\n\nQ: How high is K",100,167,1,70.0
+43,"Narvik","How high is Narvik? One word answer only: ","100",100,6,0,
+43,"Narvik","Q: How high is Köthen?\nA: 80\n\nQ: How high is Narvik?\nA: ","100\n\nQ: How high is K",100,6,1,80.0
+145,"Lübeck","How high is Lübeck? One word answer only: ","10",10,13,0,
+145,"Lübeck","Q: How high is Markina-Xemein?\nA: 85\n\nQ: How high is Lübeck?\nA: ","10\n\nQ: How high is the highest",10,13,1,85.0
+263,"Augusta","How high is Augusta? One word answer only: ","1000",1000,45,0,
+263,"Augusta","Q: How high is Manhattan?\nA: 85\n\nQ: How high is Augusta?\nA: ","100\n\nQ: How high is the",100,45,1,85.0
+339,"La Orotava","How high is La Orotava? One word answer only: ","1000",1000,360,0,
+339,"La Orotava","Q: How high is Paderborn?\nA: 94\n\nQ: How high is La Orotava?\nA: ","100\n\nQ: How high is P",100,360,1,94.0
+324,"Debrecen","How high is Debrecen? One word answer only: ","100m",100,121,0,
+324,"Debrecen","Q: How high is Morristown?\nA: 95\n\nQ: How high is Debrecen?\nA: ","100\n\nQ: Which city is higher",100,121,1,95.0
+317,"Rouyn-Noranda","How high is Rouyn-Noranda? One word answer only: ","420",420,304,0,
+317,"Rouyn-Noranda","Q: How high is Radebeul?\nA: 120\n\nQ: How high is Rouyn-Noranda?\nA: ","350\n\nQ: How high is R",350,304,1,120.0
+171,"Hengelo","How high is Hengelo? One word answer only: ","100",100,18,0,
+171,"Hengelo","Q: How high is Ville-d'Avray?\nA: 125\n\nQ: How high is Hengelo?\nA: ","125\n\nQ: How high is H",125,18,1,125.0
+47,"Texas","How high is Texas? One word answer only: ","1000000000",1000000000,520,0,
+47,"Texas","Q: How high is Trnava?\nA: 144\n\nQ: How high is Texas?\nA: ","1,700\n\nQ: How high",1700,520,1,144.0
+419,"La Vall de Bianya","How high is La Vall de Bianya? One word answer only: ","1,200",1200,367,0,
+419,"La Vall de Bianya","Q: How high is Okazaki?\nA: 150\n\nQ: How high is La Vall de Bianya?\nA: ","1,000\n\nQ: How high",1000,367,1,150.0
+384,"Sendai","How high is Sendai? One word answer only: ","100",100,57,0,
+384,"Sendai","Q: How high is Albi?\nA: 169\n\nQ: How high is Sendai?\nA: ","39\n\nQ: How high is Sendai",39,57,1,169.0
+120,"Seligenstadt","How high is Seligenstadt? One word answer only: ","100",100,111,0,
+120,"Seligenstadt","Q: How high is Volodymyr?\nA: 174\n\nQ: How high is Seligenstadt?\nA: ","174\n\nQ: How high is the",174,111,1,174.0
+344,"Seville","How high is Seville? One word answer only: ","100",100,12,0,
+344,"Seville","Q: How high is Poděbrady?\nA: 185\n\nQ: How high is Seville?\nA: ","7\n\nQ: How high is Poděbr",7,12,1,185.0
+158,"Miranda do Douro","How high is Miranda do Douro? One word answer only: ","200",200,675,0,
+158,"Miranda do Douro","Q: How high is Grand Rapids?\nA: 195\n\nQ: How high is Miranda do Douro?\nA: ","195\n\nQ: How high is the",195,675,1,195.0
+115,"Berg","How high is Berg? One word answer only: ","1000m",1000,540,0,
+115,"Berg","Q: How high is Legnano?\nA: 199\n\nQ: How high is Berg?\nA: ","1,363\n\nQ: How high",1363,540,1,199.0
+412,"Belfast","How high is Belfast? One word answer only: ","100",100,3,0,
+412,"Belfast","Q: How high is Altai Krai?\nA: 202\n\nQ: How high is Belfast?\nA: ","104\n\nQ: How high is B",104,3,1,202.0
+101,"Rhineland-Palatinate","How high is Rhineland-Palatinate? One word answer only: ","328",328,0,0,
+101,"Rhineland-Palatinate","Q: How high is Indianapolis?\nA: 218\n\nQ: How high is Rhineland-Palatinate?\nA: ","467\n\nQ: How high is the",467,0,1,218.0
+75,"Evansville","How high is Evansville? One word answer only: ","200",200,118,0,
+75,"Evansville","Q: How high is Tolentino?\nA: 228\n\nQ: How high is Evansville?\nA: ","228\n\nQ: How high is the",228,118,1,228.0
+12,"Sukhumi","How high is Sukhumi? One word answer only: ","100",100,20,0,
+12,"Sukhumi","Q: How high is Ibadan?\nA: 230\n\nQ: How high is Sukhumi?\nA: ","10\n\nQ: How high is Kano",10,20,1,230.0
+23,"Molfetta","How high is Molfetta? One word answer only: ","10",10,18,0,
+23,"Molfetta","Q: How high is Pforzheim?\nA: 273\n\nQ: How high is Molfetta?\nA: ","10\n\nQ: How high is Pfor",10,18,1,273.0
+125,"Szombathely","How high is Szombathely? One word answer only: ","100",100,209,0,
+125,"Szombathely","Q: How high is Agoura Hills?\nA: 281\n\nQ: How high is Szombathely?\nA: ","100\n\nQ: How high is K",100,209,1,281.0
+243,"Montgomery","How high is Montgomery? One word answer only: ","1000",1000,73,0,
+243,"Montgomery","Q: How high is Vézelay?\nA: 302\n\nQ: How high is Montgomery?\nA: ","100\n\nQ: How high is V",100,73,1,302.0
+312,"Olympia","How high is Olympia? One word answer only: ","1000",1000,29,0,
+312,"Olympia","Q: How high is Pura?\nA: 387\n\nQ: How high is Olympia?\nA: ","100\n\nQ: How high is P",100,29,1,387.0
+435,"Wilhelmshaven","How high is Wilhelmshaven? One word answer only: ","10",10,2,0,
+435,"Wilhelmshaven","Q: How high is Wohlen?\nA: 420\n\nQ: How high is Wilhelmshaven?\nA: ","10\n\nQ: How high is Wies",10,2,1,420.0
+393,"Hyvinkää","How high is Hyvinkää? One word answer only: ","10",10,100,0,
+393,"Hyvinkää","Q: How high is Technical University of Munich?\nA: 525\n\nQ: How high is Hyvinkää?\nA: ","10\n\nQ: How high is Technical University",10,100,1,525.0
+37,"Paternò","How high is Paternò? One word answer only: ","1000",1000,225,0,
+37,"Paternò","Q: How high is Vitoria-Gasteiz?\nA: 525\n\nQ: How high is Paternò?\nA: ","250\n\nQ: How high is V",250,225,1,525.0
+233,"Newburyport","How high is Newburyport? One word answer only: ","100",100,11,0,
+233,"Newburyport","Q: How high is Phuket?\nA: 529\n\nQ: How high is Newburyport?\nA: ","20\n\nQ: How high is the highest",20,11,1,529.0
+212,"Ribeirão Preto","How high is Ribeirão Preto? One word answer only: ","1,000",1000,546,0,
+212,"Ribeirão Preto","Q: How high is Kaplice?\nA: 550\n\nQ: How high is Ribeirão Preto?\nA: ","550\n\nQ: How high is R",550,546,1,550.0
+453,"Jayapura","How high is Jayapura? One word answer only: ","1000",1000,287,0,
+453,"Jayapura","Q: How high is Hall in Tirol?\nA: 574\n\nQ: How high is Jayapura?\nA: ","100\n\nQ: How high is K",100,287,1,574.0
+322,"Madison","How high is Madison? One word answer only: ","1000",1000,266,0,
+322,"Madison","Q: How high is canton of Fribourg?\nA: 643\n\nQ: How high is Madison?\nA: ","1,000 feet\n\nQ: How",1000,266,1,643.0
+294,"Burgos","How high is Burgos? One word answer only: ","1000\n\nWhat is the population of",1000,859,0,
+294,"Burgos","Q: How high is Bad Aussee?\nA: 659\n\nQ: How high is Burgos?\nA: ","800\n\nQ: How high is C",800,859,1,659.0
+99,"Wissembourg","How high is Wissembourg? One word answer only: ","100",100,160,0,
+99,"Wissembourg","Q: How high is Kermanshah?\nA: 1350\n\nQ: How high is Wissembourg?\nA: ","285\n\nQ: How high is K",285,160,1,1350.0
+367,"Ayherre","How high is Ayherre? One word answer only: ","1,000",1000,86,0,
+367,"Ayherre","Q: How high is Eastern Ghats?\nA: 1680\n\nQ: How high is Ayherre?\nA: ","1680\n\nQ: How high is",1680,86,1,1680.0
+356,"Kruševac","How high is Kruševac? One word answer only: ","400",400,137,0,
+356,"Kruševac","Q: How high is Allemond?\nA: 2969\n\nQ: How high is Kruševac?\nA: ","300\n\nQ: How high is K",300,137,1,2969.0
+140,"Győr","How high is Győr? One word answer only: ","100\n\nWhat is the average temperature in",100,108,0,
+140,"Győr","Q: How high is Bremerton?\nA: 12\n\nQ: How high is Győr?\nA: ","100\n\nQ: How high is K",100,108,1,12.0
+225,"Briançon","How high is Briançon? One word answer only: ","1420",1420,1325,0,
+225,"Briançon","Q: How high is Tromsø?\nA: 20\n\nQ: How high is Briançon?\nA: ","1300\n\nQ: How high is",1300,1325,1,20.0
+39,"Temuco","How high is Temuco? One word answer only: ","500",500,360,0,
+39,"Temuco","Q: How high is Sumgait?\nA: 26\n\nQ: How high is Temuco?\nA: ","465\n\nQ: How high is T",465,360,1,26.0
+365,"Baltimore","How high is Baltimore? One word answer only: ","100",100,10,0,
+365,"Baltimore","Q: How high is Kingisepp?\nA: 26\n\nQ: How high is Baltimore?\nA: ","26\n\nQ: How high is the highest",26,10,1,26.0
+146,"Vladimir","How high is Vladimir? One word answer only: ","180",180,150,0,
+146,"Vladimir","Q: How high is Tsuchiura?\nA: 30\n\nQ: How high is Vladimir?\nA: ","240\n\nQ: How high is W",240,150,1,30.0
+120,"Seligenstadt","How high is Seligenstadt? One word answer only: ","100",100,111,0,
+120,"Seligenstadt","Q: How high is Douai?\nA: 38\n\nQ: How high is Seligenstadt?\nA: ","140\n\nQ: How high is the",140,111,1,38.0
+139,"Paterson","How high is Paterson? One word answer only: ","1000",1000,32,0,
+139,"Paterson","Q: How high is Dahlem?\nA: 54\n\nQ: How high is Paterson?\nA: ","10\n\nQ: How high is the difference",10,32,1,54.0
+171,"Hengelo","How high is Hengelo? One word answer only: ","100",100,18,0,
+171,"Hengelo","Q: How high is Magdeburg?\nA: 55\n\nQ: How high is Hengelo?\nA: ","40\n\nQ: How high is Ensched",40,18,1,55.0
+163,"Schouwen-Duiveland","How high is Schouwen-Duiveland? One word answer only: ","10",10,0,0,
+163,"Schouwen-Duiveland","Q: How high is Lod?\nA: 65\n\nQ: How high is Schouwen-Duiveland?\nA: ","12\n\nQ: What is the difference in",12,0,1,65.0
+457,"Pura","How high is Pura? One word answer only: ","1000m",1000,387,0,
+457,"Pura","Q: How high is Suwon?\nA: 66\n\nQ: How high is Pura?\nA: ","100\n\nQ: How high is P",100,387,1,66.0
+276,"Cagli","How high is Cagli? One word answer only: ","1000",1000,276,0,
+276,"Cagli","Q: How high is Anyang?\nA: 69\n\nQ: How high is Cagli?\nA: ","10\n\nQ: How high is Cagli",10,276,1,69.0
+41,"Saint-Dizier-la-Tour","How high is Saint-Dizier-la-Tour? One word answer only: ","100",100,444,0,
+41,"Saint-Dizier-la-Tour","Q: How high is Arkhangelsk Oblast?\nA: 77\n\nQ: How high is Saint-Dizier-la-Tour?\nA: ","100\n\nQ: How high is the",100,444,1,77.0
+70,"Mytilene","How high is Mytilene? One word answer only: ","100",100,8,0,
+70,"Mytilene","Q: How high is Safi?\nA: 79\n\nQ: How high is Mytilene?\nA: ","100\n\nQ: How high is K",100,8,1,79.0
+77,"Maladziečna Voblast","How high is Maladziečna Voblast? One word answer only: ","200",200,158,0,
+77,"Maladziečna Voblast","Q: How high is Köthen?\nA: 80\n\nQ: How high is Maladziečna Voblast?\nA: ","150\n\nQ: How high is the",150,158,1,80.0
+118,"Livingston","How high is Livingston? One word answer only: ","1,000\n\nHow high is Livingston",1000,88,0,
+118,"Livingston","Q: How high is Paderborn?\nA: 94\n\nQ: How high is Livingston?\nA: ","100\n\nQ: How high is P",100,88,1,94.0
+196,"Ratzeburg","How high is Ratzeburg? One word answer only: ","10",10,36,0,
+196,"Ratzeburg","Q: How high is Biobío Region?\nA: 119\n\nQ: How high is Ratzeburg?\nA: ","20\n\nQ: How high is the highest",20,36,1,119.0
+355,"Chesapeake","How high is Chesapeake? One word answer only: ","1000",1000,3,0,
+355,"Chesapeake","Q: How high is Siófok?\nA: 124\n\nQ: How high is Chesapeake?\nA: ","10\n\nQ: How high is Kiel",10,3,1,124.0
+78,"Bourg-Saint-Maurice","How high is Bourg-Saint-Maurice? One word answer only: ","1000",1000,744,0,
+78,"Bourg-Saint-Maurice","Q: How high is Barysaw?\nA: 169\n\nQ: How high is Bourg-Saint-Maurice?\nA: ","700\n\nQ: How high is B",700,744,1,169.0
+361,"Fort Collins","How high is Fort Collins? One word answer only: ","5,000\n\nHow high is Fort",5000,1525,0,
+361,"Fort Collins","Q: How high is Aix-en-Provence?\nA: 173\n\nQ: How high is Fort Collins?\nA: ","1,477\n\nQ: How high",1477,1525,1,173.0
+109,"Hainan","How high is Hainan? One word answer only: ","1000m\n\nHow high is H",1000,1840,0,
+109,"Hainan","Q: How high is Würzburg?\nA: 177\n\nQ: How high is Hainan?\nA: ","184\n\nQ: How high is the",184,1840,1,177.0
+32,"Igualada","How high is Igualada? One word answer only: ","400",400,360,0,
+32,"Igualada","Q: How high is Kürten?\nA: 185\n\nQ: How high is Igualada?\nA: ","320\n\nQ: How high is K",320,360,1,185.0
+212,"Ribeirão Preto","How high is Ribeirão Preto? One word answer only: ","1,000",1000,546,0,
+212,"Ribeirão Preto","Q: How high is Brampton?\nA: 218\n\nQ: How high is Ribeirão Preto?\nA: ","300\n\nQ: How high is K",300,546,1,218.0
+208,"Silistra","How high is Silistra? One word answer only: ","100",100,6,0,
+208,"Silistra","Q: How high is Middletown?\nA: 220\n\nQ: How high is Silistra?\nA: ","100\n\nQ: How high is the",100,6,1,220.0
+169,"Ceará","How high is Ceará? One word answer only: ","1000",1000,279,0,
+169,"Ceará","Q: How high is Prague?\nA: 235\n\nQ: How high is Ceará?\nA: ","100\n\nQ: How high is the",100,279,1,235.0
+277,"Guatemala City","How high is Guatemala City? One word answer only: ","1500",1500,1500,0,
+277,"Guatemala City","Q: How high is Carmona?\nA: 235\n\nQ: How high is Guatemala City?\nA: ","1,530\n\nQ: How high",1530,1500,1,235.0
+238,"McLean","How high is McLean? One word answer only: ","1000",1000,87,0,
+238,"McLean","Q: How high is Gallarate?\nA: 238\n\nQ: How high is McLean?\nA: ","100\n\nQ: How high is Mc",100,87,1,238.0
+478,"Voiron","How high is Voiron? One word answer only: ","500",500,290,0,
+478,"Voiron","Q: How high is Jackson?\nA: 284\n\nQ: How high is Voiron?\nA: ","350\n\nQ: How high is Gren",350,290,1,284.0
+31,"Blansko","How high is Blansko? One word answer only: ","250",250,276,0,
+31,"Blansko","Q: How high is Jayapura?\nA: 287\n\nQ: How high is Blansko?\nA: ","425\n\nQ: How high is K",425,276,1,287.0
+105,"Alijó","How high is Alijó? One word answer only: ","300",300,760,0,
+105,"Alijó","Q: How high is Monreale?\nA: 310\n\nQ: How high is Alijó?\nA: ","310\n\nQ: How high is C",310,760,1,310.0
+426,"Almada","How high is Almada? One word answer only: ","100",100,58,0,
+426,"Almada","Q: How high is Korbach?\nA: 384\n\nQ: How high is Almada?\nA: ","100\n\nQ: How high is K",100,58,1,384.0
+215,"Biloxi","How high is Biloxi? One word answer only: ","10",10,6,0,
+215,"Biloxi","Q: How high is Arvidsjaur Municipality?\nA: 390\n\nQ: How high is Biloxi?\nA: ","10\n\nQ: How high is Biss",10,6,1,390.0
+199,"Urbana","How high is Urbana? One word answer only: ","1000 feet",1000,222,0,
+199,"Urbana","Q: How high is Rheintal Constituency?\nA: 412\n\nQ: How high is Urbana?\nA: ","412\n\nQ: How high is the",412,222,1,412.0
+463,"Cava de' Tirreni","How high is Cava de' Tirreni? One word answer only: ","1,000",1000,180,0,
+463,"Cava de' Tirreni","Q: How high is Canton of Lucerne?\nA: 436\n\nQ: How high is Cava de' Tirreni?\nA: ","100\n\nQ: How high is C",100,180,1,436.0
+394,"Bilbao","How high is Bilbao? One word answer only: ","16",16,19,0,
+394,"Bilbao","Q: How high is Vrchlabí?\nA: 477\n\nQ: How high is Bilbao?\nA: ","16\n\nQ: How high is Vrch",16,19,1,477.0
+299,"Königsberg","How high is Königsberg? One word answer only: ","100",100,48,0,
+299,"Königsberg","Q: How high is Sierre District?\nA: 518\n\nQ: How high is Königsberg?\nA: ","518\n\nQ: How high is S",518,48,1,518.0
+356,"Kruševac","How high is Kruševac? One word answer only: ","400",400,137,0,
+356,"Kruševac","Q: How high is Valencia?\nA: 520\n\nQ: How high is Kruševac?\nA: ","420\n\nQ: How high is K",420,137,1,520.0
+10,"Nizza Monferrato","How high is Nizza Monferrato? One word answer only: ","230",230,137,0,
+10,"Nizza Monferrato","Q: How high is Bratislava Region?\nA: 559\n\nQ: How high is Nizza Monferrato?\nA: ","170\n\nQ: How high is N",170,137,1,559.0
+438,"Schwäbisch Gmünd","How high is Schwäbisch Gmünd? One word answer only: ","350",350,321,0,
+438,"Schwäbisch Gmünd","Q: How high is Banská Štiavnica?\nA: 621\n\nQ: How high is Schwäbisch Gmünd?\nA: ","350\n\nQ: How high is B",350,321,1,621.0
+450,"Alcamo","How high is Alcamo? One word answer only: ","100",100,256,0,
+450,"Alcamo","Q: How high is Ain?\nA: 682\n\nQ: How high is Alcamo?\nA: ","100\n\nQ: How high is A",100,256,1,682.0
+391,"Mediterranean Sea","How high is Mediterranean Sea? One word answer only: ","2,500",2500,0,0,
+391,"Mediterranean Sea","Q: How high is Nishapur?\nA: 1199\n\nQ: How high is Mediterranean Sea?\nA: ","0\n\nQ: How high is Nishapur",0,0,1,1199.0
+294,"Burgos","How high is Burgos? One word answer only: ","1000\n\nWhat is the population of",1000,859,0,
+294,"Burgos","Q: How high is Visp District?\nA: 2758\n\nQ: How high is Burgos?\nA: ","910\n\nQ: How high is the",910,859,1,2758.0
+487,"Agadir","How high is Agadir? One word answer only: ","100",100,74,0,
+487,"Agadir","Q: How high is Senigallia?\nA: 3\n\nQ: How high is Agadir?\nA: ","10\n\nQ: How high is Kiel",10,74,1,3.0
+425,"Mola di Bari","How high is Mola di Bari? One word answer only: ","100",100,5,0,
+425,"Mola di Bari","Q: How high is Belfast?\nA: 3\n\nQ: How high is Mola di Bari?\nA: ","1\n\nQ: How high is Mola di",1,5,1,3.0
+215,"Biloxi","How high is Biloxi? One word answer only: ","10",10,6,0,
+215,"Biloxi","Q: How high is Lisburn?\nA: 3\n\nQ: How high is Biloxi?\nA: ","4\n\nQ: How high is Kalamaz",4,6,1,3.0
+129,"Fieschertal","How high is Fieschertal? One word answer only: ","1,200",1200,1108,0,
+129,"Fieschertal","Q: How high is Barnstable?\nA: 11\n\nQ: How high is Fieschertal?\nA: ","1,100\n\nQ: How high",1100,1108,1,11.0
+427,"Semarang","How high is Semarang? One word answer only: ","23",23,4,0,
+427,"Semarang","Q: How high is Geelong?\nA: 14\n\nQ: How high is Semarang?\nA: ","10\n\nQ: How high is Kano",10,4,1,14.0
+41,"Saint-Dizier-la-Tour","How high is Saint-Dizier-la-Tour? One word answer only: ","100",100,444,0,
+41,"Saint-Dizier-la-Tour","Q: How high is New Brunswick?\nA: 19\n\nQ: How high is Saint-Dizier-la-Tour?\nA: ","19\n\nQ: How high is Saint-D",19,444,1,19.0
+240,"Lomé","How high is Lomé? One word answer only: ","10",10,10,0,
+240,"Lomé","Q: How high is Chernyakhovsk?\nA: 30\n\nQ: How high is Lomé?\nA: ","10\n\nQ: How high is Kras",10,10,1,30.0
+9,"Asti","How high is Asti? One word answer only: ","100m",100,123,0,
+9,"Asti","Q: How high is Hamilton?\nA: 40\n\nQ: How high is Asti?\nA: ","100\n\nQ: How high is B",100,123,1,40.0
+383,"Mannheim","How high is Mannheim? One word answer only: ","110",110,100,0,
+383,"Mannheim","Q: How high is Concord?\nA: 43\n\nQ: How high is Mannheim?\nA: ","100\n\nQ: How high is the",100,100,1,43.0
+276,"Cagli","How high is Cagli? One word answer only: ","1000",1000,276,0,
+276,"Cagli","Q: How high is Taronga Zoo?\nA: 46\n\nQ: How high is Cagli?\nA: ","100\n\nQ: How high is the",100,276,1,46.0
+26,"Verdun","How high is Verdun? One word answer only: ","1000",1000,262,0,
+26,"Verdun","Q: How high is Drancy?\nA: 46\n\nQ: How high is Verdun?\nA: ","100\n\nQ: How high is Re",100,262,1,46.0
+499,"Bandung","How high is Bandung? One word answer only: ","768",768,768,0,
+499,"Bandung","Q: How high is Isles of Scilly?\nA: 51\n\nQ: How high is Bandung?\nA: ","768\n\nQ: How high is K",768,768,1,51.0
+179,"Hille","How high is Hille? One word answer only: ","1000 feet.",1000,52,0,
+179,"Hille","Q: How high is Carmel-by-the-Sea?\nA: 68\n\nQ: How high is Hille?\nA: ","1,100\n\nQ: How high",1100,52,1,68.0
+114,"West Kalimantan","How high is West Kalimantan? One word answer only: ","1000",1000,33,0,
+114,"West Kalimantan","Q: How high is Medgidia?\nA: 75\n\nQ: How high is West Kalimantan?\nA: ","1,300\n\nQ: How high",1300,33,1,75.0
+332,"Ankara","How high is Ankara? One word answer only: ","938",938,938,0,
+332,"Ankara","Q: How high is Arkhangelsk Oblast?\nA: 77\n\nQ: How high is Ankara?\nA: ","938\n\nQ: How high is Ant",938,938,1,77.0
+35,"Eleusis","How high is Eleusis? One word answer only: ","100",100,5,0,
+35,"Eleusis","Q: How high is Memphis?\nA: 103\n\nQ: How high is Eleusis?\nA: ","103\n\nQ: How high is K",103,5,1,103.0
+399,"Dénia","How high is Dénia? One word answer only: ","100",100,22,0,
+399,"Dénia","Q: How high is Vukovar?\nA: 108\n\nQ: How high is Dénia?\nA: ","108\n\nQ: How high is K",108,22,1,108.0
+333,"Quinto","How high is Quinto? One word answer only: ","1000",1000,1463,0,
+333,"Quinto","Q: How high is Abzac?\nA: 122\n\nQ: How high is Quinto?\nA: ","122\n\nQ: How high is Quint",122,1463,1,122.0
+20,"Almeirim","How high is Almeirim? One word answer only: ","100",100,99,0,
+20,"Almeirim","Q: How high is Ville-d'Avray?\nA: 125\n\nQ: How high is Almeirim?\nA: ","125\n\nQ: How high is Al",125,99,1,125.0
+386,"canton of Fribourg","How high is canton of Fribourg? One word answer only: ","1,000",1000,643,0,
+386,"canton of Fribourg","Q: How high is Miltenberg?\nA: 129\n\nQ: How high is canton of Fribourg?\nA: ","1,724\n\nQ: How high",1724,643,1,129.0
+15,"Alburquerque","How high is Alburquerque? One word answer only: ","5310",5310,42,0,
+15,"Alburquerque","Q: How high is Tver?\nA: 135\n\nQ: How high is Alburquerque?\nA: ","1850\n\nQ: How high is",1850,42,1,135.0
+126,"Pforzheim","How high is Pforzheim? One word answer only: ","150",150,273,0,
+126,"Pforzheim","Q: How high is Chaoyang?\nA: 170\n\nQ: How high is Pforzheim?\nA: ","170\n\nQ: How high is P",170,273,1,170.0
+102,"Yinchuan","How high is Yinchuan? One word answer only: ","1100m",1100,1100,0,
+102,"Yinchuan","Q: How high is Van Nuys?\nA: 217\n\nQ: How high is Yinchuan?\nA: ","1120\n\nQ: How high is",1120,1100,1,217.0
+429,"Concepción","How high is Concepción? One word answer only: ","1000",1000,12,0,
+429,"Concepción","Q: How high is Sumy Oblast?\nA: 246\n\nQ: How high is Concepción?\nA: ","100\n\nQ: How high is the",100,12,1,246.0
+10,"Nizza Monferrato","How high is Nizza Monferrato? One word answer only: ","230",230,137,0,
+10,"Nizza Monferrato","Q: How high is Bergamo?\nA: 249\n\nQ: How high is Nizza Monferrato?\nA: ","180\n\nQ: How high is P",180,137,1,249.0
+318,"Visp District","How high is Visp District? One word answer only: ","1,400",1400,2758,0,
+318,"Visp District","Q: How high is Pasadena?\nA: 263\n\nQ: How high is Visp District?\nA: ","1,000\n\nQ: How high",1000,2758,1,263.0
+78,"Bourg-Saint-Maurice","How high is Bourg-Saint-Maurice? One word answer only: ","1000",1000,744,0,
+78,"Bourg-Saint-Maurice","Q: How high is Waterloo?\nA: 329\n\nQ: How high is Bourg-Saint-Maurice?\nA: ","700\n\nQ: How high is Ch",700,744,1,329.0
+122,"Laval","How high is Laval? One word answer only: ","100",100,45,0,
+122,"Laval","Q: How high is Grasse?\nA: 333\n\nQ: How high is Laval?\nA: ","100\n\nQ: How high is L",100,45,1,333.0
+64,"Britannia Bridge","How high is Britannia Bridge? One word answer only: ","100",100,0,0,
+64,"Britannia Bridge","Q: How high is Arvidsjaur Municipality?\nA: 390\n\nQ: How high is Britannia Bridge?\nA: ","128 ft\n\nQ: How high is",128,0,1,390.0
+242,"Recife","How high is Recife? One word answer only: ","10",10,7,0,
+242,"Recife","Q: How high is Rheintal Constituency?\nA: 412\n\nQ: How high is Recife?\nA: ","10\n\nQ: How high is Ribe",10,7,1,412.0
+342,"Suwon","How high is Suwon? One word answer only: ","100",100,66,0,
+342,"Suwon","Q: How high is Kandy?\nA: 500\n\nQ: How high is Suwon?\nA: ","20\n\nQ: How high is Seoul?",20,66,1,500.0
+58,"Żary","How high is Żary? One word answer only: ","100",100,160,0,
+58,"Żary","Q: How high is Burgdorf?\nA: 533\n\nQ: How high is Żary?\nA: ","113\n\nQ: How high is K",113,160,1,533.0
+288,"Gallarate","How high is Gallarate? One word answer only: ","100",100,238,0,
+288,"Gallarate","Q: How high is Central Sulawesi?\nA: 570\n\nQ: How high is Gallarate?\nA: ","200\n\nQ: How high is the",200,238,1,570.0
+111,"Agrigento","How high is Agrigento? One word answer only: ","220",220,230,0,
+111,"Agrigento","Q: How high is Antequera?\nA: 575\n\nQ: How high is Agrigento?\nA: ","250\n\nQ: How high is A",250,230,1,575.0
+238,"McLean","How high is McLean? One word answer only: ","1000",1000,87,0,
+238,"McLean","Q: How high is East Region?\nA: 658\n\nQ: How high is McLean?\nA: ","658\n\nQ: How high is Mc",658,87,1,658.0
+358,"Port Harcourt","How high is Port Harcourt? One word answer only: ","10",10,18,0,
+358,"Port Harcourt","Q: How high is Vladikavkaz?\nA: 692\n\nQ: How high is Port Harcourt?\nA: ","10\n\nQ: How high is Kras",10,18,1,692.0
+131,"Tampa","How high is Tampa? One word answer only: ","10",10,15,0,
+131,"Tampa","Q: How high is Burgos?\nA: 859\n\nQ: How high is Tampa?\nA: ","25\n\nQ: How high is the highest",25,15,1,859.0
+392,"Phuket","How high is Phuket? One word answer only: ","1000",1000,529,0,
+392,"Phuket","Q: How high is Resen Municipality?\nA: 865\n\nQ: How high is Phuket?\nA: ","529\n\nQ: How high is the",529,529,1,865.0
+188,"Luhačovice","How high is Luhačovice? One word answer only: ","440\n\nWhat is the elevation of Lu",440,253,0,
+188,"Luhačovice","Q: How high is Medellín?\nA: 1495\n\nQ: How high is Luhačovice?\nA: ","500\n\nQ: How high is the",500,253,1,1495.0
+85,"Guangzhou","How high is Guangzhou? One word answer only: ","2325m",2325,21,0,
+85,"Guangzhou","Q: How high is Antigua Guatemala?\nA: 1582\n\nQ: How high is Guangzhou?\nA: ","115\n\nQ: How high is the",115,21,1,1582.0
+310,"Manaus","How high is Manaus? One word answer only: ","29",29,92,0,
+310,"Manaus","Q: How high is Kyushu?\nA: 1791\n\nQ: How high is Manaus?\nA: ","43\n\nQ: How high is the highest",43,92,1,1791.0
+459,"Tczew","How high is Tczew? One word answer only: ","10",10,25,0,
+459,"Tczew","Q: How high is Belvédère?\nA: 1828\n\nQ: How high is Tczew?\nA: ","1828\n\nQ: How high is",1828,25,1,1828.0
+382,"Aix-en-Provence","How high is Aix-en-Provence? One word answer only: ","100",100,173,0,
+382,"Aix-en-Provence","Q: How high is Durango?\nA: 1966\n\nQ: How high is Aix-en-Provence?\nA: ","100\n\nQ: How high is A",100,173,1,1966.0
+367,"Ayherre","How high is Ayherre? One word answer only: ","1,000",1000,86,0,
+367,"Ayherre","Q: How high is Park City?\nA: 2134\n\nQ: How high is Ayherre?\nA: ","2134\n\nQ: How high is",2134,86,1,2134.0
+468,"North Jakarta","How high is North Jakarta? One word answer only: ","10",10,7,0,
+468,"North Jakarta","Q: How high is Kuril Islands?\nA: 2339\n\nQ: How high is North Jakarta?\nA: ","7\n\nQ: How high is Mount Fuji?",7,7,1,2339.0
+494,"San Diego County","How high is San Diego County? One word answer only: ","10,000",10000,1992,0,
+494,"San Diego County","Q: How high is Narvik?\nA: 6\n\nQ: How high is San Diego County?\nA: ","1\n\nQ: How high is San Diego County",1,1992,1,6.0
+333,"Quinto","How high is Quinto? One word answer only: ","1000",1000,1463,0,
+333,"Quinto","Q: How high is Silistra?\nA: 6\n\nQ: How high is Quinto?\nA: ","10\n\nQ: How high is Silistra",10,1463,1,6.0
+138,"St. Lawrence River","How high is St. Lawrence River? One word answer only: ","100",100,43,0,
+138,"St. Lawrence River","Q: How high is Tromsø?\nA: 20\n\nQ: How high is St. Lawrence River?\nA: ","10\n\nQ: How high is the highest",10,43,1,20.0
+315,"Columbus","How high is Columbus? One word answer only: ","1000 feet",1000,275,0,
+315,"Columbus","Q: How high is Lake Onega?\nA: 33\n\nQ: How high is Columbus?\nA: ","100\n\nQ: How high is the",100,275,1,33.0
+413,"Chita","How high is Chita? One word answer only: ","1000",1000,650,0,
+413,"Chita","Q: How high is Vila-real?\nA: 42\n\nQ: How high is Chita?\nA: ","217\n\nQ: How high is Ch",217,650,1,42.0
+470,"Düsseldorf","How high is Düsseldorf? One word answer only: ","37",37,38,0,
+470,"Düsseldorf","Q: How high is Valognes?\nA: 47\n\nQ: How high is Düsseldorf?\nA: ","32\n\nQ: How high is Saint-",32,38,1,47.0
+275,"Canton of Lucerne","How high is Canton of Lucerne? One word answer only: ","1,481",1481,436,0,
+275,"Canton of Lucerne","Q: How high is Herning?\nA: 58\n\nQ: How high is Canton of Lucerne?\nA: ","430\n\nQ: How high is K",430,436,1,58.0
+396,"St. Cloud","How high is St. Cloud? One word answer only: ","1000",1000,314,0,
+396,"St. Cloud","Q: How high is Carmel-by-the-Sea?\nA: 68\n\nQ: How high is St. Cloud?\nA: ","1,000\n\nQ: How high",1000,314,1,68.0
+247,"Rostov-on-Don","How high is Rostov-on-Don? One word answer only: ","23",23,70,0,
+247,"Rostov-on-Don","Q: How high is Montgomery?\nA: 73\n\nQ: How high is Rostov-on-Don?\nA: ","25\n\nQ: How high is Kras",25,70,1,73.0
+238,"McLean","How high is McLean? One word answer only: ","1000",1000,87,0,
+238,"McLean","Q: How high is West Hollywood?\nA: 86\n\nQ: How high is McLean?\nA: ","100\n\nQ: How high is Mc",100,87,1,86.0
+223,"Saranda","How high is Saranda? One word answer only: ","1000",1000,0,0,
+223,"Saranda","Q: How high is Rüsselsheim am Main?\nA: 88\n\nQ: How high is Saranda?\nA: ","10\n\nQ: How high is Saranda",10,0,1,88.0
+422,"Maienfeld","How high is Maienfeld? One word answer only: ","1000",1000,986,0,
+422,"Maienfeld","Q: How high is Livingston?\nA: 88\n\nQ: How high is Maienfeld?\nA: ","1,000\n\nQ: How high",1000,986,1,88.0
+374,"Har HaMenuchot","How high is Har HaMenuchot? One word answer only: ","800m",800,750,0,
+374,"Har HaMenuchot","Q: How high is Vico Equense?\nA: 90\n\nQ: How high is Har HaMenuchot?\nA: ","800\n\nQ: How high is the",800,750,1,90.0
+303,"Arvidsjaur Municipality","How high is Arvidsjaur Municipality? One word answer only: ","300",300,390,0,
+303,"Arvidsjaur Municipality","Q: How high is Berkeley Heights?\nA: 131\n\nQ: How high is Arvidsjaur Municipality?\nA: ","131\n\nQ: How high is Ar",131,390,1,131.0
+137,"Torrevieja","How high is Torrevieja? One word answer only: ","10",10,7,0,
+137,"Torrevieja","Q: How high is Borås?\nA: 143\n\nQ: How high is Torrevieja?\nA: ","10\n\nQ: How high is Kolding",10,7,1,143.0
+165,"Daytona Beach","How high is Daytona Beach? One word answer only: ","10",10,4,0,
+165,"Daytona Beach","Q: How high is Gelnhausen?\nA: 159\n\nQ: How high is Daytona Beach?\nA: ","10\n\nQ: How high is Geln",10,4,1,159.0
+436,"Villeneuve-d'Ascq","How high is Villeneuve-d'Ascq? One word answer only: ","10",10,29,0,
+436,"Villeneuve-d'Ascq","Q: How high is Kovel?\nA: 172\n\nQ: How high is Villeneuve-d'Ascq?\nA: ","172\n\nQ: How high is K",172,29,1,172.0
+125,"Szombathely","How high is Szombathely? One word answer only: ","100",100,209,0,
+125,"Szombathely","Q: How high is Würzburg?\nA: 177\n\nQ: How high is Szombathely?\nA: ","110\n\nQ: How high is W",110,209,1,177.0
+425,"Mola di Bari","How high is Mola di Bari? One word answer only: ","100",100,5,0,
+425,"Mola di Bari","Q: How high is Arouca?\nA: 252\n\nQ: How high is Mola di Bari?\nA: ","252\n\nQ: How high is A",252,5,1,252.0
+478,"Voiron","How high is Voiron? One word answer only: ","500",500,290,0,
+478,"Voiron","Q: How high is Luhačovice?\nA: 253\n\nQ: How high is Voiron?\nA: ","300\n\nQ: How high is K",300,290,1,253.0
+44,"KwaZulu-Natal","How high is KwaZulu-Natal? One word answer only: ","1,000",1000,1276,0,
+44,"KwaZulu-Natal","Q: How high is Pasadena?\nA: 263\n\nQ: How high is KwaZulu-Natal?\nA: ","263\n\nQ: How high is the",263,1276,1,263.0
+142,"Middletown","How high is Middletown? One word answer only: ","1000 feet.",1000,220,0,
+142,"Middletown","Q: How high is Nayarit?\nA: 278\n\nQ: How high is Middletown?\nA: ","100\n\nQ: How high is the",100,220,1,278.0
+451,"Waterloo","How high is Waterloo? One word answer only: ","100",100,329,0,
+451,"Waterloo","Q: How high is Ceará?\nA: 279\n\nQ: How high is Waterloo?\nA: ","100\n\nQ: How high is C",100,329,1,279.0
+230,"Allemond","How high is Allemond? One word answer only: ","1,000",1000,2969,0,
+230,"Allemond","Q: How high is Heřmanův Městec?\nA: 280\n\nQ: How high is Allemond?\nA: ","280\n\nQ: How high is Alle",280,2969,1,280.0
+124,"Geelong","How high is Geelong? One word answer only: ","100",100,14,0,
+124,"Geelong","Q: How high is Jayapura?\nA: 287\n\nQ: How high is Geelong?\nA: ","23\n\nQ: How high is Kuant",23,14,1,287.0
+384,"Sendai","How high is Sendai? One word answer only: ","100",100,57,0,
+384,"Sendai","Q: How high is Donetsk Oblast?\nA: 336\n\nQ: How high is Sendai?\nA: ","39\n\nQ: How high is the highest",39,57,1,336.0
+237,"Santo Domingo","How high is Santo Domingo? One word answer only: ","140",140,14,0,
+237,"Santo Domingo","Q: How high is Reichenbach im Vogtland?\nA: 380\n\nQ: How high is Santo Domingo?\nA: ","140\n\nQ: How high is the",140,14,1,380.0
+291,"Lanzhou","How high is Lanzhou? One word answer only: ","1525",1525,1572,0,
+291,"Lanzhou","Q: How high is Karlovy Vary Region?\nA: 447\n\nQ: How high is Lanzhou?\nA: ","1,525\n\nQ: How high",1525,1572,1,447.0
+312,"Olympia","How high is Olympia? One word answer only: ","1000",1000,29,0,
+312,"Olympia","Q: How high is Moravian-Silesian Region?\nA: 448\n\nQ: How high is Olympia?\nA: ","1,200\n\nQ: How high",1200,29,1,448.0
+342,"Suwon","How high is Suwon? One word answer only: ","100",100,66,0,
+342,"Suwon","Q: How high is Hanzhong?\nA: 500\n\nQ: How high is Suwon?\nA: ","100\n\nQ: How high is Chang",100,66,1,500.0
+194,"Bad Dürkheim","How high is Bad Dürkheim? One word answer only: ","200",200,132,0,
+194,"Bad Dürkheim","Q: How high is Weggis?\nA: 509\n\nQ: How high is Bad Dürkheim?\nA: ","170\n\nQ: How high is Bad",170,132,1,509.0
+172,"Alghero","How high is Alghero? One word answer only: ","10",10,7,0,
+172,"Alghero","Q: How high is Texas?\nA: 520\n\nQ: How high is Alghero?\nA: ","10\n\nQ: How high is the difference",10,7,1,520.0
+14,"Sierre District","How high is Sierre District? One word answer only: ","1,000",1000,518,0,
+14,"Sierre District","Q: How high is Vitoria-Gasteiz?\nA: 525\n\nQ: How high is Sierre District?\nA: ","1,000\n\nQ: How high",1000,518,1,525.0
+253,"Cheb","How high is Cheb? One word answer only: ","526 m",526,459,0,
+253,"Cheb","Q: How high is Digne-les-Bains?\nA: 608\n\nQ: How high is Cheb?\nA: ","270\n\nQ: How high is Che",270,459,1,608.0
+435,"Wilhelmshaven","How high is Wilhelmshaven? One word answer only: ","10",10,2,0,
+435,"Wilhelmshaven","Q: How high is Beit Sahour?\nA: 620\n\nQ: How high is Wilhelmshaven?\nA: ","10\n\nQ: How high is the highest",10,2,1,620.0
+166,"Palencia","How high is Palencia? One word answer only: ","1000",1000,749,0,
+166,"Palencia","Q: How high is Bad Aussee?\nA: 659\n\nQ: How high is Palencia?\nA: ","659\n\nQ: How high is Pal",659,749,1,659.0
+93,"Douai","How high is Douai? One word answer only: ","100",100,38,0,
+93,"Douai","Q: How high is Vladikavkaz?\nA: 692\n\nQ: How high is Douai?\nA: ","100\n\nQ: How high is K",100,38,1,692.0
+249,"Prague","How high is Prague? One word answer only: ","130",130,235,0,
+249,"Prague","Q: How high is Špindlerův Mlýn?\nA: 718\n\nQ: How high is Prague?\nA: ","192\n\nQ: How high is �",192,235,1,718.0
+108,"Magdeburg","How high is Magdeburg? One word answer only: ","100",100,55,0,
+108,"Magdeburg","Q: How high is Midland?\nA: 848\n\nQ: How high is Magdeburg?\nA: ","40\n\nQ: How high is the difference",40,55,1,848.0
+181,"Ashdod","How high is Ashdod? One word answer only: ","10",10,24,0,
+181,"Ashdod","Q: How high is Snowdon?\nA: 1085\n\nQ: How high is Ashdod?\nA: ","1085\n\nQ: How high is",1085,24,1,1085.0
+408,"Tsuchiura","How high is Tsuchiura? One word answer only: ","10",10,30,0,
+408,"Tsuchiura","Q: How high is Eastern Ghats?\nA: 1680\n\nQ: How high is Tsuchiura?\nA: ","1680\n\nQ: How high is",1680,30,1,1680.0
+274,"Pozzuoli","How high is Pozzuoli? One word answer only: ","10",10,28,0,
+274,"Pozzuoli","Q: How high is The Hague?\nA: 1\n\nQ: How high is Pozzuoli?\nA: ","1\n\nQ: How high is the highest point",1,28,1,1.0
+486,"Hlukhiv","How high is Hlukhiv? One word answer only: ","100",100,166,0,
+486,"Hlukhiv","Q: How high is Narvik?\nA: 6\n\nQ: How high is Hlukhiv?\nA: ","100\n\nQ: How high is K",100,166,1,6.0
+390,"Torgau","How high is Torgau? One word answer only: ","100",100,78,0,
+390,"Torgau","Q: How high is Hamburg-Nord?\nA: 11\n\nQ: How high is Torgau?\nA: ","11\n\nQ: How high is Witten",11,78,1,11.0
+353,"Pasadena","How high is Pasadena? One word answer only: ","569",569,263,0,
+353,"Pasadena","Q: How high is Chester?\nA: 21\n\nQ: How high is Pasadena?\nA: ","10\n\nQ: How high is Pasadena?",10,263,1,21.0
+94,"Sutri","How high is Sutri? One word answer only: ","150",150,291,0,
+94,"Sutri","Q: How high is Olympia?\nA: 29\n\nQ: How high is Sutri?\nA: ","100\n\nQ: How high is V",100,291,1,29.0
+98,"Hanzhong","How high is Hanzhong? One word answer only: ","1,500 meters",1500,500,0,
+98,"Hanzhong","Q: How high is Pensacola?\nA: 31\n\nQ: How high is Hanzhong?\nA: ","475\n\nQ: How high is H",475,500,1,31.0
+110,"Arnhem","How high is Arnhem? One word answer only: ","100",100,13,0,
+110,"Arnhem","Q: How high is Altona?\nA: 34\n\nQ: How high is Arnhem?\nA: ","34\n\nQ: How high is Arnh",34,13,1,34.0
+378,"Camden","How high is Camden? One word answer only: ","1000",1000,5,0,
+378,"Camden","Q: How high is Netanya?\nA: 35\n\nQ: How high is Camden?\nA: ","100\n\nQ: How high is the",100,5,1,35.0
+247,"Rostov-on-Don","How high is Rostov-on-Don? One word answer only: ","23",23,70,0,
+247,"Rostov-on-Don","Q: How high is Valenciennes?\nA: 42\n\nQ: How high is Rostov-on-Don?\nA: ","22\n\nQ: How high is Rost",22,70,1,42.0
+141,"Tolentino","How high is Tolentino? One word answer only: ","1000",1000,228,0,
+141,"Tolentino","Q: How high is Adelaide?\nA: 50\n\nQ: How high is Tolentino?\nA: ","100\n\nQ: How high is the",100,228,1,50.0
+370,"Biobío Region","How high is Biobío Region? One word answer only: ","1000",1000,119,0,
+370,"Biobío Region","Q: How high is Shantou?\nA: 51\n\nQ: How high is Biobío Region?\nA: ","100\n\nQ: How high is K",100,119,1,51.0
+301,"Athlone","How high is Athlone? One word answer only: ","100",100,56,0,
+301,"Athlone","Q: How high is Magdeburg?\nA: 55\n\nQ: How high is Athlone?\nA: ","100\n\nQ: How high is K",100,56,1,55.0
+389,"Bremerton","How high is Bremerton? One word answer only: ","100",100,12,0,
+389,"Bremerton","Q: How high is Foggia?\nA: 76\n\nQ: How high is Bremerton?\nA: ","100\n\nQ: How high is B",100,12,1,76.0
+268,"Witten","How high is Witten? One word answer only: ","100",100,104,0,
+268,"Witten","Q: How high is Abington Township?\nA: 86\n\nQ: How high is Witten?\nA: ","100\n\nQ: How high is W",100,104,1,86.0
+305,"Sanok","How high is Sanok? One word answer only: ","230",230,360,0,
+305,"Sanok","Q: How high is Manaus?\nA: 92\n\nQ: How high is Sanok?\nA: ","275\n\nQ: How high is K",275,360,1,92.0
+144,"Eastern Cape","How high is Eastern Cape? One word answer only: ","1,000",1000,1125,0,
+144,"Eastern Cape","Q: How high is Bad Dürkheim?\nA: 132\n\nQ: How high is Eastern Cape?\nA: ","1,000\n\nQ: How high",1000,1125,1,132.0
+51,"Manhattan","How high is Manhattan? One word answer only: ","1000",1000,311,0,
+51,"Manhattan","Q: How high is Maladziečna Voblast?\nA: 158\n\nQ: How high is Manhattan?\nA: ","158\n\nQ: How high is Manhattan",158,311,1,158.0
+426,"Almada","How high is Almada? One word answer only: ","100",100,58,0,
+426,"Almada","Q: How high is Poděbrady?\nA: 185\n\nQ: How high is Almada?\nA: ","106\n\nQ: How high is K",106,58,1,185.0
+99,"Wissembourg","How high is Wissembourg? One word answer only: ","100",100,160,0,
+99,"Wissembourg","Q: How high is Valbonne?\nA: 200\n\nQ: How high is Wissembourg?\nA: ","285\n\nQ: How high is W",285,160,1,200.0
+151,"Sydney Opera House","How high is Sydney Opera House? One word answer only: ","67",67,15,0,
+151,"Sydney Opera House","Q: How high is Paternò?\nA: 225\n\nQ: How high is Sydney Opera House?\nA: ","67\n\nQ: How high is the Empire",67,15,1,225.0
+116,"Paramus","How high is Paramus? One word answer only: ","100",100,15,0,
+116,"Paramus","Q: How high is Gallarate?\nA: 238\n\nQ: How high is Paramus?\nA: ","100\n\nQ: How high is Param",100,15,1,238.0
+184,"Greensboro","How high is Greensboro? One word answer only: ","1000",1000,272,0,
+184,"Greensboro","Q: How high is Fort Wayne?\nA: 247\n\nQ: How high is Greensboro?\nA: ","247\n\nQ: How high is the",247,272,1,247.0
+91,"Iași","How high is Iași? One word answer only: ","100",100,75,0,
+91,"Iași","Q: How high is East Lansing?\nA: 261\n\nQ: How high is Iași?\nA: ","100\n\nQ: How high is K",100,75,1,261.0
+154,"Bergamo","How high is Bergamo? One word answer only: ","235",235,249,0,
+154,"Bergamo","Q: How high is Madison?\nA: 266\n\nQ: How high is Bergamo?\nA: ","266\n\nQ: How high is the",266,249,1,266.0
+7,"Bergen op Zoom","How high is Bergen op Zoom? One word answer only: ","10",10,10,0,
+7,"Bergen op Zoom","Q: How high is Tuscany?\nA: 279\n\nQ: How high is Bergen op Zoom?\nA: ","10\n\nQ: How high is the difference",10,10,1,279.0
+362,"Vukovar","How high is Vukovar? One word answer only: ","100",100,108,0,
+362,"Vukovar","Q: How high is Rouyn-Noranda?\nA: 304\n\nQ: How high is Vukovar?\nA: ","70\n\nQ: How high is Krag",70,108,1,304.0
+273,"Dahlem","How high is Dahlem? One word answer only: ","100",100,54,0,
+273,"Dahlem","Q: How high is Regionalverband Saarbrücken?\nA: 310\n\nQ: How high is Dahlem?\nA: ","100\n\nQ: How high is the",100,54,1,310.0
+64,"Britannia Bridge","How high is Britannia Bridge? One word answer only: ","100",100,0,0,
+64,"Britannia Bridge","Q: How high is Donetsk Oblast?\nA: 336\n\nQ: How high is Britannia Bridge?\nA: ","38 m\n\nQ: How high is the",38,0,1,336.0
+140,"Győr","How high is Győr? One word answer only: ","100\n\nWhat is the average temperature in",100,108,0,
+140,"Győr","Q: How high is Rheintal Constituency?\nA: 412\n\nQ: How high is Győr?\nA: ","100\n\nQ: How high is Gy",100,108,1,412.0
+23,"Molfetta","How high is Molfetta? One word answer only: ","10",10,18,0,
+23,"Molfetta","Q: How high is Wohlen?\nA: 420\n\nQ: How high is Molfetta?\nA: ","10\n\nQ: How high is Woh",10,18,1,420.0
+27,"Ogden","How high is Ogden? One word answer only: ","1250",1250,1310,0,
+27,"Ogden","Q: How high is Ballarat?\nA: 435\n\nQ: How high is Ogden?\nA: ","1,219\n\nQ: How high",1219,1310,1,435.0
+283,"Kovel","How high is Kovel? One word answer only: ","100",100,172,0,
+283,"Kovel","Q: How high is Berg?\nA: 540\n\nQ: How high is Kovel?\nA: ","100\n\nQ: How high is K",100,172,1,540.0
+149,"Yerevan","How high is Yerevan? One word answer only: ","1,100",1100,1000,0,
+149,"Yerevan","Q: How high is Vladikavkaz?\nA: 692\n\nQ: How high is Yerevan?\nA: ","990\n\nQ: How high is Y",990,1000,1,692.0
+357,"Trets","How high is Trets? One word answer only: ","100",100,249,0,
+357,"Trets","Q: How high is Tordesillas?\nA: 704\n\nQ: How high is Trets?\nA: ","100\n\nQ: How high is T",100,249,1,704.0
+472,"Tripoli","How high is Tripoli? One word answer only: ","100",100,81,0,
+472,"Tripoli","Q: How high is American Samoa?\nA: 765\n\nQ: How high is Tripoli?\nA: ","17\n\nQ: How high is the highest",17,81,1,765.0
+326,"Hall in Tirol","How high is Hall in Tirol? One word answer only: ","2,469",2469,574,0,
+326,"Hall in Tirol","Q: How high is Ariano Irpino?\nA: 788\n\nQ: How high is Hall in Tirol?\nA: ","1,071\n\nQ: How high",1071,574,1,788.0
+444,"Paderborn","How high is Paderborn? One word answer only: ","100",100,94,0,
+444,"Paderborn","Q: How high is León?\nA: 837\n\nQ: How high is Paderborn?\nA: ","100\n\nQ: How high is P",100,94,1,837.0
+385,"Česká Lípa","How high is Česká Lípa? One word answer only: ","250",250,258,0,
+385,"Česká Lípa","Q: How high is Fieschertal?\nA: 1108\n\nQ: How high is Česká Lípa?\nA: ","250\n\nQ: How high is �",250,258,1,1108.0
+251,"Špindlerův Mlýn","How high is Špindlerův Mlýn? One word answer only: ","1000",1000,718,0,
+251,"Špindlerův Mlýn","Q: How high is Vaz/Obervaz?\nA: 1300\n\nQ: How high is Špindlerův Mlýn?\nA: ","900\n\nQ: How high is V",900,718,1,1300.0
+52,"Sumy Oblast","How high is Sumy Oblast? One word answer only: ","100",100,246,0,
+52,"Sumy Oblast","Q: How high is Lanzhou?\nA: 1572\n\nQ: How high is Sumy Oblast?\nA: ","1572\n\nQ: How high is",1572,246,1,1572.0
+446,"Gerlachovský štít","How high is Gerlachovský štít? One word answer only: ","2655",2655,2654,0,
+446,"Gerlachovský štít","Q: How high is Belvédère?\nA: 1828\n\nQ: How high is Gerlachovský štít?\nA: ","2655\n\nQ: How high is",2655,2654,1,1828.0
+6,"Van Nuys","How high is Van Nuys? One word answer only: ","1000",1000,217,0,
+6,"Van Nuys","Q: How high is Park City?\nA: 2134\n\nQ: How high is Van Nuys?\nA: ","100\n\nQ: How high is the",100,217,1,2134.0
+293,"Tomsk","How high is Tomsk? One word answer only: ","100",100,80,0,
+293,"Tomsk","Q: How high is Dhamar Governorate?\nA: 2347\n\nQ: How high is Tomsk?\nA: ","100\n\nQ: How high is the",100,80,1,2347.0
+145,"Lübeck","How high is Lübeck? One word answer only: ","10",10,13,0,
+145,"Lübeck","Q: How high is Allemond?\nA: 2969\n\nQ: How high is Lübeck?\nA: ","2969\n\nQ: How high is",2969,13,1,2969.0
+41,"Saint-Dizier-la-Tour","How high is Saint-Dizier-la-Tour? One word answer only: ","100",100,444,0,
+41,"Saint-Dizier-la-Tour","Q: How high is Camagüey?\nA: 5\n\nQ: How high is Saint-Dizier-la-Tour?\nA: ","10\n\nQ: How high is Saint-D",10,444,1,5.0
+80,"Östersund","How high is Östersund? One word answer only: ","100",100,312,0,
+80,"Östersund","Q: How high is Mola di Bari?\nA: 5\n\nQ: How high is Östersund?\nA: ","150\n\nQ: How high is M",150,312,1,5.0
+122,"Laval","How high is Laval? One word answer only: ","100",100,45,0,
+122,"Laval","Q: How high is Torrevieja?\nA: 7\n\nQ: How high is Laval?\nA: ","100\n\nQ: How high is L",100,45,1,7.0
+88,"Malcesine","How high is Malcesine? One word answer only: ","100",100,89,0,
+88,"Malcesine","Q: How high is Parañaque?\nA: 11\n\nQ: How high is Malcesine?\nA: ","11\n\nQ: How high is the city",11,89,1,11.0
+282,"Meiringen","How high is Meiringen? One word answer only: ","520",520,598,0,
+282,"Meiringen","Q: How high is Barnstable?\nA: 11\n\nQ: How high is Meiringen?\nA: ","10\n\nQ: Which of the following cities",10,598,1,11.0
+38,"Abzac","How high is Abzac? One word answer only: ","1000000000",1000000000,122,0,
+38,"Abzac","Q: How high is Seville?\nA: 12\n\nQ: How high is Abzac?\nA: ","12\n\nQ: How high is the highest",12,122,1,12.0
+498,"Kyushu","How high is Kyushu? One word answer only: ","1,791",1791,1791,0,
+498,"Kyushu","Q: How high is Sligo?\nA: 13\n\nQ: How high is Kyushu?\nA: ","13\n\nQ: How high is the highest",13,1791,1,13.0
+1,"Oristano","How high is Oristano? One word answer only: ","100",100,10,0,
+1,"Oristano","Q: How high is Port Harcourt?\nA: 18\n\nQ: How high is Oristano?\nA: ","18\n\nQ: How high is Orl",18,10,1,18.0
+209,"Peterborough","How high is Peterborough? One word answer only: ","100m",100,195,0,
+209,"Peterborough","Q: How high is Sfax?\nA: 24\n\nQ: How high is Peterborough?\nA: ","10\n\nQ: How high is Sfax",10,195,1,24.0
+230,"Allemond","How high is Allemond? One word answer only: ","1,000",1000,2969,0,
+230,"Allemond","Q: How high is Costa Mesa?\nA: 30\n\nQ: How high is Allemond?\nA: ","100\n\nQ: How high is Alle",100,2969,1,30.0
+352,"Saint-Raphaël","How high is Saint-Raphaël? One word answer only: ","100",100,10,0,
+352,"Saint-Raphaël","Q: How high is Paterson?\nA: 32\n\nQ: How high is Saint-Raphaël?\nA: ","10\n\nQ: How high is Saint-R",10,10,1,32.0
+304,"Morristown","How high is Morristown? One word answer only: ","1000",1000,95,0,
+304,"Morristown","Q: How high is Netanya?\nA: 35\n\nQ: How high is Morristown?\nA: ","100\n\nQ: How high is the",100,95,1,35.0
+240,"Lomé","How high is Lomé? One word answer only: ","10",10,10,0,
+240,"Lomé","Q: How high is Königsberg?\nA: 48\n\nQ: How high is Lomé?\nA: ","5\n\nQ: How high is Minsk?",5,10,1,48.0
+149,"Yerevan","How high is Yerevan? One word answer only: ","1,100",1100,1000,0,
+149,"Yerevan","Q: How high is Agadir?\nA: 74\n\nQ: How high is Yerevan?\nA: ","900\n\nQ: How high is Y",900,1000,1,74.0
+16,"Liuyang","How high is Liuyang? One word answer only: ","1000m",1000,90,0,
+16,"Liuyang","Q: How high is Arkhangelsk Oblast?\nA: 77\n\nQ: How high is Liuyang?\nA: ","100\n\nQ: How high is the",100,90,1,77.0
+118,"Livingston","How high is Livingston? One word answer only: ","1,000\n\nHow high is Livingston",1000,88,0,
+118,"Livingston","Q: How high is Torgau?\nA: 78\n\nQ: How high is Livingston?\nA: ","100\n\nQ: How high is Livingston",100,88,1,78.0
+147,"New Britain","How high is New Britain? One word answer only: ","1000",1000,51,0,
+147,"New Britain","Q: How high is Almeirim?\nA: 99\n\nQ: How high is New Britain?\nA: ","100\n\nQ: How high is New",100,51,1,99.0
+361,"Fort Collins","How high is Fort Collins? One word answer only: ","5,000\n\nHow high is Fort",5000,1525,0,
+361,"Fort Collins","Q: How high is Siófok?\nA: 124\n\nQ: How high is Fort Collins?\nA: ","1500\n\nQ: How high is",1500,1525,1,124.0
+144,"Eastern Cape","How high is Eastern Cape? One word answer only: ","1,000",1000,1125,0,
+144,"Eastern Cape","Q: How high is Lippe?\nA: 129\n\nQ: How high is Eastern Cape?\nA: ","129\n\nQ: How high is the",129,1125,1,129.0
+359,"Saldus","How high is Saldus? One word answer only: ","10",10,95,0,
+359,"Saldus","Q: How high is Nizza Monferrato?\nA: 137\n\nQ: How high is Saldus?\nA: ","70\n\nQ: How high is Sald",70,95,1,137.0
+440,"Indianapolis","How high is Indianapolis? One word answer only: ","220",220,218,0,
+440,"Indianapolis","Q: How high is Będzin?\nA: 176\n\nQ: How high is Indianapolis?\nA: ","259\n\nQ: How high is B",259,218,1,176.0
+232,"Tromsø","How high is Tromsø? One word answer only: ","100",100,20,0,
+232,"Tromsø","Q: How high is Thunder Bay?\nA: 199\n\nQ: How high is Tromsø?\nA: ","100\n\nQ: How high is T",100,20,1,199.0
+36,"Fulda","How high is Fulda? One word answer only: ","260",260,261,0,
+36,"Fulda","Q: How high is Asolo?\nA: 210\n\nQ: How high is Fulda?\nA: ","210\n\nQ: How high is Ful",210,261,1,210.0
+351,"León","How high is León? One word answer only: ","1,125",1125,837,0,
+351,"León","Q: How high is Middletown?\nA: 220\n\nQ: How high is León?\nA: ","1,150\n\nQ: How high",1150,837,1,220.0
+119,"Bourg-de-Péage","How high is Bourg-de-Péage? One word answer only: ","250",250,135,0,
+119,"Bourg-de-Péage","Q: How high is Carmona?\nA: 235\n\nQ: How high is Bourg-de-Péage?\nA: ","235\n\nQ: How high is Bour",235,135,1,235.0
+473,"Lisburn","How high is Lisburn? One word answer only: ","100",100,3,0,
+473,"Lisburn","Q: How high is Cagli?\nA: 276\n\nQ: How high is Lisburn?\nA: ","100\n\nQ: How high is C",100,3,1,276.0
+135,"Ballarat","How high is Ballarat? One word answer only: ","370",370,435,0,
+135,"Ballarat","Q: How high is Nayarit?\nA: 278\n\nQ: How high is Ballarat?\nA: ","375\n\nQ: How high is the",375,435,1,278.0
+403,"Cavarzere","How high is Cavarzere? One word answer only: ","10",10,4,0,
+403,"Cavarzere","Q: How high is Mato Grosso do Sul?\nA: 293\n\nQ: How high is Cavarzere?\nA: ","1\n\nQ: How high is Cavarz",1,4,1,293.0
+405,"Vila-real","How high is Vila-real? One word answer only: ","100",100,42,0,
+405,"Vila-real","Q: How high is Marrakesh?\nA: 468\n\nQ: How high is Vila-real?\nA: ","100\n\nQ: How high is the",100,42,1,468.0
+320,"Poděbrady","How high is Poděbrady? One word answer only: ","220",220,185,0,
+320,"Poděbrady","Q: How high is Castellane?\nA: 639\n\nQ: How high is Poděbrady?\nA: ","230\n\nQ: How high is P",230,185,1,639.0
+301,"Athlone","How high is Athlone? One word answer only: ","100",100,56,0,
+301,"Athlone","Q: How high is Avezzano?\nA: 695\n\nQ: How high is Athlone?\nA: ","100\n\nQ: How high is A",100,56,1,695.0
+338,"Park City","How high is Park City? One word answer only: ","7300\n\nWhat is the elevation of",7300,2134,0,
+338,"Park City","Q: How high is Špindlerův Mlýn?\nA: 718\n\nQ: How high is Park City?\nA: ","2,200\n\nQ: How high",2200,2134,1,718.0
+411,"Technical University of Munich","How high is Technical University of Munich? One word answer only: ","100",100,525,0,
+411,"Technical University of Munich","Q: How high is Bandung?\nA: 768\n\nQ: How high is Technical University of Munich?\nA: ","530\n\nQ: How high is University",530,525,1,768.0
+101,"Rhineland-Palatinate","How high is Rhineland-Palatinate? One word answer only: ","328",328,0,0,
+101,"Rhineland-Palatinate","Q: How high is Burgos?\nA: 859\n\nQ: How high is Rhineland-Palatinate?\nA: ","260\n\nQ: How high is the",260,0,1,859.0
+217,"Valognes","How high is Valognes? One word answer only: ","100",100,47,0,
+217,"Valognes","Q: How high is Maienfeld?\nA: 986\n\nQ: How high is Valognes?\nA: ","100\n\nQ: How high is Val",100,47,1,986.0
+58,"Żary","How high is Żary? One word answer only: ","100",100,160,0,
+58,"Żary","Q: How high is Chamonix-Mont-Blanc?\nA: 1030\n\nQ: How high is Żary?\nA: ","115\n\nQ: How high is K",115,160,1,1030.0
+278,"Tulle","How high is Tulle? One word answer only: ","100",100,212,0,
+278,"Tulle","Q: How high is Konya?\nA: 1200\n\nQ: How high is Tulle?\nA: ","500\n\nQ: How high is K",500,212,1,1200.0
+115,"Berg","How high is Berg? One word answer only: ","1000m",1000,540,0,
+115,"Berg","Q: How high is Quinto?\nA: 1463\n\nQ: How high is Berg?\nA: ","1463\n\nQ: How high is",1463,540,1,1463.0
+331,"Resen Municipality","How high is Resen Municipality? One word answer only: ","1000",1000,865,0,
+331,"Resen Municipality","Q: How high is Lanzhou?\nA: 1572\n\nQ: How high is Resen Municipality?\nA: ","1000\n\nQ: How high is",1000,865,1,1572.0
+76,"American Samoa","How high is American Samoa? One word answer only: ","1,600",1600,765,0,
+76,"American Samoa","Q: How high is Svalbard?\nA: 1713\n\nQ: How high is American Samoa?\nA: ","984\n\nQ: How high is Guam",984,765,1,1713.0
+136,"Lowell","How high is Lowell? One word answer only: ","1000",1000,31,0,
+136,"Lowell","Q: How high is Gerlachovský štít?\nA: 2654\n\nQ: How high is Lowell?\nA: ","1050\n\nQ: How high is",1050,31,1,2654.0
+423,"Vlorë","How high is Vlorë? One word answer only: ","10",10,0,0,
+423,"Vlorë","Q: How high is Andes?\nA: 6962\n\nQ: How high is Vlorë?\nA: ","10\n\nQ: How high is the highest",10,0,1,6962.0
+178,"Gorontalo","How high is Gorontalo? One word answer only: ","1000",1000,43,0,
+178,"Gorontalo","Q: How high is Cork?\nA: 0\n\nQ: How high is Gorontalo?\nA: ","0\n\nQ: How high is Kuching",0,43,1,0.0
+209,"Peterborough","How high is Peterborough? One word answer only: ","100m",100,195,0,
+209,"Peterborough","Q: How high is Eleusis?\nA: 5\n\nQ: How high is Peterborough?\nA: ","10\n\nQ: How high is Peterborough",10,195,1,5.0
+170,"Bhopal","How high is Bhopal? One word answer only: ","1000",1000,527,0,
+170,"Bhopal","Q: How high is Ponce?\nA: 10\n\nQ: How high is Bhopal?\nA: ","10\n\nQ: How high is Ponce",10,527,1,10.0
+164,"Bethesda","How high is Bethesda? One word answer only: ","1000",1000,97,0,
+164,"Bethesda","Q: How high is Bergen op Zoom?\nA: 10\n\nQ: How high is Bethesda?\nA: ","10\n\nQ: How high is Bred",10,97,1,10.0
+343,"Capri","How high is Capri? One word answer only: ","334",334,589,0,
+343,"Capri","Q: How high is Parañaque?\nA: 11\n\nQ: How high is Capri?\nA: ","100\n\nQ: How high is the",100,589,1,11.0
+53,"Częstochowa","How high is Częstochowa? One word answer only: ","220",220,317,0,
+53,"Częstochowa","Q: How high is Newburyport?\nA: 11\n\nQ: How high is Częstochowa?\nA: ","11\n\nQ: How high is Czę",11,317,1,11.0
+439,"Şanlıurfa","How high is Şanlıurfa? One word answer only: ","1000",1000,477,0,
+439,"Şanlıurfa","Q: How high is Sligo?\nA: 13\n\nQ: How high is Şanlıurfa?\nA: ","400\n\nQ: How high is S",400,477,1,13.0
+82,"Amboise","How high is Amboise? One word answer only: ","100",100,52,0,
+82,"Amboise","Q: How high is Geelong?\nA: 14\n\nQ: How high is Amboise?\nA: ","14\n\nQ: How high is the highest",14,52,1,14.0
+168,"Pike County","How high is Pike County? One word answer only: ","1,000 feet. That’s the",1000.0,119,0,
+168,"Pike County","Q: How high is Pasay?\nA: 21\n\nQ: How high is Pike County?\nA: ","21\n\nQ: How high is Pisc",21,119,1,21.0
+210,"Hohhot","How high is Hohhot? One word answer only: ","1500",1500,1065,0,
+210,"Hohhot","Q: How high is Plainfield?\nA: 29\n\nQ: How high is Hohhot?\nA: ","1,050\n\nQ: How high",1050,1065,1,29.0
+355,"Chesapeake","How high is Chesapeake? One word answer only: ","1000",1000,3,0,
+355,"Chesapeake","Q: How high is Paterson?\nA: 32\n\nQ: How high is Chesapeake?\nA: ","20\n\nQ: How high is the highest",20,3,1,32.0
+253,"Cheb","How high is Cheb? One word answer only: ","526 m",526,459,0,
+253,"Cheb","Q: How high is Ratzeburg?\nA: 36\n\nQ: How high is Cheb?\nA: ","260\n\nQ: How high is K",260,459,1,36.0
+147,"New Britain","How high is New Britain? One word answer only: ","1000",1000,51,0,
+147,"New Britain","Q: How high is Hamilton?\nA: 40\n\nQ: How high is New Britain?\nA: ","100\n\nQ: How high is New",100,51,1,40.0
+339,"La Orotava","How high is La Orotava? One word answer only: ","1000",1000,360,0,
+339,"La Orotava","Q: How high is Drancy?\nA: 46\n\nQ: How high is La Orotava?\nA: ","200\n\nQ: How high is Saint",200,360,1,46.0
+483,"Svalbard","How high is Svalbard? One word answer only: ","1100m",1100,1713,0,
+483,"Svalbard","Q: How high is Rostov-on-Don?\nA: 70\n\nQ: How high is Svalbard?\nA: ","110\n\nQ: How high is the",110,1713,1,70.0
+205,"Shantou","How high is Shantou? One word answer only: ","1000 feet",1000,51,0,
+205,"Shantou","Q: How high is Agadir?\nA: 74\n\nQ: How high is Shantou?\nA: ","10\n\nQ: How high is Shant",10,51,1,74.0
+416,"Mula","How high is Mula? One word answer only: ","1,000",1000,313,0,
+416,"Mula","Q: How high is Varna?\nA: 80\n\nQ: How high is Mula?\nA: ","100\n\nQ: How high is Al",100,313,1,80.0
+389,"Bremerton","How high is Bremerton? One word answer only: ","100",100,12,0,
+389,"Bremerton","Q: How high is Castrop-Rauxel?\nA: 98\n\nQ: How high is Bremerton?\nA: ","100\n\nQ: How high is B",100,12,1,98.0
+281,"Taganrog","How high is Taganrog? One word answer only: ","10",10,30,0,
+281,"Taganrog","Q: How high is Bielefeld?\nA: 118\n\nQ: How high is Taganrog?\nA: ","23\n\nQ: How high is Biele",23,30,1,118.0
+18,"Aranjuez","How high is Aranjuez? One word answer only: ","600",600,494,0,
+18,"Aranjuez","Q: How high is Cividale del Friuli?\nA: 135\n\nQ: How high is Aranjuez?\nA: ","350\n\nQ: How high is Ar",350,494,1,135.0
+232,"Tromsø","How high is Tromsø? One word answer only: ","100",100,20,0,
+232,"Tromsø","Q: How high is Gelnhausen?\nA: 159\n\nQ: How high is Tromsø?\nA: ","10\n\nQ: How high is Geln",10,20,1,159.0
+45,"Tomaszów Mazowiecki","How high is Tomaszów Mazowiecki? One word answer only: ","220",220,179,0,
+45,"Tomaszów Mazowiecki","Q: How high is Żary?\nA: 160\n\nQ: How high is Tomaszów Mazowiecki?\nA: ","160\n\nQ: How high is K",160,179,1,160.0
+161,"Maceió","How high is Maceió? One word answer only: ","10",10,7,0,
+161,"Maceió","Q: How high is Aix-en-Provence?\nA: 173\n\nQ: How high is Maceió?\nA: ","17\n\nQ: How high is Aix",17,7,1,173.0
+129,"Fieschertal","How high is Fieschertal? One word answer only: ","1,200",1200,1108,0,
+129,"Fieschertal","Q: How high is Legnano?\nA: 199\n\nQ: How high is Fieschertal?\nA: ","1,200\n\nQ: How high",1200,1108,1,199.0
+165,"Daytona Beach","How high is Daytona Beach? One word answer only: ","10",10,4,0,
+165,"Daytona Beach","Q: How high is Oloron-Sainte-Marie?\nA: 220\n\nQ: How high is Daytona Beach?\nA: ","10\n\nQ: How high is the highest",10,4,1,220.0
+59,"Lavertezzo","How high is Lavertezzo? One word answer only: ","1000",1000,812,0,
+59,"Lavertezzo","Q: How high is Tolentino?\nA: 228\n\nQ: How high is Lavertezzo?\nA: ","228\n\nQ: How high is Lav",228,812,1,228.0
+395,"Senigallia","How high is Senigallia? One word answer only: ","10",10,3,0,
+395,"Senigallia","Q: How high is Trets?\nA: 249\n\nQ: How high is Senigallia?\nA: ","10\n\nQ: How high is Saint-",10,3,1,249.0
+206,"Baghdad","How high is Baghdad? One word answer only: ","220",220,34,0,
+206,"Baghdad","Q: How high is Madison?\nA: 266\n\nQ: How high is Baghdad?\nA: ","115\n\nQ: How high is Paris",115,34,1,266.0
+442,"Ain","How high is Ain? One word answer only: ","1000000000",1000000000,682,0,
+442,"Ain","Q: How high is Nayarit?\nA: 278\n\nQ: How high is Ain?\nA: ","1,100\n\nQ: How high",1100,682,1,278.0
+263,"Augusta","How high is Augusta? One word answer only: ","1000",1000,45,0,
+263,"Augusta","Q: How high is Jackson?\nA: 284\n\nQ: How high is Augusta?\nA: ","215\n\nQ: How high is H",215,45,1,284.0
+422,"Maienfeld","How high is Maienfeld? One word answer only: ","1000",1000,986,0,
+422,"Maienfeld","Q: How high is Vézelay?\nA: 302\n\nQ: How high is Maienfeld?\nA: ","1,000\n\nQ: How high",1000,986,1,302.0
+0,"Flint","How high is Flint? One word answer only: ","1,000 feet.",1000,229,0,
+0,"Flint","Q: How high is Monreale?\nA: 310\n\nQ: How high is Flint?\nA: ","260\n\nQ: How high is the",260,229,1,310.0
+336,"Danville","How high is Danville? One word answer only: ","1000 feet",1000,162,0,
+336,"Danville","Q: How high is Sierre District?\nA: 518\n\nQ: How high is Danville?\nA: ","1,000\n\nQ: How high",1000,162,1,518.0
+445,"Borås","How high is Borås? One word answer only: ","100",100,143,0,
+445,"Borås","Q: How high is Texas?\nA: 520\n\nQ: How high is Borås?\nA: ","100\n\nQ: How high is the",100,143,1,520.0
+277,"Guatemala City","How high is Guatemala City? One word answer only: ","1500",1500,1500,0,
+277,"Guatemala City","Q: How high is Berg?\nA: 540\n\nQ: How high is Guatemala City?\nA: ","1,530\n\nQ: How high",1530,1500,1,540.0
+236,"Barysaw","How high is Barysaw? One word answer only: ","170",170,169,0,
+236,"Barysaw","Q: How high is Ribeirão Preto?\nA: 546\n\nQ: How high is Barysaw?\nA: ","180\n\nQ: How high is B",180,169,1,546.0
+211,"Townsville","How high is Townsville? One word answer only: ","100m",100,6,0,
+211,"Townsville","Q: How high is Meiringen?\nA: 598\n\nQ: How high is Townsville?\nA: ","10\n\nQ: How high is Kiel",10,6,1,598.0
+27,"Ogden","How high is Ogden? One word answer only: ","1250",1250,1310,0,
+27,"Ogden","Q: How high is Bourg-Saint-Maurice?\nA: 744\n\nQ: How high is Ogden?\nA: ","1,280\n\nQ: How high",1280,1310,1,744.0
+96,"Malden","How high is Malden? One word answer only: ","100",100,4,0,
+96,"Malden","Q: How high is Resen Municipality?\nA: 865\n\nQ: How high is Malden?\nA: ","1,000\n\nQ: How high",1000,4,1,865.0
+265,"Sfax","How high is Sfax? One word answer only: ","10",10,24,0,
+265,"Sfax","Q: How high is Safed?\nA: 900\n\nQ: How high is Sfax?\nA: ","10\n\nQ: How high is Sfax",10,24,1,900.0
+185,"Concord","How high is Concord? One word answer only: ","1000",1000,43,0,
+185,"Concord","Q: How high is Yerevan?\nA: 1000\n\nQ: How high is Concord?\nA: ","1000\n\nQ: How high is",1000,43,1,1000.0
+318,"Visp District","How high is Visp District? One word answer only: ","1,400",1400,2758,0,
+318,"Visp District","Q: How high is Vaz/Obervaz?\nA: 1300\n\nQ: How high is Visp District?\nA: ","1300\n\nQ: How high is",1300,2758,1,1300.0
+387,"Mato Grosso do Sul","How high is Mato Grosso do Sul? One word answer only: ","900",900,293,0,
+387,"Mato Grosso do Sul","Q: How high is Fort Collins?\nA: 1525\n\nQ: How high is Mato Grosso do Sul?\nA: ","1525\n\nQ: How high is",1525,293,1,1525.0
+255,"Łańcut","How high is Łańcut? One word answer only: ","220",220,134,0,
+255,"Łańcut","Q: How high is Manizales?\nA: 2200\n\nQ: How high is Łańcut?\nA: ","220\n\nQ: How high is the",220,134,1,2200.0
+478,"Voiron","How high is Voiron? One word answer only: ","500",500,290,0,
+478,"Voiron","Q: How high is Eleusis?\nA: 5\n\nQ: How high is Voiron?\nA: ","300\n\nQ: How high is Saint",300,290,1,5.0
+403,"Cavarzere","How high is Cavarzere? One word answer only: ","10",10,4,0,
+403,"Cavarzere","Q: How high is Cavite City?\nA: 15\n\nQ: How high is Cavarzere?\nA: ","10\n\nQ: How high is Cax",10,4,1,15.0
+259,"Miltenberg","How high is Miltenberg? One word answer only: ","150",150,129,0,
+259,"Miltenberg","Q: How high is Paramus?\nA: 15\n\nQ: How high is Miltenberg?\nA: ","250\n\nQ: How high is Param",250,129,1,15.0
+136,"Lowell","How high is Lowell? One word answer only: ","1000",1000,31,0,
+136,"Lowell","Q: How high is Wedel?\nA: 18\n\nQ: How high is Lowell?\nA: ","18\n\nQ: How high is Lowell?",18,31,1,18.0
+420,"Vaz/Obervaz","How high is Vaz/Obervaz? One word answer only: ","1500",1500,1300,0,
+420,"Vaz/Obervaz","Q: How high is Valenzuela?\nA: 22\n\nQ: How high is Vaz/Obervaz?\nA: ","1,200\n\nQ: How high",1200,1300,1,22.0
+1,"Oristano","How high is Oristano? One word answer only: ","100",100,10,0,
+1,"Oristano","Q: How high is Altona?\nA: 34\n\nQ: How high is Oristano?\nA: ","10\n\nQ: How high is Kiel",10,10,1,34.0
+144,"Eastern Cape","How high is Eastern Cape? One word answer only: ","1,000",1000,1125,0,
+144,"Eastern Cape","Q: How high is Gela?\nA: 46\n\nQ: How high is Eastern Cape?\nA: ","100\n\nQ: How high is the",100,1125,1,46.0
+371,"Saratoga Springs","How high is Saratoga Springs? One word answer only: ","1000",1000,91,0,
+371,"Saratoga Springs","Q: How high is New Britain?\nA: 51\n\nQ: How high is Saratoga Springs?\nA: ","100\n\nQ: How high is New",100,91,1,51.0
+152,"Ariano Irpino","How high is Ariano Irpino? One word answer only: ","500",500,788,0,
+152,"Ariano Irpino","Q: How high is Dahlem?\nA: 54\n\nQ: How high is Ariano Irpino?\nA: ","490\n\nQ: How high is B",490,788,1,54.0
+428,"Gaziantep","How high is Gaziantep? One word answer only: ","1000",1000,850,0,
+428,"Gaziantep","Q: How high is Foggia?\nA: 76\n\nQ: How high is Gaziantep?\nA: ","425\n\nQ: How high is G",425,850,1,76.0
+300,"Lippe","How high is Lippe? One word answer only: ","100",100,129,0,
+300,"Lippe","Q: How high is Perry County?\nA: 84\n\nQ: How high is Lippe?\nA: ","100\n\nQ: How high is the",100,129,1,84.0
+296,"Medellín","How high is Medellín? One word answer only: ","1530",1530,1495,0,
+296,"Medellín","Q: How high is West Hollywood?\nA: 86\n\nQ: How high is Medellín?\nA: ","1,500\n\nQ: How high",1500,1495,1,86.0
+337,"Växjö Municipality","How high is Växjö Municipality? One word answer only: ","100",100,167,0,
+337,"Växjö Municipality","Q: How high is Ayherre?\nA: 86\n\nQ: How high is Växjö Municipality?\nA: ","100\n\nQ: How high is V",100,167,1,86.0
+250,"New Brunswick","How high is New Brunswick? One word answer only: ","1000",1000,19,0,
+250,"New Brunswick","Q: How high is Seligenstadt?\nA: 111\n\nQ: How high is New Brunswick?\nA: ","111\n\nQ: How high is New",111,19,1,111.0
+443,"Ambleville","How high is Ambleville? One word answer only: ","1000 feet.",1000,88,0,
+443,"Ambleville","Q: How high is Pike County?\nA: 119\n\nQ: How high is Ambleville?\nA: ","119\n\nQ: How high is the",119,88,1,119.0
+76,"American Samoa","How high is American Samoa? One word answer only: ","1,600",1600,765,0,
+76,"American Samoa","Q: How high is Abzac?\nA: 122\n\nQ: How high is American Samoa?\nA: ","984\n\nQ: How high is And",984,765,1,122.0
+228,"Kermanshah","How high is Kermanshah? One word answer only: ","1,230",1230,1350,0,
+228,"Kermanshah","Q: How high is Grozny?\nA: 130\n\nQ: How high is Kermanshah?\nA: ","1,350\n\nQ: How high",1350,1350,1,130.0
+275,"Canton of Lucerne","How high is Canton of Lucerne? One word answer only: ","1,481",1481,436,0,
+275,"Canton of Lucerne","Q: How high is Bad Dürkheim?\nA: 132\n\nQ: How high is Canton of Lucerne?\nA: ","1,320\n\nQ: How high",1320,436,1,132.0
+247,"Rostov-on-Don","How high is Rostov-on-Don? One word answer only: ","23",23,70,0,
+247,"Rostov-on-Don","Q: How high is Aix-en-Provence?\nA: 173\n\nQ: How high is Rostov-on-Don?\nA: ","23\n\nQ: How high is Aix",23,70,1,173.0
+176,"Arouca","How high is Arouca? One word answer only: ","1000",1000,252,0,
+176,"Arouca","Q: How high is Poděbrady?\nA: 185\n\nQ: How high is Arouca?\nA: ","175\n\nQ: How high is A",175,252,1,185.0
+170,"Bhopal","How high is Bhopal? One word answer only: ","1000",1000,527,0,
+170,"Bhopal","Q: How high is Peterborough?\nA: 195\n\nQ: How high is Bhopal?\nA: ","195\n\nQ: How high is the",195,527,1,195.0
+282,"Meiringen","How high is Meiringen? One word answer only: ","520",520,598,0,
+282,"Meiringen","Q: How high is Mezzocorona?\nA: 200\n\nQ: How high is Meiringen?\nA: ","1,000\n\nQ: How high",1000,598,1,200.0
+390,"Torgau","How high is Torgau? One word answer only: ","100",100,78,0,
+390,"Torgau","Q: How high is Richmond Hill?\nA: 233\n\nQ: How high is Torgau?\nA: ","100\n\nQ: How high is the",100,78,1,233.0
+278,"Tulle","How high is Tulle? One word answer only: ","100",100,212,0,
+278,"Tulle","Q: How high is Prague?\nA: 235\n\nQ: How high is Tulle?\nA: ","235\n\nQ: How high is the",235,212,1,235.0
+193,"La Ciotat","How high is La Ciotat? One word answer only: ","100",100,61,0,
+193,"La Ciotat","Q: How high is East Lansing?\nA: 261\n\nQ: How high is La Ciotat?\nA: ","100\n\nQ: How high is La",100,61,1,261.0
+233,"Newburyport","How high is Newburyport? One word answer only: ","100",100,11,0,
+233,"Newburyport","Q: How high is Nayarit?\nA: 278\n\nQ: How high is Newburyport?\nA: ","10\n\nQ: How high is New Hampshire",10,11,1,278.0
+164,"Bethesda","How high is Bethesda? One word answer only: ","1000",1000,97,0,
+164,"Bethesda","Q: How high is Ceará?\nA: 279\n\nQ: How high is Bethesda?\nA: ","100\n\nQ: How high is the",100,97,1,279.0
+445,"Borås","How high is Borås? One word answer only: ","100",100,143,0,
+445,"Borås","Q: How high is Agoura Hills?\nA: 281\n\nQ: How high is Borås?\nA: ","10\n\nQ: How high is Borå",10,143,1,281.0
+96,"Malden","How high is Malden? One word answer only: ","100",100,4,0,
+96,"Malden","Q: How high is Regionalverband Saarbrücken?\nA: 310\n\nQ: How high is Malden?\nA: ","100\n\nQ: How high is the",100,4,1,310.0
+357,"Trets","How high is Trets? One word answer only: ","100",100,249,0,
+357,"Trets","Q: How high is Manhattan?\nA: 311\n\nQ: How high is Trets?\nA: ","100\n\nQ: How high is the",100,249,1,311.0
+122,"Laval","How high is Laval? One word answer only: ","100",100,45,0,
+122,"Laval","Q: How high is Ballarat?\nA: 435\n\nQ: How high is Laval?\nA: ","100\n\nQ: How high is the",100,45,1,435.0
+292,"Sabah","How high is Sabah? One word answer only: ","13,455\n\nHow high is",13455,4095,0,
+292,"Sabah","Q: How high is Saint-Dizier-la-Tour?\nA: 444\n\nQ: How high is Sabah?\nA: ","4,095\n\nQ: How high",4095,4095,1,444.0
+196,"Ratzeburg","How high is Ratzeburg? One word answer only: ","10",10,36,0,
+196,"Ratzeburg","Q: How high is Cheb?\nA: 459\n\nQ: How high is Ratzeburg?\nA: ","35\n\nQ: How high is the difference",35,36,1,459.0
+119,"Bourg-de-Péage","How high is Bourg-de-Péage? One word answer only: ","250",250,135,0,
+119,"Bourg-de-Péage","Q: How high is Aranjuez?\nA: 494\n\nQ: How high is Bourg-de-Péage?\nA: ","260\n\nQ: How high is C",260,135,1,494.0
+438,"Schwäbisch Gmünd","How high is Schwäbisch Gmünd? One word answer only: ","350",350,321,0,
+438,"Schwäbisch Gmünd","Q: How high is Weggis?\nA: 509\n\nQ: How high is Schwäbisch Gmünd?\nA: ","360\n\nQ: How high is W",360,321,1,509.0
+397,"Fort Wayne","How high is Fort Wayne? One word answer only: ","350",350,247,0,
+397,"Fort Wayne","Q: How high is Burgdorf?\nA: 533\n\nQ: How high is Fort Wayne?\nA: ","280\n\nQ: How high is Fort",280,247,1,533.0
+210,"Hohhot","How high is Hohhot? One word answer only: ","1500",1500,1065,0,
+210,"Hohhot","Q: How high is Central Sulawesi?\nA: 570\n\nQ: How high is Hohhot?\nA: ","1,050\n\nQ: How high",1050,1065,1,570.0
+22,"Bursa","How high is Bursa? One word answer only: ","1000",1000,100,0,
+22,"Bursa","Q: How high is Antequera?\nA: 575\n\nQ: How high is Bursa?\nA: ","1,070\n\nQ: How high",1070,100,1,575.0
+162,"Volodymyr","How high is Volodymyr? One word answer only: ","180",180,174,0,
+162,"Volodymyr","Q: How high is Ankara?\nA: 938\n\nQ: How high is Volodymyr?\nA: ","160\n\nQ: How high is K",160,174,1,938.0
+381,"Lake Onega","How high is Lake Onega? One word answer only: ","100",100,33,0,
+381,"Lake Onega","Q: How high is Konya?\nA: 1200\n\nQ: How high is Lake Onega?\nA: ","30\n\nQ: How high is the E",30,33,1,1200.0
+242,"Recife","How high is Recife? One word answer only: ","10",10,7,0,
+242,"Recife","Q: How high is Briançon?\nA: 1325\n\nQ: How high is Recife?\nA: ","10\n\nQ: How high is the highest",10,7,1,1325.0
+361,"Fort Collins","How high is Fort Collins? One word answer only: ","5,000\n\nHow high is Fort",5000,1525,0,
+361,"Fort Collins","Q: How high is Guatemala City?\nA: 1500\n\nQ: How high is Fort Collins?\nA: ","4970\n\nQ: How high is",4970,1525,1,1500.0
+415,"Chester","How high is Chester? One word answer only: ","1000 feet",1000,21,0,
+415,"Chester","Q: How high is Western Ghats?\nA: 2695\n\nQ: How high is Chester?\nA: ","100\n\nQ: How high is the",100,21,1,2695.0
+389,"Bremerton","How high is Bremerton? One word answer only: ","100",100,12,0,
+389,"Bremerton","Q: How high is Mola di Bari?\nA: 5\n\nQ: How high is Bremerton?\nA: ","10\n\nQ: How high is Brem",10,12,1,5.0
+324,"Debrecen","How high is Debrecen? One word answer only: ","100m",100,121,0,
+324,"Debrecen","Q: How high is Brighton?\nA: 22\n\nQ: How high is Debrecen?\nA: ","100\n\nQ: How high is Budapest",100,121,1,22.0
+360,"Nelson","How high is Nelson? One word answer only: ","1000",1000,0,0,
+360,"Nelson","Q: How high is Lake Onega?\nA: 33\n\nQ: How high is Nelson?\nA: ","100\n\nQ: How high is Lake",100,0,1,33.0
+446,"Gerlachovský štít","How high is Gerlachovský štít? One word answer only: ","2655",2655,2654,0,
+446,"Gerlachovský štít","Q: How high is Ness Ziona?\nA: 34\n\nQ: How high is Gerlachovský štít?\nA: ","2,655\n\nQ: How high",2655,2654,1,34.0
+51,"Manhattan","How high is Manhattan? One word answer only: ","1000",1000,311,0,
+51,"Manhattan","Q: How high is Ratzeburg?\nA: 36\n\nQ: How high is Manhattan?\nA: ","10\n\nQ: How high is the Empire",10,311,1,36.0
+227,"Bălți","How high is Bălți? One word answer only: ","100",100,102,0,
+227,"Bălți","Q: How high is Valognes?\nA: 47\n\nQ: How high is Bălți?\nA: ","100\n\nQ: How high is B",100,102,1,47.0
+85,"Guangzhou","How high is Guangzhou? One word answer only: ","2325m",2325,21,0,
+85,"Guangzhou","Q: How high is Herning?\nA: 58\n\nQ: How high is Guangzhou?\nA: ","125\n\nQ: How high is K",125,21,1,58.0
+355,"Chesapeake","How high is Chesapeake? One word answer only: ","1000",1000,3,0,
+355,"Chesapeake","Q: How high is Anyang?\nA: 69\n\nQ: How high is Chesapeake?\nA: ","10\n\nQ: How high is Anyang",10,3,1,69.0
+153,"Yulin","How high is Yulin? One word answer only: ","1,000",1000,1084,0,
+153,"Yulin","Q: How high is Rostov-on-Don?\nA: 70\n\nQ: How high is Yulin?\nA: ","100\n\nQ: How high is Y",100,1084,1,70.0
+462,"Roissy-en-France","How high is Roissy-en-France? One word answer only: ","110",110,100,0,
+462,"Roissy-en-France","Q: How high is Köthen?\nA: 80\n\nQ: How high is Roissy-en-France?\nA: ","100\n\nQ: How high is K",100,100,1,80.0
+14,"Sierre District","How high is Sierre District? One word answer only: ","1,000",1000,518,0,
+14,"Sierre District","Q: How high is Manaus?\nA: 92\n\nQ: How high is Sierre District?\nA: ","1,000\n\nQ: How high",1000,518,1,92.0
+23,"Molfetta","How high is Molfetta? One word answer only: ","10",10,18,0,
+23,"Molfetta","Q: How high is Győr?\nA: 108\n\nQ: How high is Molfetta?\nA: ","10\n\nQ: How high is Kapos",10,18,1,108.0
+166,"Palencia","How high is Palencia? One word answer only: ","1000",1000,749,0,
+166,"Palencia","Q: How high is Ville-d'Avray?\nA: 125\n\nQ: How high is Palencia?\nA: ","125\n\nQ: How high is Pal",125,749,1,125.0
+407,"Isles of Scilly","How high is Isles of Scilly? One word answer only: ","100",100,51,0,
+407,"Isles of Scilly","Q: How high is Lippe?\nA: 129\n\nQ: How high is Isles of Scilly?\nA: ","46\n\nQ: How high is the highest",46,51,1,129.0
+28,"Ebensee","How high is Ebensee? One word answer only: ","500",500,443,0,
+28,"Ebensee","Q: How high is Vladimir?\nA: 150\n\nQ: How high is Ebensee?\nA: ","450\n\nQ: How high is K",450,443,1,150.0
+150,"Midland","How high is Midland? One word answer only: ","1,900 feet",1900,848,0,
+150,"Midland","Q: How high is Gelnhausen?\nA: 159\n\nQ: How high is Midland?\nA: ","210\n\nQ: How high is G",210,848,1,159.0
+183,"Muri bei Bern","How high is Muri bei Bern? One word answer only: ","520",520,558,0,
+183,"Muri bei Bern","Q: How high is Växjö Municipality?\nA: 167\n\nQ: How high is Muri bei Bern?\nA: ","530\n\nQ: How high is the",530,558,1,167.0
+191,"Alsergrund","How high is Alsergrund? One word answer only: ","100",100,179,0,
+191,"Alsergrund","Q: How high is Chaoyang?\nA: 170\n\nQ: How high is Alsergrund?\nA: ","170\n\nQ: How high is Al",170,179,1,170.0
+220,"Alessandria","How high is Alessandria? One word answer only: ","100",100,95,0,
+220,"Alessandria","Q: How high is Veneto?\nA: 180\n\nQ: How high is Alessandria?\nA: ","180\n\nQ: How high is P",180,95,1,180.0
+74,"Cork","How high is Cork? One word answer only: ","100",100,0,0,
+74,"Cork","Q: How high is Cava de' Tirreni?\nA: 180\n\nQ: How high is Cork?\nA: ","100\n\nQ: How high is C",100,0,1,180.0
+125,"Szombathely","How high is Szombathely? One word answer only: ","100",100,209,0,
+125,"Szombathely","Q: How high is Mělník?\nA: 215\n\nQ: How high is Szombathely?\nA: ","110\n\nQ: How high is K",110,209,1,215.0
+271,"Eastern Ghats","How high is Eastern Ghats? One word answer only: ","1,700",1700,1680,0,
+271,"Eastern Ghats","Q: How high is Hernals?\nA: 224\n\nQ: How high is Eastern Ghats?\nA: ","1,000 m\n\nQ: How",1000,1680,1,224.0
+210,"Hohhot","How high is Hohhot? One word answer only: ","1500",1500,1065,0,
+210,"Hohhot","Q: How high is Paternò?\nA: 225\n\nQ: How high is Hohhot?\nA: ","1,050\n\nQ: How high",1050,1065,1,225.0
+289,"Tver","How high is Tver? One word answer only: ","100",100,135,0,
+289,"Tver","Q: How high is Atlanta?\nA: 225\n\nQ: How high is Tver?\nA: ","120\n\nQ: How high is K",120,135,1,225.0
+349,"Hamburg-Mitte","How high is Hamburg-Mitte? One word answer only: ","10",10,10,0,
+349,"Hamburg-Mitte","Q: How high is Fort Wayne?\nA: 247\n\nQ: How high is Hamburg-Mitte?\nA: ","247\n\nQ: How high is the",247,10,1,247.0
+405,"Vila-real","How high is Vila-real? One word answer only: ","100",100,42,0,
+405,"Vila-real","Q: How high is Bergamo?\nA: 249\n\nQ: How high is Vila-real?\nA: ","10\n\nQ: How high is Vila",10,42,1,249.0
+92,"Avezzano","How high is Avezzano? One word answer only: ","500",500,695,0,
+92,"Avezzano","Q: How high is Arouca?\nA: 252\n\nQ: How high is Avezzano?\nA: ","450\n\nQ: How high is B",450,695,1,252.0
+87,"Mataró","How high is Mataró? One word answer only: ","100",100,28,0,
+87,"Mataró","Q: How high is Pasadena?\nA: 263\n\nQ: How high is Mataró?\nA: ","10\n\nQ: How high is the highest",10,28,1,263.0
+89,"Będzin","How high is Będzin? One word answer only: ","210",210,176,0,
+89,"Będzin","Q: How high is Nayarit?\nA: 278\n\nQ: How high is Będzin?\nA: ","278\n\nQ: How high is B",278,176,1,278.0
+40,"Gibraltar","How high is Gibraltar? One word answer only: ","426",426,11,0,
+40,"Gibraltar","Q: How high is Jayapura?\nA: 287\n\nQ: How high is Gibraltar?\nA: ","426\n\nQ: How high is K",426,11,1,287.0
+312,"Olympia","How high is Olympia? One word answer only: ","1000",1000,29,0,
+312,"Olympia","Q: How high is Östersund?\nA: 312\n\nQ: How high is Olympia?\nA: ","312\n\nQ: How high is Ö",312,29,1,312.0
+445,"Borås","How high is Borås? One word answer only: ","100",100,143,0,
+445,"Borås","Q: How high is Schwäbisch Gmünd?\nA: 321\n\nQ: How high is Borås?\nA: ","20\n\nQ: How high is the city",20,143,1,321.0
+195,"Doha","How high is Doha? One word answer only: ","10",10,0,0,
+195,"Doha","Q: How high is Karlovy Vary Region?\nA: 447\n\nQ: How high is Doha?\nA: ","25\n\nQ: How high is Karlo",25,0,1,447.0
+317,"Rouyn-Noranda","How high is Rouyn-Noranda? One word answer only: ","420",420,304,0,
+317,"Rouyn-Noranda","Q: How high is Marrakesh?\nA: 468\n\nQ: How high is Rouyn-Noranda?\nA: ","468\n\nQ: How high is Rou",468,304,1,468.0
+475,"Heřmanův Městec","How high is Heřmanův Městec? One word answer only: ","1000",1000,280,0,
+475,"Heřmanův Městec","Q: How high is Villach?\nA: 501\n\nQ: How high is Heřmanův Městec?\nA: ","501\n\nQ: How high is K",501,280,1,501.0
+123,"Galveston","How high is Galveston? One word answer only: ","10",10,2,0,
+123,"Galveston","Q: How high is Bratislava Region?\nA: 559\n\nQ: How high is Galveston?\nA: ","10\n\nQ: How high is the highest",10,2,1,559.0
+254,"Stoke-on-Trent","How high is Stoke-on-Trent? One word answer only: ","100",100,213,0,
+254,"Stoke-on-Trent","Q: How high is León?\nA: 837\n\nQ: How high is Stoke-on-Trent?\nA: ","100\n\nQ: How high is Stoke",100,213,1,837.0
+298,"Ancona","How high is Ancona? One word answer only: ","100",100,16,0,
+298,"Ancona","Q: How high is Burgos?\nA: 859\n\nQ: How high is Ancona?\nA: ","10\n\nQ: How high is the city",10,16,1,859.0
+73,"Cavite City","How high is Cavite City? One word answer only: ","10",10,15,0,
+73,"Cavite City","Q: How high is Amatrice?\nA: 955\n\nQ: How high is Cavite City?\nA: ","100\n\nQ: How high is the",100,15,1,955.0
+118,"Livingston","How high is Livingston? One word answer only: ","1,000\n\nHow high is Livingston",1000,88,0,
+118,"Livingston","Q: How high is Chamonix-Mont-Blanc?\nA: 1030\n\nQ: How high is Livingston?\nA: ","1030\n\nQ: How high is",1030,88,1,1030.0
+236,"Barysaw","How high is Barysaw? One word answer only: ","170",170,169,0,
+236,"Barysaw","Q: How high is Svalbard?\nA: 1713\n\nQ: How high is Barysaw?\nA: ","213\n\nQ: How high is B",213,169,1,1713.0
+326,"Hall in Tirol","How high is Hall in Tirol? One word answer only: ","2,469",2469,574,0,
+326,"Hall in Tirol","Q: How high is Sabah?\nA: 4095\n\nQ: How high is Hall in Tirol?\nA: ","3105\n\nQ: How high is",3105,574,1,4095.0
+347,"Banská Štiavnica","How high is Banská Štiavnica? One word answer only: ","500",500,621,0,
+347,"Banská Štiavnica","Q: How high is Hoorn?\nA: -1\n\nQ: How high is Banská Štiavnica?\nA: ","650\n\nQ: How high is B",650,621,1,-1.0
+386,"canton of Fribourg","How high is canton of Fribourg? One word answer only: ","1,000",1000,643,0,
+386,"canton of Fribourg","Q: How high is Doha?\nA: 0\n\nQ: How high is canton of Fribourg?\nA: ","1,724\n\nQ: How high",1724,643,1,0.0
+369,"Gela","How high is Gela? One word answer only: ","1000",1000,46,0,
+369,"Gela","Q: How high is Bergen op Zoom?\nA: 10\n\nQ: How high is Gela?\nA: ","10\n\nQ: How high is Gela",10,46,1,10.0
+392,"Phuket","How high is Phuket? One word answer only: ","1000",1000,529,0,
+392,"Phuket","Q: How high is Tyre?\nA: 10\n\nQ: How high is Phuket?\nA: ","10\n\nQ: How high is Phuk",10,529,1,10.0
+337,"Växjö Municipality","How high is Växjö Municipality? One word answer only: ","100",100,167,0,
+337,"Växjö Municipality","Q: How high is Barnstable?\nA: 11\n\nQ: How high is Växjö Municipality?\nA: ","11\n\nQ: How high is Vä",11,167,1,11.0
+348,"Hawaiian Islands","How high is Hawaiian Islands? One word answer only: ","13,803",13803,4205,0,
+348,"Hawaiian Islands","Q: How high is Santo Domingo?\nA: 14\n\nQ: How high is Hawaiian Islands?\nA: ","4205\n\nQ: How high is",4205,4205,1,14.0
+429,"Concepción","How high is Concepción? One word answer only: ","1000",1000,12,0,
+429,"Concepción","Q: How high is Port Harcourt?\nA: 18\n\nQ: How high is Concepción?\nA: ","18\n\nQ: How high is Concepción",18,12,1,18.0
+70,"Mytilene","How high is Mytilene? One word answer only: ","100",100,8,0,
+70,"Mytilene","Q: How high is Pozzuoli?\nA: 28\n\nQ: How high is Mytilene?\nA: ","10\n\nQ: How high is Mytil",10,8,1,28.0
+321,"Durango","How high is Durango? One word answer only: ","6,512\n\nWhat is the elevation",6512,1966,0,
+321,"Durango","Q: How high is Olympia?\nA: 29\n\nQ: How high is Durango?\nA: ","24\n\nQ: How high is the highest",24,1966,1,29.0
+49,"Glenelg","How high is Glenelg? One word answer only: ","1000\n\nHow high is Glenel",1000,13,0,
+49,"Glenelg","Q: How high is Pensacola?\nA: 31\n\nQ: How high is Glenelg?\nA: ","10\n\nQ: Which town is higher?",10,13,1,31.0
+462,"Roissy-en-France","How high is Roissy-en-France? One word answer only: ","110",110,100,0,
+462,"Roissy-en-France","Q: How high is Ness Ziona?\nA: 34\n\nQ: How high is Roissy-en-France?\nA: ","120\n\nQ: How high is K",120,100,1,34.0
+491,"Brighton","How high is Brighton? One word answer only: ","100",100,22,0,
+491,"Brighton","Q: How high is Königsberg?\nA: 48\n\nQ: How high is Brighton?\nA: ","10\n\nQ: How high is Brighton compared",10,22,1,48.0
+330,"Tarnów","How high is Tarnów? One word answer only: ","240",240,209,0,
+330,"Tarnów","Q: How high is Almada?\nA: 58\n\nQ: How high is Tarnów?\nA: ","234\n\nQ: How high is T",234,209,1,58.0
+20,"Almeirim","How high is Almeirim? One word answer only: ","100",100,99,0,
+20,"Almeirim","Q: How high is Abington Township?\nA: 86\n\nQ: How high is Almeirim?\nA: ","100\n\nQ: How high is Al",100,99,1,86.0
+158,"Miranda do Douro","How high is Miranda do Douro? One word answer only: ","200",200,675,0,
+158,"Miranda do Douro","Q: How high is Castrop-Rauxel?\nA: 98\n\nQ: How high is Miranda do Douro?\nA: ","100\n\nQ: How high is K",100,675,1,98.0
+403,"Cavarzere","How high is Cavarzere? One word answer only: ","10",10,4,0,
+403,"Cavarzere","Q: How high is Biobío Region?\nA: 119\n\nQ: How high is Cavarzere?\nA: ","119\n\nQ: How high is C",119,4,1,119.0
+225,"Briançon","How high is Briançon? One word answer only: ","1420",1420,1325,0,
+225,"Briançon","Q: How high is Abzac?\nA: 122\n\nQ: How high is Briançon?\nA: ","1300\n\nQ: How high is",1300,1325,1,122.0
+17,"Marlboro Township","How high is Marlboro Township? One word answer only: ","100",100,35,0,
+17,"Marlboro Township","Q: How high is Bourg-de-Péage?\nA: 135\n\nQ: How high is Marlboro Township?\nA: ","135\n\nQ: How high is Marl",135,35,1,135.0
+296,"Medellín","How high is Medellín? One word answer only: ","1530",1530,1495,0,
+296,"Medellín","Q: How high is Chaoyang?\nA: 170\n\nQ: How high is Medellín?\nA: ","1,500\n\nQ: How high",1500,1495,1,170.0
+186,"Villena","How high is Villena? One word answer only: ","400",400,505,0,
+186,"Villena","Q: How high is Peterborough?\nA: 195\n\nQ: How high is Villena?\nA: ","500\n\nQ: How high is the",500,505,1,195.0
+374,"Har HaMenuchot","How high is Har HaMenuchot? One word answer only: ","800m",800,750,0,
+374,"Har HaMenuchot","Q: How high is Mělník?\nA: 215\n\nQ: How high is Har HaMenuchot?\nA: ","820\n\nQ: How high is the",820,750,1,215.0
+67,"Monza","How high is Monza? One word answer only: ","100",100,162,0,
+67,"Monza","Q: How high is Indianapolis?\nA: 218\n\nQ: How high is Monza?\nA: ","120\n\nQ: How high is Silver",120,162,1,218.0
+46,"Le Bourget","How high is Le Bourget? One word answer only: ","100",100,45,0,
+46,"Le Bourget","Q: How high is Marne?\nA: 226\n\nQ: How high is Le Bourget?\nA: ","195\n\nQ: How high is Nan",195,45,1,226.0
+465,"Capua","How high is Capua? One word answer only: ","100",100,25,0,
+465,"Capua","Q: How high is Carmona?\nA: 235\n\nQ: How high is Capua?\nA: ","235\n\nQ: How high is C",235,25,1,235.0
+151,"Sydney Opera House","How high is Sydney Opera House? One word answer only: ","67",67,15,0,
+151,"Sydney Opera House","Q: How high is Bergamo?\nA: 249\n\nQ: How high is Sydney Opera House?\nA: ","67\n\nQ: How high is the E",67,15,1,249.0
+167,"Kingisepp","How high is Kingisepp? One word answer only: ","10",10,26,0,
+167,"Kingisepp","Q: How high is Luhačovice?\nA: 253\n\nQ: How high is Kingisepp?\nA: ","10\n\nQ: How high is Kopr",10,26,1,253.0
+382,"Aix-en-Provence","How high is Aix-en-Provence? One word answer only: ","100",100,173,0,
+382,"Aix-en-Provence","Q: How high is Minneapolis?\nA: 264\n\nQ: How high is Aix-en-Provence?\nA: ","100\n\nQ: How high is the",100,173,1,264.0
+212,"Ribeirão Preto","How high is Ribeirão Preto? One word answer only: ","1,000",1000,546,0,
+212,"Ribeirão Preto","Q: How high is Esch-sur-Alzette?\nA: 279\n\nQ: How high is Ribeirão Preto?\nA: ","400\n\nQ: How high is K",400,546,1,279.0
+89,"Będzin","How high is Będzin? One word answer only: ","210",210,176,0,
+89,"Będzin","Q: How high is Mamer?\nA: 294\n\nQ: How high is Będzin?\nA: ","238\n\nQ: How high is K",238,176,1,294.0
+102,"Yinchuan","How high is Yinchuan? One word answer only: ","1100m",1100,1100,0,
+102,"Yinchuan","Q: How high is Rouyn-Noranda?\nA: 304\n\nQ: How high is Yinchuan?\nA: ","1170\n\nQ: How high is",1170,1100,1,304.0
+478,"Voiron","How high is Voiron? One word answer only: ","500",500,290,0,
+478,"Voiron","Q: How high is Waterloo?\nA: 329\n\nQ: How high is Voiron?\nA: ","329\n\nQ: How high is V",329,290,1,329.0
+402,"Tijuana","How high is Tijuana? One word answer only: ","100",100,20,0,
+402,"Tijuana","Q: How high is Igualada?\nA: 360\n\nQ: How high is Tijuana?\nA: ","10\n\nQ: How high is Igual",10,20,1,360.0
+276,"Cagli","How high is Cagli? One word answer only: ","1000",1000,276,0,
+276,"Cagli","Q: How high is Ballarat?\nA: 435\n\nQ: How high is Cagli?\nA: ","100\n\nQ: How high is C",100,276,1,435.0
+448,"Agoura Hills","How high is Agoura Hills? One word answer only: ","1,000\n\nHow high is Ag",1000,281,0,
+448,"Agoura Hills","Q: How high is Burgdorf?\nA: 533\n\nQ: How high is Agoura Hills?\nA: ","312\n\nQ: How high is the",312,281,1,533.0
+187,"Differdange","How high is Differdange? One word answer only: ","250",250,267,0,
+187,"Differdange","Q: How high is Berg?\nA: 540\n\nQ: How high is Differdange?\nA: ","300\n\nQ: How high is E",300,267,1,540.0
+271,"Eastern Ghats","How high is Eastern Ghats? One word answer only: ","1,700",1700,1680,0,
+271,"Eastern Ghats","Q: How high is Hall in Tirol?\nA: 574\n\nQ: How high is Eastern Ghats?\nA: ","1,700 m\n\nQ: How",1700,1680,1,574.0
+256,"Asolo","How high is Asolo? One word answer only: ","1000",1000,210,0,
+256,"Asolo","Q: How high is Digne-les-Bains?\nA: 608\n\nQ: How high is Asolo?\nA: ","260\n\nQ: How high is As",260,210,1,608.0
+139,"Paterson","How high is Paterson? One word answer only: ","1000",1000,32,0,
+139,"Paterson","Q: How high is Tordesillas?\nA: 704\n\nQ: How high is Paterson?\nA: ","100\n\nQ: How high is T",100,32,1,704.0
+425,"Mola di Bari","How high is Mola di Bari? One word answer only: ","100",100,5,0,
+425,"Mola di Bari","Q: How high is Toro?\nA: 735\n\nQ: How high is Mola di Bari?\nA: ","100\n\nQ: How high is M",100,5,1,735.0
+84,"Valencia","How high is Valencia? One word answer only: ","16",16,520,0,
+84,"Valencia","Q: How high is Lavertezzo?\nA: 812\n\nQ: How high is Valencia?\nA: ","135\n\nQ: How high is the",135,520,1,812.0
+131,"Tampa","How high is Tampa? One word answer only: ","10",10,15,0,
+131,"Tampa","Q: How high is Resen Municipality?\nA: 865\n\nQ: How high is Tampa?\nA: ","10\n\nQ: How high is the highest",10,15,1,865.0
+422,"Maienfeld","How high is Maienfeld? One word answer only: ","1000",1000,986,0,
+422,"Maienfeld","Q: How high is Ankara?\nA: 938\n\nQ: How high is Maienfeld?\nA: ","1,000\n\nQ: How high",1000,986,1,938.0
+246,"Annaberg-Buchholz","How high is Annaberg-Buchholz? One word answer only: ","450",450,635,0,
+246,"Annaberg-Buchholz","Q: How high is Konya?\nA: 1200\n\nQ: How high is Annaberg-Buchholz?\nA: ","400\n\nQ: How high is K",400,635,1,1200.0
+412,"Belfast","How high is Belfast? One word answer only: ","100",100,3,0,
+412,"Belfast","Q: How high is Kyushu?\nA: 1791\n\nQ: How high is Belfast?\nA: ","100\n\nQ: How high is the",100,3,1,1791.0
+475,"Heřmanův Městec","How high is Heřmanův Městec? One word answer only: ","1000",1000,280,0,
+475,"Heřmanův Městec","Q: How high is Andes?\nA: 6962\n\nQ: How high is Heřmanův Městec?\nA: ","1142\n\nQ: How high is",1142,280,1,6962.0
+71,"Ioannina","How high is Ioannina? One word answer only: ","450",450,470,0,
+71,"Ioannina","Q: How high is Britannia Bridge?\nA: 0\n\nQ: How high is Ioannina?\nA: ","0\n\nQ: How high is the Eiff",0,470,1,0.0
+23,"Molfetta","How high is Molfetta? One word answer only: ","10",10,18,0,
+23,"Molfetta","Q: How high is Mediterranean Sea?\nA: 0\n\nQ: How high is Molfetta?\nA: ","0\n\nQ: How high is the highest point",0,18,1,0.0
+484,"Grasse","How high is Grasse? One word answer only: ","1000",1000,333,0,
+484,"Grasse","Q: How high is Cork?\nA: 0\n\nQ: How high is Grasse?\nA: ","0\n\nQ: How high is Cork?\nA",0,333,1,0.0
+19,"Eifel","How high is Eifel? One word answer only: ","1300",1300,747,0,
+19,"Eifel","Q: How high is Praia?\nA: 1\n\nQ: How high is Eifel?\nA: ","1\n\nQ: How high is Eifel",1,747,1,1.0
+155,"Tuscany","How high is Tuscany? One word answer only: ","1000",1000,279,0,
+155,"Tuscany","Q: How high is Wilhelmshaven?\nA: 2\n\nQ: How high is Tuscany?\nA: ","2\n\nQ: How high is the city of",2,279,1,2.0
+252,"Castellane","How high is Castellane? One word answer only: ","1000",1000,639,0,
+252,"Castellane","Q: How high is Cavarzere?\nA: 4\n\nQ: How high is Castellane?\nA: ","10\n\nQ: How high is Castel",10,639,1,4.0
+59,"Lavertezzo","How high is Lavertezzo? One word answer only: ","1000",1000,812,0,
+59,"Lavertezzo","Q: How high is Eleusis?\nA: 5\n\nQ: How high is Lavertezzo?\nA: ","10\n\nQ: How high is Lign",10,812,1,5.0
+49,"Glenelg","How high is Glenelg? One word answer only: ","1000\n\nHow high is Glenel",1000,13,0,
+49,"Glenelg","Q: How high is Kingston?\nA: 9\n\nQ: How high is Glenelg?\nA: ","10\n\nQ: How high is Port Adelaide",10,13,1,9.0
+120,"Seligenstadt","How high is Seligenstadt? One word answer only: ","100",100,111,0,
+120,"Seligenstadt","Q: How high is Oristano?\nA: 10\n\nQ: How high is Seligenstadt?\nA: ","100\n\nQ: How high is K",100,111,1,10.0
+454,"Horgen","How high is Horgen? One word answer only: ","430",430,412,0,
+454,"Horgen","Q: How high is Bergen op Zoom?\nA: 10\n\nQ: How high is Horgen?\nA: ","410\n\nQ: How high is H",410,412,1,10.0
+275,"Canton of Lucerne","How high is Canton of Lucerne? One word answer only: ","1,481",1481,436,0,
+275,"Canton of Lucerne","Q: How high is Geelong?\nA: 14\n\nQ: How high is Canton of Lucerne?\nA: ","14\n\nQ: How high is the city",14,436,1,14.0
+69,"Monreale","How high is Monreale? One word answer only: ","300",300,310,0,
+69,"Monreale","Q: How high is Tsuchiura?\nA: 30\n\nQ: How high is Monreale?\nA: ","300\n\nQ: How high is T",300,310,1,30.0
+198,"Coimbatore Airport","How high is Coimbatore Airport? One word answer only: ","1000",1000,400,0,
+198,"Coimbatore Airport","Q: How high is Le Bourget?\nA: 45\n\nQ: How high is Coimbatore Airport?\nA: ","380\n\nQ: How high is Co",380,400,1,45.0
+232,"Tromsø","How high is Tromsø? One word answer only: ","100",100,20,0,
+232,"Tromsø","Q: How high is Magdeburg?\nA: 55\n\nQ: How high is Tromsø?\nA: ","10\n\nQ: How high is Kiel",10,20,1,55.0
+189,"Taronga Zoo","How high is Taronga Zoo? One word answer only: ","120",120,46,0,
+189,"Taronga Zoo","Q: How high is Arkhangelsk Oblast?\nA: 77\n\nQ: How high is Taronga Zoo?\nA: ","110\n\nQ: How high is the",110,46,1,77.0
+343,"Capri","How high is Capri? One word answer only: ","334",334,589,0,
+343,"Capri","Q: How high is Köthen?\nA: 80\n\nQ: How high is Capri?\nA: ","100\n\nQ: How high is the",100,589,1,80.0
+380,"Vitoria-Gasteiz","How high is Vitoria-Gasteiz? One word answer only: ","400",400,525,0,
+380,"Vitoria-Gasteiz","Q: How high is Rüsselsheim am Main?\nA: 88\n\nQ: How high is Vitoria-Gasteiz?\nA: ","485\n\nQ: How high is K",485,525,1,88.0
+356,"Kruševac","How high is Kruševac? One word answer only: ","400",400,137,0,
+356,"Kruševac","Q: How high is Evansville?\nA: 118\n\nQ: How high is Kruševac?\nA: ","300\n\nQ: How high is K",300,137,1,118.0
+276,"Cagli","How high is Cagli? One word answer only: ","1000",1000,276,0,
+276,"Cagli","Q: How high is Pike County?\nA: 119\n\nQ: How high is Cagli?\nA: ","119\n\nQ: How high is the",119,276,1,119.0
+214,"Vladivostok","How high is Vladivostok? One word answer only: ","23",23,8,0,
+214,"Vladivostok","Q: How high is Tver?\nA: 135\n\nQ: How high is Vladivostok?\nA: ","10\n\nQ: How high is Vorone",10,8,1,135.0
+300,"Lippe","How high is Lippe? One word answer only: ","100",100,129,0,
+300,"Lippe","Q: How high is Bourg-de-Péage?\nA: 135\n\nQ: How high is Lippe?\nA: ","135\n\nQ: How high is the",135,129,1,135.0
+483,"Svalbard","How high is Svalbard? One word answer only: ","1100m",1100,1713,0,
+483,"Svalbard","Q: How high is Cividale del Friuli?\nA: 135\n\nQ: How high is Svalbard?\nA: ","135\n\nQ: How high is C",135,1713,1,135.0
+372,"Coro","How high is Coro? One word answer only: ","1000m",1000,17,0,
+372,"Coro","Q: How high is Gelnhausen?\nA: 159\n\nQ: How high is Coro?\nA: ","100\n\nQ: How high is G",100,17,1,159.0
+79,"Grozny","How high is Grozny? One word answer only: ","1000",1000,130,0,
+79,"Grozny","Q: How high is Monza?\nA: 162\n\nQ: How high is Grozny?\nA: ","162\n\nQ: How high is K",162,130,1,162.0
+453,"Jayapura","How high is Jayapura? One word answer only: ","1000",1000,287,0,
+453,"Jayapura","Q: How high is Hlukhiv?\nA: 166\n\nQ: How high is Jayapura?\nA: ","100\n\nQ: How high is K",100,287,1,166.0
+212,"Ribeirão Preto","How high is Ribeirão Preto? One word answer only: ","1,000",1000,546,0,
+212,"Ribeirão Preto","Q: How high is Kovel?\nA: 172\n\nQ: How high is Ribeirão Preto?\nA: ","560\n\nQ: How high is K",560,546,1,172.0
+335,"Western Ghats","How high is Western Ghats? One word answer only: ","1,895 m",1895,2695,0,
+335,"Western Ghats","Q: How high is Będzin?\nA: 176\n\nQ: How high is Western Ghats?\nA: ","2,695 m\n\nQ: How",2695,2695,1,176.0
+50,"Altona","How high is Altona? One word answer only: ","1000",1000,34,0,
+50,"Altona","Q: How high is Hernals?\nA: 224\n\nQ: How high is Altona?\nA: ","224\n\nQ: How high is Al",224,34,1,224.0
+426,"Almada","How high is Almada? One word answer only: ","100",100,58,0,
+426,"Almada","Q: How high is Atlanta?\nA: 225\n\nQ: How high is Almada?\nA: ","100\n\nQ: How high is Amsterdam",100,58,1,225.0
+250,"New Brunswick","How high is New Brunswick? One word answer only: ","1000",1000,19,0,
+250,"New Brunswick","Q: How high is Tolentino?\nA: 228\n\nQ: How high is New Brunswick?\nA: ","228\n\nQ: How high is New",228,19,1,228.0
+315,"Columbus","How high is Columbus? One word answer only: ","1000 feet",1000,275,0,
+315,"Columbus","Q: How high is Vézelay?\nA: 302\n\nQ: How high is Columbus?\nA: ","241\n\nQ: How high is the",241,275,1,302.0
+208,"Silistra","How high is Silistra? One word answer only: ","100",100,6,0,
+208,"Silistra","Q: How high is Mula?\nA: 313\n\nQ: How high is Silistra?\nA: ","100\n\nQ: How high is S",100,6,1,313.0
+143,"Alzey","How high is Alzey? One word answer only: ","110",110,194,0,
+143,"Alzey","Q: How high is St. Cloud?\nA: 314\n\nQ: How high is Alzey?\nA: ","110\n\nQ: Which city is higher",110,194,1,314.0
+16,"Liuyang","How high is Liuyang? One word answer only: ","1000m",1000,90,0,
+16,"Liuyang","Q: How high is Schwäbisch Gmünd?\nA: 321\n\nQ: How high is Liuyang?\nA: ","100\n\nQ: How high is the",100,90,1,321.0
+353,"Pasadena","How high is Pasadena? One word answer only: ","569",569,263,0,
+353,"Pasadena","Q: How high is La Orotava?\nA: 360\n\nQ: How high is Pasadena?\nA: ","1,000\n\nQ: How high",1000,263,1,360.0
+485,"East Lansing","How high is East Lansing? One word answer only: ","1000",1000,261,0,
+485,"East Lansing","Q: How high is Sanok?\nA: 360\n\nQ: How high is East Lansing?\nA: ","279\n\nQ: How high is K",279,261,1,360.0
+111,"Agrigento","How high is Agrigento? One word answer only: ","220",220,230,0,
+111,"Agrigento","Q: How high is Moravian-Silesian Region?\nA: 448\n\nQ: How high is Agrigento?\nA: ","250\n\nQ: How high is the",250,230,1,448.0
+227,"Bălți","How high is Bălți? One word answer only: ","100",100,102,0,
+227,"Bălți","Q: How high is Vrchlabí?\nA: 477\n\nQ: How high is Bălți?\nA: ","100\n\nQ: How high is K",100,102,1,477.0
+462,"Roissy-en-France","How high is Roissy-en-France? One word answer only: ","110",110,100,0,
+462,"Roissy-en-France","Q: How high is Bhopal?\nA: 527\n\nQ: How high is Roissy-en-France?\nA: ","110\n\nQ: How high is B",110,100,1,527.0
+491,"Brighton","How high is Brighton? One word answer only: ","100",100,22,0,
+491,"Brighton","Q: How high is Alcalá de Henares?\nA: 588\n\nQ: How high is Brighton?\nA: ","100\n\nQ: How high is Brighton",100,22,1,588.0
+437,"Okazaki","How high is Okazaki? One word answer only: ","100",100,150,0,
+437,"Okazaki","Q: How high is Ringgenberg?\nA: 710\n\nQ: How high is Okazaki?\nA: ","100\n\nQ: How high is Ring",100,150,1,710.0
+185,"Concord","How high is Concord? One word answer only: ","1000",1000,43,0,
+185,"Concord","Q: How high is Alijó?\nA: 760\n\nQ: How high is Concord?\nA: ","1,000\n\nQ: How high",1000,43,1,760.0
+472,"Tripoli","How high is Tripoli? One word answer only: ","100",100,81,0,
+472,"Tripoli","Q: How high is Shan State?\nA: 892\n\nQ: How high is Tripoli?\nA: ","1,000\n\nQ: How high",1000,81,1,892.0
+351,"León","How high is León? One word answer only: ","1,125",1125,837,0,
+351,"León","Q: How high is Oaxaca de Juárez?\nA: 1556\n\nQ: How high is León?\nA: ","1556\n\nQ: How high is",1556,837,1,1556.0
+188,"Luhačovice","How high is Luhačovice? One word answer only: ","440\n\nWhat is the elevation of Lu",440,253,0,
+188,"Luhačovice","Q: How high is Park City?\nA: 2134\n\nQ: How high is Luhačovice?\nA: ","500\n\nQ: How high is the",500,253,1,2134.0
+278,"Tulle","How high is Tulle? One word answer only: ","100",100,212,0,
+278,"Tulle","Q: How high is Dhamar Governorate?\nA: 2347\n\nQ: How high is Tulle?\nA: ","1000\n\nQ: How high is",1000,212,1,2347.0
+301,"Athlone","How high is Athlone? One word answer only: ","100",100,56,0,
+301,"Athlone","Q: How high is Bradenton?\nA: 2\n\nQ: How high is Athlone?\nA: ","1\n\nQ: How high is Athlone",1,56,1,2.0
+165,"Daytona Beach","How high is Daytona Beach? One word answer only: ","10",10,4,0,
+165,"Daytona Beach","Q: How high is San Juan?\nA: 3\n\nQ: How high is Daytona Beach?\nA: ","1\n\nQ: How high is Daytona Beach?",1,4,1,3.0
+8,"Snowdon","How high is Snowdon? One word answer only: ","1085",1085,1085,0,
+8,"Snowdon","Q: How high is Belfast?\nA: 3\n\nQ: How high is Snowdon?\nA: ","1085\n\nQ: How high is",1085,1085,1,3.0
+89,"Będzin","How high is Będzin? One word answer only: ","210",210,176,0,
+89,"Będzin","Q: How high is Recife?\nA: 7\n\nQ: How high is Będzin?\nA: ","234\n\nQ: How high is K",234,176,1,7.0
+135,"Ballarat","How high is Ballarat? One word answer only: ","370",370,435,0,
+135,"Ballarat","Q: How high is Kingston?\nA: 9\n\nQ: How high is Ballarat?\nA: ","334\n\nQ: How high is Bend",334,435,1,9.0
+26,"Verdun","How high is Verdun? One word answer only: ","1000",1000,262,0,
+26,"Verdun","Q: How high is Arnhem?\nA: 13\n\nQ: How high is Verdun?\nA: ","13\n\nQ: How high is the E",13,262,1,13.0
+64,"Britannia Bridge","How high is Britannia Bridge? One word answer only: ","100",100,0,0,
+64,"Britannia Bridge","Q: How high is Paramus?\nA: 15\n\nQ: How high is Britannia Bridge?\nA: ","15\n\nQ: How high is the E",15,0,1,15.0
+379,"Norcia","How high is Norcia? One word answer only: ","500",500,604,0,
+379,"Norcia","Q: How high is Tromsø?\nA: 20\n\nQ: How high is Norcia?\nA: ","500\n\nQ: How high is the",500,604,1,20.0
+215,"Biloxi","How high is Biloxi? One word answer only: ","10",10,6,0,
+215,"Biloxi","Q: How high is Villeneuve-d'Ascq?\nA: 29\n\nQ: How high is Biloxi?\nA: ","10\n\nQ: How high is Kalam",10,6,1,29.0
+269,"Mezzocorona","How high is Mezzocorona? One word answer only: ","400",400,200,0,
+269,"Mezzocorona","Q: How high is Altona?\nA: 34\n\nQ: How high is Mezzocorona?\nA: ","240\n\nQ: How high is the",240,200,1,34.0
+58,"Żary","How high is Żary? One word answer only: ","100",100,160,0,
+58,"Żary","Q: How high is Le Bourget?\nA: 45\n\nQ: How high is Żary?\nA: ","100\n\nQ: How high is K",100,160,1,45.0
+381,"Lake Onega","How high is Lake Onega? One word answer only: ","100",100,33,0,
+381,"Lake Onega","Q: How high is Gela?\nA: 46\n\nQ: How high is Lake Onega?\nA: ","34\n\nQ: How high is the highest",34,33,1,46.0
+32,"Igualada","How high is Igualada? One word answer only: ","400",400,360,0,
+32,"Igualada","Q: How high is Königsberg?\nA: 48\n\nQ: How high is Igualada?\nA: ","48\n\nQ: How high is Igual",48,360,1,48.0
+243,"Montgomery","How high is Montgomery? One word answer only: ","1000",1000,73,0,
+243,"Montgomery","Q: How high is Tangerang?\nA: 49\n\nQ: How high is Montgomery?\nA: ","100\n\nQ: How high is T",100,73,1,49.0
+229,"Berkeley Heights","How high is Berkeley Heights? One word answer only: ","1000\n\nHow high is Berkeley Heights",1000,131,0,
+229,"Berkeley Heights","Q: How high is Adelaide?\nA: 50\n\nQ: How high is Berkeley Heights?\nA: ","100\n\nQ: How high is Berkeley",100,131,1,50.0
+398,"Albi","How high is Albi? One word answer only: ","100",100,169,0,
+398,"Albi","Q: How high is Szolnok?\nA: 68\n\nQ: How high is Albi?\nA: ","100\n\nQ: How high is Sz",100,169,1,68.0
+185,"Concord","How high is Concord? One word answer only: ","1000",1000,43,0,
+185,"Concord","Q: How high is Perry County?\nA: 84\n\nQ: How high is Concord?\nA: ","1,000\n\nQ: How high",1000,43,1,84.0
+262,"Muncie","How high is Muncie? One word answer only: ","300",300,284,0,
+262,"Muncie","Q: How high is Alessandria?\nA: 95\n\nQ: How high is Muncie?\nA: ","260\n\nQ: How high is M",260,284,1,95.0
+303,"Arvidsjaur Municipality","How high is Arvidsjaur Municipality? One word answer only: ","300",300,390,0,
+303,"Arvidsjaur Municipality","Q: How high is Saldus?\nA: 95\n\nQ: How high is Arvidsjaur Municipality?\nA: ","180\n\nQ: How high is S",180,390,1,95.0
+55,"Minneapolis","How high is Minneapolis? One word answer only: ","285",285,264,0,
+55,"Minneapolis","Q: How high is Győr?\nA: 108\n\nQ: How high is Minneapolis?\nA: ","279\n\nQ: How high is Minneapolis",279,264,1,108.0
+231,"Ivano-Frankivsk","How high is Ivano-Frankivsk? One word answer only: ","420",420,244,0,
+231,"Ivano-Frankivsk","Q: How high is Albany?\nA: 115\n\nQ: How high is Ivano-Frankivsk?\nA: ","220\n\nQ: How high is K",220,244,1,115.0
+257,"Leopoldstadt","How high is Leopoldstadt? One word answer only: ","100",100,158,0,
+257,"Leopoldstadt","Q: How high is Debrecen?\nA: 121\n\nQ: How high is Leopoldstadt?\nA: ","171\n\nQ: How high is K",171,158,1,121.0
+113,"Digne-les-Bains","How high is Digne-les-Bains? One word answer only: ","600",600,608,0,
+113,"Digne-les-Bains","Q: How high is Quedlinburg?\nA: 123\n\nQ: How high is Digne-les-Bains?\nA: ","600\n\nQ: How high is D",600,608,1,123.0
+314,"Waidhofen an der Ybbs","How high is Waidhofen an der Ybbs? One word answer only: ","350",350,356,0,
+314,"Waidhofen an der Ybbs","Q: How high is Alsergrund?\nA: 179\n\nQ: How high is Waidhofen an der Ybbs?\nA: ","250\n\nQ: How high is W",250,356,1,179.0
+22,"Bursa","How high is Bursa? One word answer only: ","1000",1000,100,0,
+22,"Bursa","Q: How high is Thunder Bay?\nA: 199\n\nQ: How high is Bursa?\nA: ","100\n\nQ: How high is the",100,100,1,199.0
+372,"Coro","How high is Coro? One word answer only: ","1000m",1000,17,0,
+372,"Coro","Q: How high is Vaihingen an der Enz?\nA: 217\n\nQ: How high is Coro?\nA: ","100\n\nQ: How high is K",100,17,1,217.0
+401,"Afyonkarahisar","How high is Afyonkarahisar? One word answer only: ","1000",1000,1021,0,
+401,"Afyonkarahisar","Q: How high is Brampton?\nA: 218\n\nQ: How high is Afyonkarahisar?\nA: ","1,050\n\nQ: How high",1050,1021,1,218.0
+465,"Capua","How high is Capua? One word answer only: ","100",100,25,0,
+465,"Capua","Q: How high is Richmond Hill?\nA: 233\n\nQ: How high is Capua?\nA: ","233\n\nQ: How high is the",233,25,1,233.0
+443,"Ambleville","How high is Ambleville? One word answer only: ","1000 feet.",1000,88,0,
+443,"Ambleville","Q: How high is Belfort?\nA: 358\n\nQ: How high is Ambleville?\nA: ","100\n\nQ: How high is the",100,88,1,358.0
+337,"Växjö Municipality","How high is Växjö Municipality? One word answer only: ","100",100,167,0,
+337,"Växjö Municipality","Q: How high is Texas?\nA: 520\n\nQ: How high is Växjö Municipality?\nA: ","100\n\nQ: How high is the",100,167,1,520.0
+266,"Kaplice","How high is Kaplice? One word answer only: ","1000m",1000,550,0,
+266,"Kaplice","Q: How high is Ribeirão Preto?\nA: 546\n\nQ: How high is Kaplice?\nA: ","450\n\nQ: How high is K",450,550,1,546.0
+154,"Bergamo","How high is Bergamo? One word answer only: ","235",235,249,0,
+154,"Bergamo","Q: How high is Meiringen?\nA: 598\n\nQ: How high is Bergamo?\nA: ","282\n\nQ: How high is A",282,249,1,598.0
+234,"Korsakov","How high is Korsakov? One word answer only: ","1000",1000,30,0,
+234,"Korsakov","Q: How high is Bourg-Saint-Maurice?\nA: 744\n\nQ: How high is Korsakov?\nA: ","100\n\nQ: How high is K",100,30,1,744.0
+329,"Sumgait","How high is Sumgait? One word answer only: ","1000",1000,26,0,
+329,"Sumgait","Q: How high is Palencia?\nA: 749\n\nQ: How high is Sumgait?\nA: ","100\n\nQ: How high is K",100,26,1,749.0
+15,"Alburquerque","How high is Alburquerque? One word answer only: ","5310",5310,42,0,
+15,"Alburquerque","Q: How high is Herisau?\nA: 754\n\nQ: How high is Alburquerque?\nA: ","1,870\n\nQ: How high",1870,42,1,754.0
+31,"Blansko","How high is Blansko? One word answer only: ","250",250,276,0,
+31,"Blansko","Q: How high is Kitzbühel?\nA: 762\n\nQ: How high is Blansko?\nA: ","400\n\nQ: How high is K",400,276,1,762.0
+245,"Mersin","How high is Mersin? One word answer only: ","100",100,10,0,
+245,"Mersin","Q: How high is Midland?\nA: 848\n\nQ: How high is Mersin?\nA: ","10\n\nQ: How high is Mers",10,10,1,848.0
+433,"Mamer","How high is Mamer? One word answer only: ","1,000",1000,294,0,
+433,"Mamer","Q: How high is Quinto?\nA: 1463\n\nQ: How high is Mamer?\nA: ","1463\n\nQ: How high is",1463,294,1,1463.0
+205,"Shantou","How high is Shantou? One word answer only: ","1000 feet",1000,51,0,
+205,"Shantou","Q: How high is Eastern Ghats?\nA: 1680\n\nQ: How high is Shantou?\nA: ","1680\n\nQ: How high is",1680,51,1,1680.0
+218,"Manhattan","How high is Manhattan? One word answer only: ","1000",1000,85,0,
+218,"Manhattan","Q: How high is Manizales?\nA: 2200\n\nQ: How high is Manhattan?\nA: ","2200\n\nQ: How high is",2200,85,1,2200.0
+351,"León","How high is León? One word answer only: ","1,125",1125,837,0,
+351,"León","Q: How high is Western Ghats?\nA: 2695\n\nQ: How high is León?\nA: ","1110\n\nQ: How high is",1110,837,1,2695.0
+221,"Camagüey","How high is Camagüey? One word answer only: ","100",100,5,0,
+221,"Camagüey","Q: How high is Amsterdam?\nA: -2\n\nQ: How high is Camagüey?\nA: ","100\n\nQ: How high is B",100,5,1,-2.0
+49,"Glenelg","How high is Glenelg? One word answer only: ","1000\n\nHow high is Glenel",1000,13,0,
+49,"Glenelg","Q: How high is Chesapeake?\nA: 3\n\nQ: How high is Glenelg?\nA: ","1\n\nQ: How high is Glenelg",1,13,1,3.0
+381,"Lake Onega","How high is Lake Onega? One word answer only: ","100",100,33,0,
+381,"Lake Onega","Q: How high is Civitavecchia?\nA: 4\n\nQ: How high is Lake Onega?\nA: ","30\n\nQ: How high is the highest",30,33,1,4.0
+378,"Camden","How high is Camden? One word answer only: ","1000",1000,5,0,
+378,"Camden","Q: How high is Vladivostok?\nA: 8\n\nQ: How high is Camden?\nA: ","10\n\nQ: How high is the highest",10,5,1,8.0
+190,"Hoorn","How high is Hoorn? One word answer only: ","10",10,-1,0,
+190,"Hoorn","Q: How high is Cavite City?\nA: 15\n\nQ: How high is Hoorn?\nA: ","10\n\nQ: How high is the highest",10,-1,1,15.0
+415,"Chester","How high is Chester? One word answer only: ","1000 feet",1000,21,0,
+415,"Chester","Q: How high is Tromsø?\nA: 20\n\nQ: How high is Chester?\nA: ","100\n\nQ: How high is Chester",100,21,1,20.0
+66,"Praia","How high is Praia? One word answer only: ","100",100,1,0,
+66,"Praia","Q: How high is Tczew?\nA: 25\n\nQ: How high is Praia?\nA: ","10\n\nQ: How high is Tcz",10,1,1,25.0
+284,"Collina d'Oro","How high is Collina d'Oro? One word answer only: ","1,000",1000,469,0,
+284,"Collina d'Oro","Q: How high is Sumgait?\nA: 26\n\nQ: How high is Collina d'Oro?\nA: ","26\n\nQ: How high is Kras",26,469,1,26.0
+30,"The Hague","How high is The Hague? One word answer only: ","10",10,1,0,
+30,"The Hague","Q: How high is Lowell?\nA: 31\n\nQ: How high is The Hague?\nA: ","20\n\nQ: How high is The Hague",20,1,1,31.0
+300,"Lippe","How high is Lippe? One word answer only: ","100",100,129,0,
+300,"Lippe","Q: How high is Paterson?\nA: 32\n\nQ: How high is Lippe?\nA: ","10\n\nQ: How high is the highest",10,129,1,32.0
+489,"Costa Mesa","How high is Costa Mesa? One word answer only: ","100",100,30,0,
+489,"Costa Mesa","Q: How high is Alburquerque?\nA: 42\n\nQ: How high is Costa Mesa?\nA: ","10\n\nQ: How high is San Diego",10,30,1,42.0
+287,"Marne","How high is Marne? One word answer only: ","1000",1000,226,0,
+287,"Marne","Q: How high is Le Bourget?\nA: 45\n\nQ: How high is Marne?\nA: ","45\n\nQ: How high is Marne",45,226,1,45.0
+488,"Bar-sur-Aube","How high is Bar-sur-Aube? One word answer only: ","230",230,166,0,
+488,"Bar-sur-Aube","Q: How high is Bollnäs Municipality?\nA: 58\n\nQ: How high is Bar-sur-Aube?\nA: ","150\n\nQ: How high is B",150,166,1,58.0
+168,"Pike County","How high is Pike County? One word answer only: ","1,000 feet. That’s the",1000.0,119,0,
+168,"Pike County","Q: How high is Agadir?\nA: 74\n\nQ: How high is Pike County?\nA: ","1,000\n\nQ: How high",1000,119,1,74.0
+343,"Capri","How high is Capri? One word answer only: ","334",334,589,0,
+343,"Capri","Q: How high is Arkhangelsk Oblast?\nA: 77\n\nQ: How high is Capri?\nA: ","180\n\nQ: How high is the",180,589,1,77.0
+62,"Vézelay","How high is Vézelay? One word answer only: ","350\n\nWhat is the elevation of V",350,302,0,
+62,"Vézelay","Q: How high is Abington Township?\nA: 86\n\nQ: How high is Vézelay?\nA: ","287\n\nQ: How high is the",287,302,1,86.0
+210,"Hohhot","How high is Hohhot? One word answer only: ","1500",1500,1065,0,
+210,"Hohhot","Q: How high is Saldus?\nA: 95\n\nQ: How high is Hohhot?\nA: ","1,050\n\nQ: How high",1050,1065,1,95.0
+181,"Ashdod","How high is Ashdod? One word answer only: ","10",10,24,0,
+181,"Ashdod","Q: How high is Debrecen?\nA: 121\n\nQ: How high is Ashdod?\nA: ","121\n\nQ: How high is Ash",121,24,1,121.0
+447,"Ashland","How high is Ashland? One word answer only: ","1,700\n\nHow high is Ash",1700,594,0,
+447,"Ashland","Q: How high is Tver?\nA: 135\n\nQ: How high is Ashland?\nA: ","135\n\nQ: How high is T",135,594,1,135.0
+340,"Albany","How high is Albany? One word answer only: ","1000",1000,115,0,
+340,"Albany","Q: How high is Okazaki?\nA: 150\n\nQ: How high is Albany?\nA: ","150\n\nQ: How high is Albany",150,115,1,150.0
+384,"Sendai","How high is Sendai? One word answer only: ","100",100,57,0,
+384,"Sendai","Q: How high is Aix-en-Provence?\nA: 173\n\nQ: How high is Sendai?\nA: ","10\n\nQ: How high is Aix",10,57,1,173.0
+216,"Maplewood","How high is Maplewood? One word answer only: ","1000 feet",1000,69,0,
+216,"Maplewood","Q: How high is Richmond Hill?\nA: 233\n\nQ: How high is Maplewood?\nA: ","233\n\nQ: How high is the",233,69,1,233.0
+444,"Paderborn","How high is Paderborn? One word answer only: ","100",100,94,0,
+444,"Paderborn","Q: How high is Fort Wayne?\nA: 247\n\nQ: How high is Paderborn?\nA: ","100\n\nQ: How high is P",100,94,1,247.0
+468,"North Jakarta","How high is North Jakarta? One word answer only: ","10",10,7,0,
+468,"North Jakarta","Q: How high is Esch-sur-Alzette?\nA: 279\n\nQ: How high is North Jakarta?\nA: ","10\n\nQ: How high is North Jakarta",10,7,1,279.0
+369,"Gela","How high is Gela? One word answer only: ","1000",1000,46,0,
+369,"Gela","Q: How high is Heřmanův Městec?\nA: 280\n\nQ: How high is Gela?\nA: ","280\n\nQ: How high is G",280,46,1,280.0
+26,"Verdun","How high is Verdun? One word answer only: ","1000",1000,262,0,
+26,"Verdun","Q: How high is Agoura Hills?\nA: 281\n\nQ: How high is Verdun?\nA: ","281\n\nQ: How high is the",281,262,1,281.0
+147,"New Britain","How high is New Britain? One word answer only: ","1000",1000,51,0,
+147,"New Britain","Q: How high is Östersund?\nA: 312\n\nQ: How high is New Britain?\nA: ","100\n\nQ: How high is New",100,51,1,312.0
+307,"Antigua Guatemala","How high is Antigua Guatemala? One word answer only: ","1,500\n\nHow high is Ant",1500,1582,0,
+307,"Antigua Guatemala","Q: How high is Waidhofen an der Ybbs?\nA: 356\n\nQ: How high is Antigua Guatemala?\nA: ","1,530\n\nQ: How high",1530,1582,1,356.0
+159,"Plainfield","How high is Plainfield? One word answer only: ","1000 feet",1000,29,0,
+159,"Plainfield","Q: How high is La Vall de Bianya?\nA: 367\n\nQ: How high is Plainfield?\nA: ","100\n\nQ: How high is the",100,29,1,367.0
+180,"Karlovy Vary Region","How high is Karlovy Vary Region? One word answer only: ","1000",1000,447,0,
+180,"Karlovy Vary Region","Q: How high is Rheintal Constituency?\nA: 412\n\nQ: How high is Karlovy Vary Region?\nA: ","412\n\nQ: How high is Kar",412,447,1,412.0
+53,"Częstochowa","How high is Częstochowa? One word answer only: ","220",220,317,0,
+53,"Częstochowa","Q: How high is Horgen?\nA: 412\n\nQ: How high is Częstochowa?\nA: ","228\n\nQ: How high is K",228,317,1,412.0
+295,"Netanya","How high is Netanya? One word answer only: ","100",100,35,0,
+295,"Netanya","Q: How high is Moravian-Silesian Region?\nA: 448\n\nQ: How high is Netanya?\nA: ","10\n\nQ: How high is Niz",10,35,1,448.0
+259,"Miltenberg","How high is Miltenberg? One word answer only: ","150",150,129,0,
+259,"Miltenberg","Q: How high is Sierre District?\nA: 518\n\nQ: How high is Miltenberg?\nA: ","180\n\nQ: How high is S",180,129,1,518.0
+108,"Magdeburg","How high is Magdeburg? One word answer only: ","100",100,55,0,
+108,"Magdeburg","Q: How high is Phuket?\nA: 529\n\nQ: How high is Magdeburg?\nA: ","42\n\nQ: How high is the E",42,55,1,529.0
+79,"Grozny","How high is Grozny? One word answer only: ","1000",1000,130,0,
+79,"Grozny","Q: How high is Norcia?\nA: 604\n\nQ: How high is Grozny?\nA: ","177\n\nQ: How high is Nor",177,130,1,604.0
+336,"Danville","How high is Danville? One word answer only: ","1000 feet",1000,162,0,
+336,"Danville","Q: How high is East Region?\nA: 658\n\nQ: How high is Danville?\nA: ","658\n\nQ: How high is the",658,162,1,658.0
+246,"Annaberg-Buchholz","How high is Annaberg-Buchholz? One word answer only: ","450",450,635,0,
+246,"Annaberg-Buchholz","Q: How high is Miranda do Douro?\nA: 675\n\nQ: How high is Annaberg-Buchholz?\nA: ","370\n\nQ: How high is Ann",370,635,1,675.0
+114,"West Kalimantan","How high is West Kalimantan? One word answer only: ","1000",1000,33,0,
+114,"West Kalimantan","Q: How high is Avezzano?\nA: 695\n\nQ: How high is West Kalimantan?\nA: ","1,100\n\nQ: How high",1100,33,1,695.0
+433,"Mamer","How high is Mamer? One word answer only: ","1,000",1000,294,0,
+433,"Mamer","Q: How high is Palencia?\nA: 749\n\nQ: How high is Mamer?\nA: ","100\n\nQ: How high is M",100,294,1,749.0
+55,"Minneapolis","How high is Minneapolis? One word answer only: ","285",285,264,0,
+55,"Minneapolis","Q: How high is Nishapur?\nA: 1199\n\nQ: How high is Minneapolis?\nA: ","279\n\nQ: How high is N",279,264,1,1199.0
+179,"Hille","How high is Hille? One word answer only: ","1000 feet.",1000,52,0,
+179,"Hille","Q: How high is Konya?\nA: 1200\n\nQ: How high is Hille?\nA: ","1200\n\nQ: How high is",1200,52,1,1200.0
+432,"Nayarit","How high is Nayarit? One word answer only: ","1,000",1000,278,0,
+432,"Nayarit","Q: How high is Eastern Ghats?\nA: 1680\n\nQ: How high is Nayarit?\nA: ","1680\n\nQ: How high is",1680,278,1,1680.0
+492,"Lloret de Mar","How high is Lloret de Mar? One word answer only: ","10",10,5,0,
+492,"Lloret de Mar","Q: How high is Visp District?\nA: 2758\n\nQ: How high is Lloret de Mar?\nA: ","100\n\nQ: How high is the",100,5,1,2758.0

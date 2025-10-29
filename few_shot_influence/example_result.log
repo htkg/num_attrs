@@ -1,0 +1,16 @@
+Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.47s/it]
+Question: `What is the area of Sapporo? One word answer only: `, Answer: `1,121.26 square kilometers. The city`, Parsed: `1121.26`
+Question: `Q: What is the area of Anaheim?
+A: 131
+
+Q: What is the area of Saanen?
+A: 120
+
+Q: What is the area of Yazd?
+A: 131
+
+Q: What is the area of Gdynia?
+A: 135
+
+Q: What is the area of Sapporo?
+A: `, Answer: `121\n\nQ: What is the area of K`, Parsed: `121`

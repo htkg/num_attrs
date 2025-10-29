@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "transformer": "Qwen/Qwen2.5-3B",
+  "text_enc_layer": null,
+  "text_enc_layer_relative": null,
+  "numprop_verbalizer": "question",
+  "add_initial_space": false,
+  "text_enc_pooling": "content_last",
+  "max_seq_len": 48,
+  "trf_enc_batch_size": 8,
+  "numprop_train_file": "/work/gj23/k36127/scaling_vector_0415/dataset/wikidata/numprop_P2031.quantile_9.sample_0.train.jsonl",
+  "numprop_dev_file": "/work/gj23/k36127/scaling_vector_0415/dataset/wikidata/numprop_P2031.quantile_9.sample_0.dev.jsonl",
+  "numprop_test_file": "/work/gj23/k36127/scaling_vector_0415/dataset/wikidata/numprop_P2031.quantile_9.sample_0.test.jsonl",
+  "numprop_train_size": null,
+  "numprop_dev_size": null,
+  "numprop_test_size": 0,
+  "numprop_probe_target": "value",
+  "numprop_paraphrase_idx": 0,
+  "outdir": "/work/gj23/k36127/scaling_vector_0415/few_shot_influence/only_ans/work_qwen25_3b",
+  "runid": "20250502_042319775333",
+  "rundir": "/work/gj23/k36127/scaling_vector_0415/few_shot_influence/only_ans/work_qwen25_3b/20250502_042319775333"
+}

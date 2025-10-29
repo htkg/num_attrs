@@ -1,0 +1,30 @@
+[project]
+name = "scaling-vector-0415"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.6.0",
+    "boltons>=25.0.0",
+    "ipykernel>=6.29.5",
+    "pandas>=2.2.3",
+    "pingouin>=0.5.5",
+    "pint>=0.24.4",
+    "quantulum3[classifier]>=0.9.2",
+    "requests>=2.32.3",
+    "scikit-learn==1.5.0",
+    "setuptools>=78.1.0",
+    "torch==2.5.1",
+    "tqdm>=4.67.1",
+    "transformers>=4.51.3",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+torchvision = { index = "pytorch-cu124" }
