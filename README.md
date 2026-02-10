@@ -1,6 +1,6 @@
 # Interpreting Multi-Attribute Confounding through Numerical Attributes in Large Language Models
 
-This repository contains the source code used in the experiments, the results, and the plots in the paper.
+This repository contains the source code used in the experiments, the results, and the plots in the paper: https://aclanthology.org/2025.ijcnlp-long.60/
 
 ## File Structure
 
@@ -80,3 +80,34 @@ Running the notebooks, by selecting hyperparameters and aggregating the results,
 
 Layer indices, component counts, and individual p-values can be checked from the result files if needed.
 These details do not affect the main conclusions, as sufficient sample size and consistent results ensure robustness.
+
+## Citation
+
+```bibtex
+@inproceedings{takagi-etal-2025-interpreting,
+    title = "Interpreting Multi-Attribute Confounding through Numerical Attributes in Large Language Models",
+    author = "Takagi, Hirohane  and
+      Minegishi, Gouki  and
+      Kizawa, Shota  and
+      Sukeda, Issey  and
+      Yanaka, Hitomi",
+    editor = "Inui, Kentaro  and
+      Sakti, Sakriani  and
+      Wang, Haofen  and
+      Wong, Derek F.  and
+      Bhattacharyya, Pushpak  and
+      Banerjee, Biplab  and
+      Ekbal, Asif  and
+      Chakraborty, Tanmoy  and
+      Singh, Dhirendra Pratap",
+    booktitle = "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics",
+    month = dec,
+    year = "2025",
+    address = "Mumbai, India",
+    publisher = "The Asian Federation of Natural Language Processing and The Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.ijcnlp-long.60/",
+    pages = "1098--1115",
+    ISBN = "979-8-89176-298-5",
+    abstract = "Although behavioral studies have documented numerical reasoning errors in large language models (LLMs), the underlying representational mechanisms remain unclear. We hypothesize that numerical attributes occupy shared latent subspaces and investigate two questions: (1) How do LLMs internally integrate multiple numerical attributes of a single entity? (2) How does irrelevant numerical context perturb these representations and their downstream outputs? To address these questions, we combine linear probing with partial correlation analysis and prompt-based vulnerability tests across models of varying sizes. Our results show that LLMs encode real-world numerical correlations but tend to systematically amplify them. Moreover, irrelevant context induces consistent shifts in magnitude representations, with downstream effects that vary by model size. These findings reveal a vulnerability in LLM decision-making and lay the groundwork for fairer, representation-aware control under multi-attribute entanglement."
+}
+```
